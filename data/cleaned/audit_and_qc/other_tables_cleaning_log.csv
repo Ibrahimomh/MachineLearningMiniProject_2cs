@@ -1,0 +1,12 @@
+table,operation,columns,n_records_affected,reason,action
+activities,exact duplicates removed,all columns,80,Identical in every column,rows removed
+indications,exact duplicates removed,all columns,1,Identical in every column,rows removed
+mechanisms,exact duplicates removed,all columns,7,Identical in every column,rows removed
+targets,exact duplicates removed,all columns,0,Identical in every column,rows removed
+activities,columns dropped,"units, value, standard_units",15655,Redundant with standard_value / standard_type (standard_units verified as nM),columns removed
+activities,whitespace stripped,standard_type,15575,Surrounding whitespace removed,values changed
+indications,whitespace stripped,"efo_term, mesh_heading",2863,Surrounding whitespace removed,values changed
+mechanisms,whitespace stripped + upper-cased,action_type,603,Consistent category labels,values changed
+mechanisms,whitespace stripped,mechanism_of_action,603,Surrounding whitespace removed,values changed
+all,whitespace check on every text column,text columns,0,Remaining whitespace stripped (0 = nothing left),values changed
+cross-dataset,molecule IDs not found in molecules tables,molecule_chembl_id,0,Reported only; rows are never deleted for this,none (diagnostic)

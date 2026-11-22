@@ -1,0 +1,4 @@
+table,unique_molecule_ids,found_in_molecules_cleaned,only_in_invalid_smiles_table,not_found_anywhere,rows_affected_by_not_found
+activities,262,262,0,0,0
+indications,359,315,44,0,0
+mechanisms,407,345,62,0,0

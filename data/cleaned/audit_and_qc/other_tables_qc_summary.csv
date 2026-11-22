@@ -1,0 +1,5 @@
+table,rows_raw,rows_clean,cols_raw,cols_clean,columns_dropped,missing_cells_clean,exact_duplicates_left
+activities,15655,15575,11,8,"standard_units, units, value",0,0
+indications,2864,2863,4,4,-,0,0
+mechanisms,610,603,5,5,-,0,0
+targets,548,548,4,4,-,0,0

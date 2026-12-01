@@ -1,11 +1,11 @@
 metric,value
-records in molecules_cleaned,20316
-small molecules,20314
-held out (see excluded_records.csv),6
-records merged into a parent,35
-unique parents,20275
-clustering population (all),20275
+records in molecules_cleaned,55460
+small molecules,55458
+held out (see excluded_records.csv),11
+records merged into a parent,500
+unique parents,54949
+clustering population (all),54949
 descriptors used,7
-descriptor values clipped,175
+descriptor values clipped,368
 fingerprint bits,2048
-parents with annotations,321
+parents with annotations,35263

@@ -1,14 +1,14 @@
 stage,operation,n_records,reason,action
-0,Cleaned tables loaded,20316,molecules_cleaned.csv is the input,none
-1,"SMILES standardized (cleanup, largest organic fragment, neutralize, isotope parent)",62,"Salts, solvents, counter-ions and isotope labels do not change the core molecule",std_smiles column added
-1,Records flagged for review (unrecognised removed fragment),4,A removed fragment that is not a known counter-ion may be a second compound,flag
-2,Records held out of the clustering population,6,Not a small molecule / failed standardization / unresolved second compound / metal,moved to excluded_records.csv
-3,Records merged into a parent compound,35,Same standardized parent (salt/hydrate/isotope/tautomer variants of one compound),merged; mapped in molecule_to_parent_map.csv
-3,Parents sharing connectivity with another parent (stereo variants),2,Stereoisomers can differ in activity; not merged,flag
-4,Clustering population = all,20275,Chosen by the POPULATION setting,selection
-5,Descriptors recomputed with RDKit on the standardized parent,20275,Source descriptors mix full-structure and parent conventions and different HBA definitions,new descriptor table
-5,ro5_violations dropped from the feature set,20275,Derived from the other descriptors; inconsistent in the source,column excluded
-6,"Descriptors transformed (Yeo-Johnson), standardized and clipped",20275,Strong right skew; limits the influence of genuinely extreme molecules without removing them,64 molecules had a value clipped
-7,ECFP4 fingerprints generated,20275,Structure representation for Tanimoto-based clustering,sparse matrix
-7,Molecules sharing an identical fingerprint,26,"Stereoisomers or very close analogues; flagged, not removed",flag
-8,"Activities aggregated per (parent, kinase, type)",7625,"Repeated measurements; IC50, Ki and Kd are never mixed",annotation table (not features)
+0,Cleaned tables loaded,55460,molecules_cleaned.csv is the input,none
+1,"SMILES standardized (cleanup, largest organic fragment, neutralize, isotope parent)",432,"Salts, solvents, counter-ions and isotope labels do not change the core molecule",std_smiles column added
+1,Records flagged for review (unrecognised removed fragment),9,A removed fragment that is not a known counter-ion may be a second compound,flag
+2,Records held out of the clustering population,11,Not a small molecule / failed standardization / unresolved second compound / metal,moved to excluded_records.csv
+3,Records merged into a parent compound,500,Same standardized parent (salt/hydrate/isotope/tautomer variants of one compound),merged; mapped in molecule_to_parent_map.csv
+3,Parents sharing connectivity with another parent (stereo variants),3526,Stereoisomers can differ in activity; not merged,flag
+4,Clustering population = all,54949,Chosen by the POPULATION setting,selection
+5,Descriptors recomputed with RDKit on the standardized parent,54949,Source descriptors mix full-structure and parent conventions and different HBA definitions,new descriptor table
+5,ro5_violations dropped from the feature set,54949,Derived from the other descriptors; inconsistent in the source,column excluded
+6,"Descriptors transformed (Yeo-Johnson), standardized and clipped",54949,Strong right skew; limits the influence of genuinely extreme molecules without removing them,133 molecules had a value clipped
+7,ECFP4 fingerprints generated,54949,Structure representation for Tanimoto-based clustering,sparse matrix
+7,Molecules sharing an identical fingerprint,3824,"Stereoisomers or very close analogues; flagged, not removed",flag
+8,"Activities aggregated per (parent, kinase, type)",71063,"Repeated measurements; IC50, Ki and Kd are never mixed",annotation table (not features)

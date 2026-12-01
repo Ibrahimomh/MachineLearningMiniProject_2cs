@@ -1,0 +1,2479 @@
+efo_term,max_phase_for_ind,mesh_heading,molecule_chembl_id
+sarcoma,2.0,Sarcoma,CHEMBL101253
+diffuse large B-cell lymphoma,2.0,"Lymphoma, Large B-Cell, Diffuse",CHEMBL101253
+melanoma,2.0,Melanoma,CHEMBL101253
+multiple myeloma,2.0,Multiple Myeloma,CHEMBL101253
+neoplasm,2.0,Neoplasms,CHEMBL101253
+age-related macular degeneration,1.0,Macular Degeneration,CHEMBL101253
+non-small cell lung carcinoma,2.0,"Carcinoma, Non-Small-Cell Lung",CHEMBL101253
+mesothelioma,2.0,Mesothelioma,CHEMBL101253
+acute myeloid leukemia,1.0,"Leukemia, Myeloid, Acute",CHEMBL101253
+chronic myelogenous leukemia,1.0,"Leukemia, Myelogenous, Chronic, BCR-ABL Positive",CHEMBL101253
+cutaneous melanoma,2.0,Melanoma,CHEMBL101253
+glioblastoma multiforme,1.0,Glioblastoma,CHEMBL101253
+primary myelofibrosis,1.0,Primary Myelofibrosis,CHEMBL101253
+pancreatic carcinoma,1.0,Pancreatic Neoplasms,CHEMBL101253
+breast neoplasm,2.0,Breast Neoplasms,CHEMBL101253
+metastasis,1.0,Neoplasm Metastasis,CHEMBL101253
+colonic neoplasm,3.0,Colonic Neoplasms,CHEMBL101253
+Central Nervous System Neoplasm,1.0,Central Nervous System Neoplasms,CHEMBL101253
+rectum cancer,3.0,Rectal Neoplasms,CHEMBL101253
+neuroendocrine neoplasm,2.0,Neuroendocrine Tumors,CHEMBL101253
+peritoneum cancer,1.0,Peritoneal Neoplasms,CHEMBL101253
+fallopian tube cancer,1.0,Fallopian Tube Neoplasms,CHEMBL101253
+kidney cancer,1.0,Kidney Neoplasms,CHEMBL101253
+cervical cancer,1.0,Uterine Cervical Neoplasms,CHEMBL101253
+breast cancer,2.0,Breast Neoplasms,CHEMBL101253
+ovarian cancer,1.0,Ovarian Neoplasms,CHEMBL101253
+prostate cancer,2.0,"Prostatic Neoplasms, Castration-Resistant",CHEMBL101253
+endometrial cancer,1.0,Endometrial Neoplasms,CHEMBL101253
+von Hippel-Lindau disease,2.0,von Hippel-Lindau Disease,CHEMBL101253
+cancer,2.0,Neoplasms,CHEMBL101253
+breast carcinoma,2.0,Breast Neoplasms,CHEMBL1079742
+head and neck squamous cell carcinoma,2.0,"Carcinoma, Squamous Cell",CHEMBL1079742
+non-small cell lung carcinoma,4.0,"Carcinoma, Non-Small-Cell Lung",CHEMBL1079742
+malignant peritoneal mesothelioma,2.0,Mesothelioma,CHEMBL1079742
+pancreatic carcinoma,4.0,Pancreatic Neoplasms,CHEMBL1079742
+brain neoplasm,2.0,Brain Neoplasms,CHEMBL1079742
+head and neck squamous cell carcinoma,2.0,"Carcinoma, Squamous Cell",CHEMBL1079175
+mesothelioma,2.0,Mesothelioma,CHEMBL1079742
+breast carcinoma,2.0,Breast Neoplasms,CHEMBL1079175
+renal cell carcinoma,2.0,"Carcinoma, Renal Cell",CHEMBL1079742
+hepatocellular carcinoma,2.0,"Carcinoma, Hepatocellular",CHEMBL1079175
+renal cell carcinoma,2.0,"Carcinoma, Renal Cell",CHEMBL1079175
+squamous cell lung carcinoma,2.0,"Carcinoma, Squamous Cell",CHEMBL1079742
+Familial adenomatous polyposis,2.0,Adenomatous Polyposis Coli,CHEMBL1079742
+nasopharyngeal neoplasm,2.0,Nasopharyngeal Neoplasms,CHEMBL1079175
+bronchoalveolar adenocarcinoma,2.0,"Adenocarcinoma, Bronchiolo-Alveolar",CHEMBL1079742
+glioblastoma multiforme,2.0,Glioblastoma,CHEMBL1079742
+neoplasm,2.0,Neoplasms,CHEMBL1079742
+papillary renal cell carcinoma,2.0,"Carcinoma, Renal Cell",CHEMBL1079742
+sarcoma,2.0,Sarcoma,CHEMBL1079742
+melanoma,2.0,Melanoma,CHEMBL1079742
+anaplastic astrocytoma,1.0,Astrocytoma,CHEMBL1079742
+anaplastic oligodendroglioma,1.0,Oligodendroglioma,CHEMBL1079742
+large cell lung carcinoma,2.0,"Carcinoma, Large Cell",CHEMBL1079742
+triple-negative breast cancer,2.0,Triple Negative Breast Neoplasms,CHEMBL1079742
+head and neck malignant neoplasia,2.0,Head and Neck Neoplasms,CHEMBL1079742
+rectum cancer,2.0,Rectal Neoplasms,CHEMBL1079742
+gliosarcoma,2.0,Gliosarcoma,CHEMBL1079742
+chronic lymphocytic leukemia,1.0,"Leukemia, Lymphocytic, Chronic, B-Cell",CHEMBL1079175
+bronchoalveolar adenocarcinoma,2.0,"Adenocarcinoma, Bronchiolo-Alveolar",CHEMBL1079175
+diffuse large B-cell lymphoma,2.0,"Lymphoma, Large B-Cell, Diffuse",CHEMBL1079175
+neoplasm,1.0,Neoplasms,CHEMBL1079175
+melanoma,2.0,Melanoma,CHEMBL1079175
+prostate carcinoma,2.0,Prostatic Neoplasms,CHEMBL1079175
+large cell lung carcinoma,2.0,"Carcinoma, Large Cell",CHEMBL1079175
+non-small cell lung carcinoma,1.0,"Carcinoma, Non-Small-Cell Lung",CHEMBL1079175
+male breast carcinoma,1.0,"Breast Neoplasms, Male",CHEMBL1079175
+lung adenocarcinoma,3.0,Adenocarcinoma of Lung,CHEMBL1079742
+colorectal adenocarcinoma,2.0,Colorectal Neoplasms,CHEMBL1079742
+cirrhosis of liver,2.0,Liver Cirrhosis,CHEMBL1079742
+Central Nervous System Neoplasm,2.0,Central Nervous System Neoplasms,CHEMBL1079742
+salivary gland carcinoma,1.0,Salivary Gland Neoplasms,CHEMBL1079742
+urinary bladder cancer,2.0,Urinary Bladder Neoplasms,CHEMBL1079742
+peritoneum cancer,3.0,Peritoneal Neoplasms,CHEMBL1079742
+fallopian tube cancer,3.0,Fallopian Tube Neoplasms,CHEMBL1079742
+kidney cancer,2.0,Kidney Neoplasms,CHEMBL1079742
+liver cancer,2.0,Liver Neoplasms,CHEMBL1079742
+cervical cancer,1.0,Uterine Cervical Neoplasms,CHEMBL1079742
+mixed glioma,1.0,Glioma,CHEMBL1079742
+breast cancer,2.0,Breast Neoplasms,CHEMBL1079742
+esophageal cancer,3.0,Esophageal Neoplasms,CHEMBL1079742
+ovarian cancer,3.0,Ovarian Neoplasms,CHEMBL1079742
+prostate cancer,2.0,"Prostatic Neoplasms, Castration-Resistant",CHEMBL1079742
+lung cancer,3.0,Lung Neoplasms,CHEMBL1079742
+endometrial cancer,2.0,Endometrial Neoplasms,CHEMBL1079742
+grade III meningioma,1.0,Meningioma,CHEMBL1079742
+malignant colon neoplasm,2.0,Colonic Neoplasms,CHEMBL1079742
+oropharyngeal carcinoma,1.0,Oropharyngeal Neoplasms,CHEMBL1079742
+rectum cancer,2.0,Rectal Neoplasms,CHEMBL1079175
+breast cancer,2.0,Breast Neoplasms,CHEMBL1079175
+lung cancer,2.0,Lung Neoplasms,CHEMBL1079175
+endometrial cancer,2.0,Endometrial Neoplasms,CHEMBL1079175
+malignant colon neoplasm,2.0,Colonic Neoplasms,CHEMBL1079175
+malignant glioma,2.0,Glioma,CHEMBL1079175
+skin cancer,1.0,Skin Neoplasms,CHEMBL1079742
+urinary bladder carcinoma,2.0,Urinary Bladder Neoplasms,CHEMBL1079742
+cholangiocarcinoma,2.0,Cholangiocarcinoma,CHEMBL1079742
+biliary tract cancer,3.0,Biliary Tract Neoplasms,CHEMBL1079742
+cancer,2.0,Neoplasms,CHEMBL1079742
+gallbladder cancer,2.0,Gallbladder Neoplasms,CHEMBL1079742
+cholangiocarcinoma,2.0,Cholangiocarcinoma,CHEMBL1079175
+triple-negative breast cancer,2.0,Triple Negative Breast Neoplasms,CHEMBL1079175
+cancer,1.0,Neoplasms,CHEMBL1079175
+gallbladder cancer,2.0,Gallbladder Neoplasms,CHEMBL1079175
+squamous cell carcinoma,2.0,"Carcinoma, Squamous Cell",CHEMBL1079742
+pancreatic neoplasm,4.0,Pancreatic Neoplasms,CHEMBL1079742
+bile duct carcinoma,2.0,Bile Duct Neoplasms,CHEMBL1079742
+brain cancer,2.0,Brain Neoplasms,CHEMBL1079742
+adult oligodendroglioma,1.0,Oligodendroglioma,CHEMBL1079742
+colorectal cancer,2.0,Colorectal Neoplasms,CHEMBL1079742
+adult hepatocellular carcinoma,2.0,Liver Neoplasms,CHEMBL1079742
+meningioma,1.0,Meningioma,CHEMBL1079742
+adult glioblastoma,2.0,Glioblastoma,CHEMBL1079742
+low grade glioma,1.0,Glioma,CHEMBL1079742
+squamous cell lung carcinoma,2.0,"Carcinoma, Squamous Cell",CHEMBL1079175
+pancreatic carcinoma,1.0,Pancreatic Neoplasms,CHEMBL1079175
+lymphoid leukemia,1.0,"Leukemia, Lymphoid",CHEMBL1079175
+gallbladder neoplasm,2.0,Gallbladder Neoplasms,CHEMBL1079175
+bile duct carcinoma,2.0,Bile Duct Neoplasms,CHEMBL1079175
+bile duct cancer,2.0,Bile Duct Neoplasms,CHEMBL1079175
+adult hepatocellular carcinoma,2.0,Liver Neoplasms,CHEMBL1079175
+carcinoma of liver and intrahepatic biliary tract,2.0,Liver Neoplasms,CHEMBL1079175
+neoplasm,2.0,Neoplasms,CHEMBL1091644
+small cell lung carcinoma,2.0,Small Cell Lung Carcinoma,CHEMBL1091644
+hepatocellular carcinoma,2.0,"Carcinoma, Hepatocellular",CHEMBL1091644
+prostate adenocarcinoma,2.0,Prostatic Neoplasms,CHEMBL1091644
+Ewing sarcoma,2.0,"Sarcoma, Ewing",CHEMBL1091644
+non-small cell lung carcinoma,2.0,"Carcinoma, Non-Small-Cell Lung",CHEMBL1091644
+head and neck malignant neoplasia,2.0,Head and Neck Neoplasms,CHEMBL1091644
+head and neck squamous cell carcinoma,1.0,"Carcinoma, Squamous Cell",CHEMBL1091644
+adrenal cortex carcinoma,3.0,Adrenal Cortex Neoplasms,CHEMBL1091644
+breast cancer,2.0,Breast Neoplasms,CHEMBL1091644
+ovarian cancer,1.0,Ovarian Neoplasms,CHEMBL1091644
+skin cancer,1.0,Skin Neoplasms,CHEMBL1091644
+squamous cell carcinoma,1.0,"Carcinoma, Squamous Cell",CHEMBL1091644
+colorectal cancer,1.0,Colorectal Neoplasms,CHEMBL1091644
+prostate cancer,2.0,"Prostatic Neoplasms, Castration-Resistant",CHEMBL1091644
+prostate adenocarcinoma,2.0,Prostatic Neoplasms,CHEMBL109480
+melanoma,2.0,Melanoma,CHEMBL109480
+chronic lymphocytic leukemia,1.0,"Leukemia, Lymphocytic, Chronic, B-Cell",CHEMBL109480
+Hodgkins lymphoma,2.0,Hodgkin Disease,CHEMBL109480
+cutaneous melanoma,2.0,Melanoma,CHEMBL109480
+leukemia,2.0,Leukemia,CHEMBL109480
+lymphoma,2.0,Lymphoma,CHEMBL109480
+neoplasm,2.0,Neoplasms,CHEMBL109480
+multiple myeloma,3.0,Multiple Myeloma,CHEMBL109480
+anaplastic large cell lymphoma,2.0,"Lymphoma, Large-Cell, Anaplastic",CHEMBL109480
+Mantle cell lymphoma,2.0,"Lymphoma, Mantle-Cell",CHEMBL109480
+angioimmunoblastic T-cell lymphoma,1.0,Immunoblastic Lymphadenopathy,CHEMBL109480
+Burkitts lymphoma,1.0,Burkitt Lymphoma,CHEMBL109480
+chondrosarcoma,1.0,Chondrosarcoma,CHEMBL109480
+diffuse large B-cell lymphoma,1.0,"Lymphoma, Large B-Cell, Diffuse",CHEMBL109480
+osteosarcoma,1.0,Osteosarcoma,CHEMBL109480
+head and neck malignant neoplasia,1.0,Head and Neck Neoplasms,CHEMBL109480
+Sezary's disease,1.0,Sezary Syndrome,CHEMBL109480
+mycosis fungoides,1.0,Mycosis Fungoides,CHEMBL109480
+"Lymphoma, AIDS-Related",1.0,"Lymphoma, AIDS-Related",CHEMBL109480
+MALT lymphoma,1.0,"Lymphoma, B-Cell, Marginal Zone",CHEMBL109480
+papillary thyroid carcinoma,2.0,Thyroid Neoplasms,CHEMBL109480
+chronic myeloproliferative disorder,2.0,Myeloproliferative Disorders,CHEMBL109480
+Waldenstrom macroglobulinemia,1.0,Waldenstrom Macroglobulinemia,CHEMBL109480
+lymphoblastic lymphoma,1.0,Precursor Cell Lymphoblastic Leukemia-Lymphoma,CHEMBL109480
+prolymphocytic leukemia,1.0,"Leukemia, Prolymphocytic",CHEMBL109480
+gastric cancer,1.0,Stomach Neoplasms,CHEMBL109480
+urinary bladder cancer,1.0,Urinary Bladder Neoplasms,CHEMBL109480
+kidney cancer,2.0,Kidney Neoplasms,CHEMBL109480
+breast cancer,2.0,Breast Neoplasms,CHEMBL109480
+ovarian cancer,1.0,Ovarian Neoplasms,CHEMBL109480
+prostate cancer,2.0,"Prostatic Neoplasms, Castration-Resistant",CHEMBL109480
+lung cancer,1.0,Lung Neoplasms,CHEMBL109480
+medullary thyroid gland carcinoma,2.0,"Carcinoma, Medullary",CHEMBL109480
+follicular lymphoma,1.0,"Lymphoma, Follicular",CHEMBL109480
+adult T-cell leukemia/lymphoma,1.0,"Leukemia-Lymphoma, Adult T-Cell",CHEMBL109480
+cancer,2.0,Neoplasms,CHEMBL109480
+follicular thyroid carcinoma,2.0,"Adenocarcinoma, Follicular",CHEMBL109480
+colorectal cancer,1.0,Colorectal Neoplasms,CHEMBL109480
+neoplasm,3.0,Neoplasms,CHEMBL1171837
+acute lymphoblastic leukemia,3.0,Precursor Cell Lymphoblastic Leukemia-Lymphoma,CHEMBL1171837
+chronic myelogenous leukemia,3.0,"Leukemia, Myelogenous, Chronic, BCR-ABL Positive",CHEMBL1171837
+leukemia,2.0,Leukemia,CHEMBL1171837
+non-small cell lung carcinoma,2.0,"Carcinoma, Non-Small-Cell Lung",CHEMBL1171837
+glioblastoma multiforme,2.0,Glioblastoma,CHEMBL1171837
+thyroid neoplasm,2.0,Thyroid Neoplasms,CHEMBL1171837
+myelodysplastic syndrome,1.0,Myelodysplastic Syndromes,CHEMBL1171837
+acute myeloid leukemia,2.0,"Leukemia, Myeloid, Acute",CHEMBL1171837
+small cell lung carcinoma,2.0,Small Cell Lung Carcinoma,CHEMBL1171837
+neoplasm,4.0,Neoplasms,CHEMBL1173055
+pancreatic carcinoma,2.0,Pancreatic Neoplasms,CHEMBL1173055
+Hereditary breast and ovarian cancer syndrome,2.0,Hereditary Breast and Ovarian Cancer Syndrome,CHEMBL1173055
+lung adenocarcinoma,2.0,Adenocarcinoma of Lung,CHEMBL1171837
+mesothelioma,2.0,Mesothelioma,CHEMBL1173055
+non-small cell lung carcinoma,1.0,"Carcinoma, Non-Small-Cell Lung",CHEMBL1173055
+"Blast Phase Chronic Myelogenous Leukemia, BCR-ABL1 Positive",2.0,Blast Crisis,CHEMBL1171837
+medullary thyroid gland carcinoma,2.0,"Carcinoma, Medullary",CHEMBL1171837
+small cell lung carcinoma,1.0,Small Cell Lung Carcinoma,CHEMBL1173055
+Uterine Carcinosarcoma,2.0,Retroviridae Infections,CHEMBL1173055
+gastric cancer,2.0,Stomach Neoplasms,CHEMBL1173055
+peritoneum cancer,3.0,Peritoneal Neoplasms,CHEMBL1173055
+fallopian tube cancer,3.0,Fallopian Tube Neoplasms,CHEMBL1173055
+cervical cancer,2.0,Uterine Cervical Neoplasms,CHEMBL1173055
+biliary tract cancer,2.0,Biliary Tract Neoplasms,CHEMBL1173055
+breast cancer,2.0,Breast Neoplasms,CHEMBL1173055
+ovarian cancer,3.0,Ovarian Neoplasms,CHEMBL1173055
+prostate cancer,3.0,"Prostatic Neoplasms, Castration-Resistant",CHEMBL1173055
+endometrial cancer,2.0,Endometrial Neoplasms,CHEMBL1173055
+leiomyosarcoma,2.0,Leiomyosarcoma,CHEMBL1173055
+gastrointestinal stromal tumor,2.0,Gastrointestinal Stromal Tumors,CHEMBL1171837
+cancer,4.0,Neoplasms,CHEMBL1173055
+pancreatic ductal adenocarcinoma,2.0,"Carcinoma, Pancreatic Ductal",CHEMBL1173055
+ankylosing spondylitis,4.0,"Spondylitis, Ankylosing",CHEMBL118
+breast carcinoma,3.0,Breast Neoplasms,CHEMBL118
+juvenile idiopathic arthritis,4.0,"Arthritis, Juvenile",CHEMBL118
+"osteoarthritis, knee",3.0,"Osteoarthritis, Knee",CHEMBL118
+pain,4.0,Pain,CHEMBL118
+rheumatoid arthritis,4.0,"Arthritis, Rheumatoid",CHEMBL118
+Familial adenomatous polyposis,4.0,Adenomatous Polyposis Coli,CHEMBL118
+preeclampsia,2.0,Pre-Eclampsia,CHEMBL118
+gout,3.0,Gout,CHEMBL118
+non-small cell lung carcinoma,3.0,"Carcinoma, Non-Small-Cell Lung",CHEMBL118
+mouth neoplasm,1.0,Mouth Neoplasms,CHEMBL118
+obesity,0.5,Obesity,CHEMBL118
+neoplasm,4.0,Neoplasms,CHEMBL118
+rheumatic disease,4.0,Rheumatic Diseases,CHEMBL118
+cervical adenocarcinoma,1.0,Uterine Cervical Neoplasms,CHEMBL118
+hypertension,3.0,Hypertension,CHEMBL118
+benign prostatic hyperplasia,2.0,Prostatic Hyperplasia,CHEMBL118
+colorectal adenoma,3.0,Adenoma,CHEMBL118
+neoplasm,3.0,Neoplasms,CHEMBL1173655
+head and neck squamous cell carcinoma,3.0,"Carcinoma, Squamous Cell",CHEMBL1173655
+squamous cell carcinoma,3.0,"Carcinoma, Squamous Cell",CHEMBL1173655
+non-small cell lung carcinoma,3.0,"Carcinoma, Non-Small-Cell Lung",CHEMBL1173655
+breast neoplasm,3.0,Breast Neoplasms,CHEMBL1173655
+liver disease,1.0,Liver Diseases,CHEMBL1173655
+nicotine dependence,3.0,Tobacco Use Disorder,CHEMBL118
+inflammation,1.0,Inflammation,CHEMBL118
+"osteoarthritis, hip",3.0,"Osteoarthritis, Hip",CHEMBL118
+prostate adenocarcinoma,2.0,Prostatic Neoplasms,CHEMBL118
+prostate adenocarcinoma,2.0,Prostatic Neoplasms,CHEMBL1173655
+upper aerodigestive tract neoplasm,3.0,Head and Neck Neoplasms,CHEMBL1173655
+glioblastoma multiforme,1.0,Glioblastoma,CHEMBL1173655
+small cell lung carcinoma,2.0,Small Cell Lung Carcinoma,CHEMBL1173655
+pancreatic carcinoma,1.0,Pancreatic Neoplasms,CHEMBL1173655
+uterine neoplasm,2.0,Uterine Neoplasms,CHEMBL1173655
+urogenital neoplasm,2.0,Urogenital Neoplasms,CHEMBL1173655
+colorectal neoplasm,2.0,Colorectal Neoplasms,CHEMBL1173655
+hepatocellular carcinoma,1.0,"Carcinoma, Hepatocellular",CHEMBL118
+monoclonal gammopathy,2.0,Paraproteinemias,CHEMBL118
+glioblastoma multiforme,2.0,Glioblastoma,CHEMBL118
+injury,3.0,Wounds and Injuries,CHEMBL118
+neuroblastoma,1.0,Neuroblastoma,CHEMBL118
+renal cell carcinoma,2.0,"Carcinoma, Renal Cell",CHEMBL118
+sarcoma,2.0,Sarcoma,CHEMBL118
+memory impairment,3.0,Memory Disorders,CHEMBL118
+ovarian carcinoma,2.0,Ovarian Neoplasms,CHEMBL118
+multiple myeloma,2.0,Multiple Myeloma,CHEMBL118
+pancreatic carcinoma,3.0,Pancreatic Neoplasms,CHEMBL118
+medulloblastoma,2.0,Medulloblastoma,CHEMBL118
+breast neoplasm,3.0,Breast Neoplasms,CHEMBL118
+ovarian neoplasm,2.0,Ovarian Neoplasms,CHEMBL118
+colorectal neoplasm,3.0,Colorectal Neoplasms,CHEMBL118
+colonic neoplasm,3.0,Colonic Neoplasms,CHEMBL118
+orthostatic hypotension,1.0,"Hypotension, Orthostatic",CHEMBL118
+temporomandibular joint disorder,2.0,Temporomandibular Joint Disorders,CHEMBL118
+neuropathic pain,2.0,Neuralgia,CHEMBL118
+head and neck malignant neoplasia,3.0,Head and Neck Neoplasms,CHEMBL118
+postpartum depression,3.0,"Depression, Postpartum",CHEMBL118
+rectum cancer,3.0,Rectal Neoplasms,CHEMBL118
+Graves ophthalmopathy,2.0,Graves Ophthalmopathy,CHEMBL118
+oral mucositis,2.0,Stomatitis,CHEMBL118
+colon carcinoma,3.0,Colonic Neoplasms,CHEMBL118
+colorectal carcinoma,3.0,Colorectal Neoplasms,CHEMBL118
+pain,4.0,Acute Pain,CHEMBL118
+endometriosis,1.0,Endometriosis,CHEMBL1173655
+esophageal squamous cell carcinoma,2.0,Esophageal Neoplasms,CHEMBL1173655
+metastatic neoplasm,1.0,Neoplasm Metastasis,CHEMBL1173655
+melanoma,2.0,Melanoma,CHEMBL118
+actinic keratosis,1.0,"Keratosis, Actinic",CHEMBL118
+spinal muscular atrophy,2.0,"Muscular Atrophy, Spinal",CHEMBL118
+macular degeneration,3.0,Macular Degeneration,CHEMBL118
+facial pain,2.0,Facial Pain,CHEMBL118
+rotator cuff tear,2.0,Rotator Cuff Injuries,CHEMBL118
+Chronic pain,3.0,Chronic Pain,CHEMBL118
+Dysmenorrhea,4.0,Dysmenorrhea,CHEMBL118
+gallbladder carcinoma,2.0,Gallbladder Neoplasms,CHEMBL1173655
+Renal insufficiency,1.0,Renal Insufficiency,CHEMBL1173655
+brain cancer,1.0,Brain Neoplasms,CHEMBL1173655
+breast cancer,3.0,Breast Neoplasms,CHEMBL1173655
+lung cancer,2.0,Lung Neoplasms,CHEMBL1173655
+lung neoplasm,2.0,Lung Neoplasms,CHEMBL1173655
+colorectal adenocarcinoma,3.0,Colorectal Neoplasms,CHEMBL118
+influenza,3.0,"Influenza, Human",CHEMBL118
+toothache,2.0,Toothache,CHEMBL118
+Central Nervous System Neoplasm,2.0,Central Nervous System Neoplasms,CHEMBL118
+Low back pain,3.0,Low Back Pain,CHEMBL118
+urinary bladder cancer,2.0,Urinary Bladder Neoplasms,CHEMBL118
+brain cancer,2.0,Brain Neoplasms,CHEMBL118
+major depressive disorder,0.5,"Depressive Disorder, Major",CHEMBL118
+peritoneum cancer,2.0,Peritoneal Neoplasms,CHEMBL118
+pharyngitis,3.0,Pharyngitis,CHEMBL118
+papilloma,2.0,Papilloma,CHEMBL118
+liver cancer,3.0,Liver Neoplasms,CHEMBL118
+uterine cancer,2.0,Uterine Neoplasms,CHEMBL118
+cervical cancer,1.0,Uterine Cervical Neoplasms,CHEMBL118
+breast carcinoma in situ,1.0,Breast Carcinoma In Situ,CHEMBL118
+breast cancer,3.0,Breast Neoplasms,CHEMBL118
+esophageal cancer,2.0,Esophageal Neoplasms,CHEMBL118
+ovarian cancer,2.0,Ovarian Neoplasms,CHEMBL118
+prostate cancer,2.0,"Prostatic Neoplasms, Castration-Resistant",CHEMBL118
+lung cancer,3.0,Lung Neoplasms,CHEMBL118
+malignant colon neoplasm,3.0,Colonic Neoplasms,CHEMBL118
+squamous cell intraepithelial neoplasia,2.0,Squamous Intraepithelial Lesions,CHEMBL118
+rectal carcinoma,3.0,Rectal Neoplasms,CHEMBL118
+oral squamous cell carcinoma,2.0,Squamous Cell Carcinoma of Head and Neck,CHEMBL118
+obsessive-compulsive disorder,2.0,Obsessive-Compulsive Disorder,CHEMBL118
+Hand-foot syndrome,3.0,Hand-Foot Syndrome,CHEMBL118
+Peptic ulcer,4.0,Peptic Ulcer,CHEMBL118
+depressive disorder,3.0,Depressive Disorder,CHEMBL118
+hemorrhage,4.0,Hemorrhage,CHEMBL118
+stroke,4.0,Stroke,CHEMBL118
+colorectal neoplasm,4.0,Adenomatous Polyposis Coli,CHEMBL118
+Back pain,2.0,Back Pain,CHEMBL118
+spondylitis,4.0,Spondylitis,CHEMBL118
+peptic ulcer disease,4.0,Peptic Ulcer,CHEMBL118
+COVID-19,2.0,Severe Acute Respiratory Syndrome,CHEMBL118
+chordoma,2.0,Chordoma,CHEMBL1173655
+chronic hepatitis B virus infection,2.0,"Hepatitis B, Chronic",CHEMBL118
+intracerebral hemorrhage,2.0,Cerebral Hemorrhage,CHEMBL118
+Alzheimer disease,3.0,Alzheimer Disease,CHEMBL118
+amyotrophic lateral sclerosis,2.0,Amyotrophic Lateral Sclerosis,CHEMBL118
+schizophrenia,2.0,Schizophrenia,CHEMBL118
+osteoarthritis,4.0,Osteoarthritis,CHEMBL118
+migraine disorder,4.0,Migraine Disorders,CHEMBL118
+Wilson disease,1.0,Hepatolenticular Degeneration,CHEMBL118
+lymphangioleiomyomatosis,2.0,Lymphangioleiomyomatosis,CHEMBL118
+tuberculosis,1.0,Tuberculosis,CHEMBL118
+neurofibromatosis type 1,2.0,Neurofibromatosis 1,CHEMBL118
+head and neck malignant neoplasia,3.0,Head and Neck Neoplasms,CHEMBL1173655
+cancer,3.0,Neoplasms,CHEMBL1173655
+bone fracture,1.0,"Fractures, Bone",CHEMBL118
+triple-negative breast cancer,1.0,Triple Negative Breast Neoplasms,CHEMBL118
+bipolar disorder,3.0,Bipolar Disorder,CHEMBL118
+cancer,4.0,Neoplasms,CHEMBL118
+familial adenomatous polyposis 1,4.0,Adenomatous Polyposis Coli,CHEMBL118
+uterine cervix carcinoma in situ,2.0,Uterine Cervical Dysplasia,CHEMBL118
+multiple myeloma,2.0,Multiple Myeloma,CHEMBL1173655
+stomach neoplasm,1.0,Stomach Neoplasms,CHEMBL1173655
+cholangiocarcinoma,1.0,Cholangiocarcinoma,CHEMBL1173655
+Paraganglioma,2.0,Paraganglioma,CHEMBL1173655
+myositis,1.0,Myositis,CHEMBL118
+anti-neutrophil antibody associated vasculitis,1.0,Anti-Neutrophil Cytoplasmic Antibody-Associated Vasculitis,CHEMBL118
+Paraganglioma,2.0,Paraganglioma,CHEMBL118
+subacute thyroiditis,3.0,"Thyroiditis, Subacute",CHEMBL118
+tonsillitis,2.0,Tonsillitis,CHEMBL118
+multiple sclerosis,2.0,Multiple Sclerosis,CHEMBL118
+colorectal cancer,3.0,Colorectal Neoplasms,CHEMBL118
+endometrial cancer,2.0,Endometrial Neoplasms,CHEMBL118
+nasopharyngeal carcinoma,3.0,Nasopharyngeal Carcinoma,CHEMBL118
+long COVID-19,2.0,Post-Acute COVID-19 Syndrome,CHEMBL118
+carcinoma,1.0,Carcinoma,CHEMBL1232461
+neoplasm,2.0,Neoplasms,CHEMBL1232461
+psoriasis,2.0,Psoriasis,CHEMBL1276127
+psoriasis vulgaris,2.0,Psoriasis,CHEMBL1276127
+neoplasm,4.0,Neoplasms,CHEMBL1289926
+renal cell carcinoma,4.0,"Carcinoma, Renal Cell",CHEMBL1289926
+adenoid cystic carcinoma,2.0,"Carcinoma, Adenoid Cystic",CHEMBL1289926
+carcinoid tumor,2.0,Carcinoid Tumor,CHEMBL1289926
+carcinoma,1.0,Carcinoma,CHEMBL1289926
+clear cell renal carcinoma,4.0,"Carcinoma, Renal Cell",CHEMBL1289926
+glioblastoma multiforme,2.0,Glioblastoma,CHEMBL1289926
+hepatocellular carcinoma,2.0,"Carcinoma, Hepatocellular",CHEMBL1289926
+thyroid neoplasm,2.0,Thyroid Neoplasms,CHEMBL1289926
+head and neck squamous cell carcinoma,2.0,"Carcinoma, Squamous Cell",CHEMBL1289926
+kidney neoplasm,3.0,Kidney Neoplasms,CHEMBL1289926
+non-small cell lung carcinoma,2.0,"Carcinoma, Non-Small-Cell Lung",CHEMBL1289926
+papillary renal cell carcinoma,4.0,"Carcinoma, Renal Cell",CHEMBL1289926
+HIV infection,4.0,HIV Infections,CHEMBL129
+neoplasm,3.0,Neoplasms,CHEMBL1289494
+hepatocellular carcinoma,2.0,"Carcinoma, Hepatocellular",CHEMBL1289494
+renal cell carcinoma,3.0,"Carcinoma, Renal Cell",CHEMBL1289494
+non-small cell lung carcinoma,1.0,"Carcinoma, Non-Small-Cell Lung",CHEMBL1289494
+glioblastoma multiforme,2.0,Glioblastoma,CHEMBL1289494
+melanoma,2.0,Melanoma,CHEMBL1289926
+malignant pleural mesothelioma,1.0,Mesothelioma,CHEMBL1289926
+neoplasm,4.0,Neoplasms,CHEMBL1289601
+liver disease,1.0,Liver Diseases,CHEMBL1289601
+non-small cell lung carcinoma,3.0,"Carcinoma, Non-Small-Cell Lung",CHEMBL1289601
+lymphoma,1.0,Lymphoma,CHEMBL1289601
+adenoid cystic carcinoma,2.0,"Carcinoma, Adenoid Cystic",CHEMBL1289601
+renal cell carcinoma,3.0,"Carcinoma, Renal Cell",CHEMBL1289601
+hepatocellular carcinoma,3.0,"Carcinoma, Hepatocellular",CHEMBL1289601
+melanoma,3.0,Melanoma,CHEMBL1289601
+endometrial neoplasm,3.0,Endometrial Neoplasms,CHEMBL1289601
+follicular thyroid carcinoma,2.0,"Adenocarcinoma, Follicular",CHEMBL1289601
+papillary thyroid carcinoma,3.0,Thyroid Neoplasms,CHEMBL1289601
+rectum cancer,1.0,Rectal Neoplasms,CHEMBL1289601
+HIV-1 infection,4.0,HIV Infections,CHEMBL129
+infection,2.0,Infections,CHEMBL129
+Kaposi's sarcoma,2.0,"Sarcoma, Kaposi",CHEMBL129
+lymphoma,2.0,Lymphoma,CHEMBL129
+AIDS,3.0,Acquired Immunodeficiency Syndrome,CHEMBL129
+AIDS dementia,3.0,AIDS Dementia Complex,CHEMBL129
+AIDS related complex,3.0,AIDS-Related Complex,CHEMBL129
+tropical spastic paraparesis,2.0,"Paraparesis, Tropical Spastic",CHEMBL129
+"Lymphoma, AIDS-Related",2.0,"Lymphoma, AIDS-Related",CHEMBL129
+primary biliary cirrhosis,2.0,"Liver Cirrhosis, Biliary",CHEMBL129
+Diarrhea,3.0,Diarrhea,CHEMBL129
+myelodysplastic syndrome,2.0,Myelodysplastic Syndromes,CHEMBL1289926
+acute myeloid leukemia,2.0,"Leukemia, Myeloid, Acute",CHEMBL1289926
+pancreatic neoplasm,2.0,Pancreatic Neoplasms,CHEMBL1289926
+breast neoplasm,1.0,Breast Neoplasms,CHEMBL1289926
+colorectal neoplasm,2.0,Colorectal Neoplasms,CHEMBL1289926
+nasopharyngeal neoplasm,2.0,Nasopharyngeal Neoplasms,CHEMBL1289926
+alveolar soft part sarcoma,2.0,"Sarcoma, Alveolar Soft Part",CHEMBL1289926
+adrenal cortex carcinoma,2.0,Adrenal Cortex Neoplasms,CHEMBL1289926
+gliosarcoma,1.0,Gliosarcoma,CHEMBL1289926
+colorectal carcinoma,2.0,Colorectal Neoplasms,CHEMBL1289926
+soft tissue sarcoma,2.0,Sarcoma,CHEMBL1289926
+lung adenocarcinoma,2.0,Adenocarcinoma of Lung,CHEMBL1289601
+urothelial carcinoma,3.0,Urinary Bladder Neoplasms,CHEMBL1289601
+intrahepatic cholangiocarcinoma,3.0,Cholangiocarcinoma,CHEMBL1289601
+prostate adenocarcinoma,2.0,Prostatic Neoplasms,CHEMBL1289926
+endometriosis,1.0,Endometriosis,CHEMBL1289926
+soft tissue sarcoma,2.0,Sarcoma,CHEMBL1289494
+fallopian tube cancer,2.0,Fallopian Tube Neoplasms,CHEMBL1289494
+breast cancer,1.0,Breast Neoplasms,CHEMBL1289494
+ovarian cancer,2.0,Ovarian Neoplasms,CHEMBL1289494
+prostate cancer,2.0,"Prostatic Neoplasms, Castration-Resistant",CHEMBL1289494
+head and neck squamous cell carcinoma,3.0,"Carcinoma, Squamous Cell",CHEMBL1289601
+mesothelioma,2.0,Mesothelioma,CHEMBL1289601
+osteosarcoma,2.0,Osteosarcoma,CHEMBL1289601
+kidney disease,1.0,Kidney Diseases,CHEMBL1289601
+cholangiocarcinoma,3.0,Cholangiocarcinoma,CHEMBL1289601
+neuroendocrine neoplasm,2.0,Neuroendocrine Tumors,CHEMBL1289601
+gastric cancer,2.0,Stomach Neoplasms,CHEMBL1289601
+thyroid cancer,3.0,Thyroid Neoplasms,CHEMBL1289601
+biliary tract cancer,2.0,Biliary Tract Neoplasms,CHEMBL1289601
+breast cancer,2.0,Breast Neoplasms,CHEMBL1289601
+esophageal cancer,3.0,Esophageal Neoplasms,CHEMBL1289601
+ovarian cancer,2.0,Ovarian Neoplasms,CHEMBL1289601
+endometrial cancer,3.0,Endometrial Neoplasms,CHEMBL1289601
+viral disease,4.0,Virus Diseases,CHEMBL129
+pregnancy,3.0,Pregnancy,CHEMBL129
+pneumocystosis,3.0,"Pneumonia, Pneumocystis",CHEMBL129
+Castleman disease,2.0,Castleman Disease,CHEMBL129
+adult T-cell leukemia/lymphoma,2.0,"Leukemia-Lymphoma, Adult T-Cell",CHEMBL129
+biliary tract neoplasm,2.0,Biliary Tract Neoplasms,CHEMBL1289926
+"Blast Phase Chronic Myelogenous Leukemia, BCR-ABL1 Positive",1.0,Blast Crisis,CHEMBL1289926
+gastric cancer,1.0,Stomach Neoplasms,CHEMBL1289926
+kidney cancer,3.0,Kidney Neoplasms,CHEMBL1289926
+salivary gland cancer,2.0,Salivary Gland Neoplasms,CHEMBL1289926
+prostate cancer,2.0,"Prostatic Neoplasms, Castration-Resistant",CHEMBL1289926
+endometrial cancer,2.0,Endometrial Neoplasms,CHEMBL1289926
+solitary fibrous tumor,2.0,Solitary Fibrous Tumors,CHEMBL1289926
+cholangiocarcinoma,1.0,Cholangiocarcinoma,CHEMBL1289494
+adenocarcinoma,2.0,Adenocarcinoma,CHEMBL1289601
+sarcoma,2.0,Sarcoma,CHEMBL1289601
+colorectal neoplasm,3.0,Colorectal Neoplasms,CHEMBL1289601
+leptomeningeal metastasis,2.0,Meningeal Carcinomatosis,CHEMBL1289601
+neuroendocrine carcinoma,2.0,"Carcinoma, Neuroendocrine",CHEMBL1289601
+COVID-19,3.0,Severe Acute Respiratory Syndrome,CHEMBL129
+renal carcinoma,4.0,"Carcinoma, Renal Cell",CHEMBL1289926
+small cell lung carcinoma,2.0,Small Cell Lung Carcinoma,CHEMBL1289601
+esophageal squamous cell carcinoma,3.0,Esophageal Neoplasms,CHEMBL1289601
+Merkel cell skin cancer,2.0,"Carcinoma, Merkel Cell",CHEMBL1289601
+cervical cancer,2.0,Uterine Cervical Neoplasms,CHEMBL1289601
+immunodeficiency disease,4.0,Autoimmune Diseases,CHEMBL129
+skin neoplasm,2.0,Skin Neoplasms,CHEMBL1289926
+gastric carcinoma,2.0,Stomach Neoplasms,CHEMBL1289601
+clear cell renal carcinoma,3.0,"Carcinoma, Renal Cell",CHEMBL1289601
+biliary tract neoplasm,2.0,Biliary Tract Neoplasms,CHEMBL1289601
+Central Nervous System Neoplasm,1.0,Central Nervous System Neoplasms,CHEMBL1289601
+Uterine Carcinosarcoma,2.0,Retroviridae Infections,CHEMBL1289601
+adrenal cortex carcinoma,2.0,Adrenal Cortex Neoplasms,CHEMBL1289601
+kidney cancer,2.0,Kidney Neoplasms,CHEMBL1289601
+severe combined immunodeficiency,1.0,Severe Combined Immunodeficiency,CHEMBL129
+tuberculosis,3.0,Tuberculosis,CHEMBL129
+metastasis,1.0,Neoplasm Metastasis,CHEMBL1289926
+gastrointestinal stromal tumor,2.0,Gastrointestinal Stromal Tumors,CHEMBL1289926
+gastric adenocarcinoma,2.0,Stomach Neoplasms,CHEMBL1289601
+Kaposi's sarcoma,2.0,"Sarcoma, Kaposi",CHEMBL1289601
+cervical carcinoma,2.0,Uterine Cervical Neoplasms,CHEMBL1289601
+Thymic Carcinoma,2.0,Thymoma,CHEMBL1289601
+endometrial carcinoma,3.0,Endometrial Neoplasms,CHEMBL1289601
+vulva cancer,2.0,Vulvar Neoplasms,CHEMBL1289601
+cancer,4.0,Neoplasms,CHEMBL1289601
+liver and intrahepatic bile duct neoplasm,2.0,Liver Neoplasms,CHEMBL1289601
+liver neoplasm,2.0,Liver Neoplasms,CHEMBL1289926
+cancer,4.0,Neoplasms,CHEMBL1289926
+renal cell adenocarcinoma,3.0,"Carcinoma, Renal Cell",CHEMBL1289494
+colorectal cancer,2.0,Colorectal Neoplasms,CHEMBL1289494
+glioblastoma multiforme,1.0,Glioblastoma,CHEMBL1289601
+malignant pleural mesothelioma,2.0,Mesothelioma,CHEMBL1289601
+ovarian carcinoma,2.0,Ovarian Neoplasms,CHEMBL1289601
+renal carcinoma,3.0,"Carcinoma, Renal Cell",CHEMBL1289601
+thyroid carcinoma,3.0,Thyroid Neoplasms,CHEMBL1289601
+breast neoplasm,2.0,Breast Neoplasms,CHEMBL1289601
+renal cell adenocarcinoma,3.0,"Carcinoma, Renal Cell",CHEMBL1289601
+Paraganglioma,2.0,Paraganglioma,CHEMBL1289601
+gastroesophageal junction adenocarcinoma,2.0,Adenocarcinoma,CHEMBL1289601
+pancreatic ductal adenocarcinoma,1.0,"Carcinoma, Pancreatic Ductal",CHEMBL1289601
+adrenal gland pheochromocytoma,2.0,Pheochromocytoma,CHEMBL1289926
+collecting duct carcinoma,4.0,"Carcinoma, Renal Cell",CHEMBL1289926
+stomach neoplasm,1.0,Stomach Neoplasms,CHEMBL1289926
+renal cell adenocarcinoma,4.0,"Carcinoma, Renal Cell",CHEMBL1289926
+Paraganglioma,2.0,Paraganglioma,CHEMBL1289926
+pancreatic ductal adenocarcinoma,3.0,"Carcinoma, Pancreatic Ductal",CHEMBL1289926
+non-small cell lung carcinoma,2.0,"Carcinoma, Non-Small-Cell Lung",CHEMBL1289926
+colorectal cancer,2.0,Colorectal Neoplasms,CHEMBL1289926
+lung neoplasm,2.0,Lung Neoplasms,CHEMBL1289926
+neoplasm,3.0,Neoplasms,CHEMBL1336
+hepatocellular carcinoma,3.0,"Carcinoma, Hepatocellular",CHEMBL1336
+acute myeloid leukemia,2.0,"Leukemia, Myeloid, Acute",CHEMBL1336
+lymphoma,1.0,Lymphoma,CHEMBL1336
+renal cell carcinoma,3.0,"Carcinoma, Renal Cell",CHEMBL1336
+sarcoma,2.0,Sarcoma,CHEMBL1336
+kidney neoplasm,3.0,Kidney Neoplasms,CHEMBL1336
+chronic lymphocytic leukemia,2.0,"Leukemia, Lymphocytic, Chronic, B-Cell",CHEMBL1336
+pancreatic carcinoma,2.0,Pancreatic Neoplasms,CHEMBL1336
+non-small cell lung carcinoma,3.0,"Carcinoma, Non-Small-Cell Lung",CHEMBL1336
+leukemia,2.0,Leukemia,CHEMBL1336
+portal hypertension,2.0,"Hypertension, Portal",CHEMBL1336
+thyroid carcinoma,3.0,Thyroid Neoplasms,CHEMBL1336
+Keloid,2.0,Keloid,CHEMBL1336
+squamous cell carcinoma,1.0,"Carcinoma, Squamous Cell",CHEMBL1336
+pulmonary arterial hypertension,1.0,"Hypertension, Pulmonary",CHEMBL1336
+osteosarcoma,2.0,Osteosarcoma,CHEMBL1336
+small cell lung carcinoma,2.0,Small Cell Lung Carcinoma,CHEMBL1336
+melanoma,3.0,Melanoma,CHEMBL1336
+testicular carcinoma,2.0,Testicular Neoplasms,CHEMBL1336
+carcinoma,3.0,Carcinoma,CHEMBL1336
+metastatic prostate cancer,2.0,Prostatic Neoplasms,CHEMBL1336
+myelodysplastic syndrome,2.0,Myelodysplastic Syndromes,CHEMBL1336
+acute promyelocytic leukemia,1.0,"Leukemia, Promyelocytic, Acute",CHEMBL1336
+adenocarcinoma,2.0,Adenocarcinoma,CHEMBL1336
+chronic myelogenous leukemia,2.0,"Leukemia, Myelogenous, Chronic, BCR-ABL Positive",CHEMBL1336
+glioblastoma multiforme,2.0,Glioblastoma,CHEMBL1336
+mesothelioma,2.0,Mesothelioma,CHEMBL1336
+neuroblastoma,2.0,Neuroblastoma,CHEMBL1336
+prostate adenocarcinoma,2.0,Prostatic Neoplasms,CHEMBL1336
+cervical carcinoma,1.0,Uterine Cervical Neoplasms,CHEMBL1336
+multiple myeloma,1.0,Multiple Myeloma,CHEMBL1336
+liver disease,1.0,Liver Diseases,CHEMBL1336
+anaplastic astrocytoma,1.0,Astrocytoma,CHEMBL1336
+anaplastic oligodendroglioma,1.0,Oligodendroglioma,CHEMBL1336
+rhabdomyosarcoma,2.0,Rhabdomyosarcoma,CHEMBL1336
+kidney disease,2.0,Kidney Diseases,CHEMBL1336
+thyroid neoplasm,3.0,Thyroid Neoplasms,CHEMBL1336
+pancreatic neoplasm,2.0,Pancreatic Neoplasms,CHEMBL1336
+ovarian neoplasm,2.0,Ovarian Neoplasms,CHEMBL1336
+colorectal neoplasm,2.0,Colorectal Neoplasms,CHEMBL1336
+nasopharyngeal neoplasm,2.0,Nasopharyngeal Neoplasms,CHEMBL1336
+upper aerodigestive tract neoplasm,2.0,Head and Neck Neoplasms,CHEMBL1336
+rectum cancer,1.0,Rectal Neoplasms,CHEMBL1336
+gliosarcoma,2.0,Gliosarcoma,CHEMBL1336
+soft tissue sarcoma,2.0,Sarcoma,CHEMBL1336
+acute lymphoblastic leukemia,1.0,Precursor Cell Lymphoblastic Leukemia-Lymphoma,CHEMBL1336
+follicular thyroid carcinoma,2.0,"Adenocarcinoma, Follicular",CHEMBL1336
+papillary thyroid carcinoma,3.0,Thyroid Neoplasms,CHEMBL1336
+small cell carcinoma,1.0,"Carcinoma, Small Cell",CHEMBL1336
+adrenal cortex carcinoma,2.0,Adrenal Cortex Neoplasms,CHEMBL1336
+Hepatoblastoma,3.0,Hepatoblastoma,CHEMBL1336
+neuroendocrine neoplasm,2.0,Neuroendocrine Tumors,CHEMBL1336
+thrombotic disease,1.0,Thrombosis,CHEMBL1336
+gastric cancer,2.0,Stomach Neoplasms,CHEMBL1336
+urinary bladder cancer,2.0,Urinary Bladder Neoplasms,CHEMBL1336
+thyroid cancer,3.0,Thyroid Neoplasms,CHEMBL1336
+kidney cancer,3.0,Kidney Neoplasms,CHEMBL1336
+liver cancer,3.0,Liver Neoplasms,CHEMBL1336
+breast cancer,3.0,Breast Neoplasms,CHEMBL1336
+ovarian cancer,2.0,Ovarian Neoplasms,CHEMBL1336
+prostate cancer,2.0,"Prostatic Neoplasms, Castration-Resistant",CHEMBL1336
+lung cancer,2.0,Lung Neoplasms,CHEMBL1336
+medullary thyroid gland carcinoma,2.0,"Carcinoma, Medullary",CHEMBL1336
+carcinoma of liver and intrahepatic biliary tract,3.0,Liver Neoplasms,CHEMBL1336
+Kaposi's sarcoma,1.0,"Sarcoma, Kaposi",CHEMBL1336
+brain neoplasm,1.0,Brain Neoplasms,CHEMBL1336
+gastrointestinal stromal tumor,2.0,Gastrointestinal Stromal Tumors,CHEMBL1336
+Malignant Pancreatic Neoplasm,2.0,Pancreatic Neoplasms,CHEMBL1336
+liver neoplasm,3.0,Liver Neoplasms,CHEMBL1336
+cancer,3.0,Neoplasms,CHEMBL1336
+plasma cell neoplasm,1.0,"Neoplasms, Plasma Cell",CHEMBL1336
+cholangiocarcinoma,1.0,Cholangiocarcinoma,CHEMBL1336
+bile duct carcinoma,2.0,Bile Duct Neoplasms,CHEMBL1336
+Uveal Melanoma,2.0,Uveal Melanoma,CHEMBL1336
+biliary tract cancer,1.0,Biliary Tract Neoplasms,CHEMBL1336
+gastroesophageal junction adenocarcinoma,2.0,Adenocarcinoma,CHEMBL1336
+myeloid leukemia,1.0,"Leukemia, Myeloid",CHEMBL1336
+salivary gland cancer,2.0,Salivary Gland Neoplasms,CHEMBL1336
+type 1 diabetes mellitus,2.0,"Diabetes Mellitus, Type 1",CHEMBL1336
+gallbladder cancer,2.0,Gallbladder Neoplasms,CHEMBL1336
+adult hepatocellular carcinoma,3.0,Liver Neoplasms,CHEMBL1336
+Hermansky-Pudlak syndrome,2.0,Hermanski-Pudlak Syndrome,CHEMBL1336
+acute leukemia of ambiguous lineage,2.0,"Leukemia, Biphenotypic, Acute",CHEMBL1336
+chronic lymphocytic leukemia,2.0,"Leukemia, Lymphocytic, Chronic, B-Cell",CHEMBL140
+myelodysplastic syndrome,1.0,Myelodysplastic Syndromes,CHEMBL140
+Crohn's disease,3.0,Crohn Disease,CHEMBL140
+neoplasm,2.0,Neoplasms,CHEMBL140
+periodontitis,3.0,Periodontitis,CHEMBL140
+ulcerative colitis,3.0,"Colitis, Ulcerative",CHEMBL140
+multiple myeloma,2.0,Multiple Myeloma,CHEMBL140
+pancreatic carcinoma,3.0,Pancreatic Neoplasms,CHEMBL140
+Cutaneous T-cell lymphoma,2.0,"Lymphoma, T-Cell, Cutaneous",CHEMBL140
+non-small cell lung carcinoma,1.0,"Carcinoma, Non-Small-Cell Lung",CHEMBL140
+nicotine dependence,3.0,Tobacco Use Disorder,CHEMBL140
+chronic kidney disease,3.0,"Renal Insufficiency, Chronic",CHEMBL140
+sclerosing cholangitis,1.0,"Cholangitis, Sclerosing",CHEMBL140
+colonic neoplasm,3.0,Colonic Neoplasms,CHEMBL140
+persian gulf syndrome,1.0,Persian Gulf Syndrome,CHEMBL140
+oral lichen planus,2.0,"Lichen Planus, Oral",CHEMBL140
+atrophic gastritis,2.0,"Gastritis, Atrophic",CHEMBL140
+dysplasia of cervix,1.0,Uterine Cervical Dysplasia,CHEMBL140
+intracranial subdural hematoma,0.5,"Hematoma, Subdural, Intracranial",CHEMBL140
+oral submucous fibrosis,2.0,Oral Submucous Fibrosis,CHEMBL140
+mucositis,1.0,Mucositis,CHEMBL140
+Proteinuria,3.0,Proteinuria,CHEMBL140
+Cognitive impairment,2.0,Cognitive Dysfunction,CHEMBL140
+Familial adenomatous polyposis,2.0,Adenomatous Polyposis Coli,CHEMBL140
+major depressive disorder,2.0,"Depressive Disorder, Major",CHEMBL14249
+cervical adenocarcinoma,2.0,Uterine Cervical Neoplasms,CHEMBL140
+cervical cancer,2.0,Uterine Cervical Neoplasms,CHEMBL140
+breast cancer,2.0,Breast Neoplasms,CHEMBL140
+prostate cancer,3.0,"Prostatic Neoplasms, Castration-Resistant",CHEMBL140
+endometrial cancer,2.0,Endometrial Neoplasms,CHEMBL140
+malignant colon neoplasm,3.0,Colonic Neoplasms,CHEMBL140
+radiodermatitis,2.0,Radiodermatitis,CHEMBL140
+rectal carcinoma,2.0,Rectal Neoplasms,CHEMBL140
+age-related macular degeneration,2.0,Macular Degeneration,CHEMBL140
+oral mucositis,3.0,Stomatitis,CHEMBL140
+depressive disorder,2.0,Depressive Disorder,CHEMBL14249
+Alzheimer disease,2.0,Alzheimer Disease,CHEMBL14249
+acute lymphoblastic leukemia,2.0,Precursor Cell Lymphoblastic Leukemia-Lymphoma,CHEMBL140
+Oral ulcer,0.5,Oral Ulcer,CHEMBL140
+Alzheimer disease,2.0,Alzheimer Disease,CHEMBL140
+asthma,2.0,Asthma,CHEMBL140
+type 1 diabetes mellitus,2.0,"Diabetes Mellitus, Type 1",CHEMBL140
+multiple sclerosis,2.0,Multiple Sclerosis,CHEMBL140
+Leber hereditary optic neuropathy,3.0,"Optic Atrophy, Hereditary, Leber",CHEMBL140
+cognition,2.0,Cognition,CHEMBL140
+lupus nephritis,2.0,Lupus Nephritis,CHEMBL140
+bipolar disorder,2.0,Bipolar Disorder,CHEMBL140
+cancer,2.0,Neoplasms,CHEMBL140
+systemic lupus erythematosus,2.0,"Lupus Erythematosus, Systemic",CHEMBL140
+cervical intraepithelial neoplasia,1.0,Uterine Cervical Dysplasia,CHEMBL140
+peripheral neuropathy,2.0,Peripheral Nervous System Diseases,CHEMBL140
+anogenital venereal wart,2.0,Condylomata Acuminata,CHEMBL140
+major depressive disorder,2.0,"Depressive Disorder, Major",CHEMBL140
+hypogonadism,1.0,Hypogonadism,CHEMBL140
+colorectal cancer,2.0,Colorectal Neoplasms,CHEMBL140
+Recurrent thrombophlebitis,4.0,Thrombosis,CHEMBL1466
+metastatic prostate cancer,2.0,Prostatic Neoplasms,CHEMBL1448
+rheumatoid arthritis,1.0,"Arthritis, Rheumatoid",CHEMBL1448
+neoplasm,1.0,Neoplasms,CHEMBL1442934
+Helminthiasis,4.0,Helminthiasis,CHEMBL1448
+malignant colon neoplasm,1.0,Colonic Neoplasms,CHEMBL1448
+Familial adenomatous polyposis,2.0,Adenomatous Polyposis Coli,CHEMBL1448
+COVID-19,3.0,Severe Acute Respiratory Syndrome,CHEMBL1448
+acute myeloid leukemia,1.0,"Leukemia, Myeloid, Acute",CHEMBL1448
+diabetic nephropathy,3.0,Diabetic Nephropathies,CHEMBL1448
+colorectal cancer,2.0,Colorectal Neoplasms,CHEMBL1448
+prostate cancer,1.0,"Prostatic Neoplasms, Castration-Resistant",CHEMBL1448
+sexual dysfunction,1.0,"Sexual Dysfunction, Physiological",CHEMBL150
+neoplasm,1.0,Neoplasms,CHEMBL1614710
+Immunodeficiency,2.0,Immunologic Deficiency Syndromes,CHEMBL1672002
+COVID-19,2.0,Severe Acute Respiratory Syndrome,CHEMBL1672002
+neoplasm,2.0,Neoplasms,CHEMBL1684984
+non-small cell lung carcinoma,3.0,"Carcinoma, Non-Small-Cell Lung",CHEMBL1738797
+liver disease,1.0,Liver Diseases,CHEMBL1738797
+neoplasm,4.0,Neoplasms,CHEMBL1738797
+glioblastoma multiforme,1.0,Glioblastoma,CHEMBL1738797
+central nervous system cancer,1.0,Glioma,CHEMBL1738797
+papillary thyroid carcinoma,2.0,Thyroid Neoplasms,CHEMBL1738797
+sarcoma,2.0,Sarcoma,CHEMBL1738797
+melanoma,2.0,Melanoma,CHEMBL1738797
+anaplastic large cell lymphoma,2.0,"Lymphoma, Large-Cell, Anaplastic",CHEMBL1738797
+salivary gland neoplasm,2.0,Salivary Gland Neoplasms,CHEMBL1738797
+brain neoplasm,2.0,Brain Neoplasms,CHEMBL1738797
+pancreatic neoplasm,2.0,Pancreatic Neoplasms,CHEMBL1738797
+ovarian neoplasm,2.0,Ovarian Neoplasms,CHEMBL1738797
+colorectal neoplasm,2.0,Colorectal Neoplasms,CHEMBL1738797
+upper aerodigestive tract neoplasm,2.0,Head and Neck Neoplasms,CHEMBL1738797
+cholangiocarcinoma,2.0,Cholangiocarcinoma,CHEMBL1738797
+bronchial neoplasm,2.0,Bronchial Neoplasms,CHEMBL1738797
+lung neoplasm,2.0,Lung Neoplasms,CHEMBL1738797
+lymphoid neoplasm,2.0,Hematologic Neoplasms,CHEMBL1738797
+neuroendocrine neoplasm,2.0,Neuroendocrine Tumors,CHEMBL1738797
+cancer,4.0,Neoplasms,CHEMBL1738797
+hepatocellular carcinoma,1.0,"Carcinoma, Hepatocellular",CHEMBL1738797
+respiratory system disease,2.0,Respiratory Tract Diseases,CHEMBL1738797
+thyroid neoplasm,2.0,Thyroid Neoplasms,CHEMBL1738797
+respiratory system neoplasm,2.0,Respiratory Tract Neoplasms,CHEMBL1738797
+digestive system neoplasm,2.0,Digestive System Neoplasms,CHEMBL1738797
+intestinal neoplasm,2.0,Intestinal Neoplasms,CHEMBL1738797
+neoplasm,4.0,Neoplasms,CHEMBL1789941
+head and neck squamous cell carcinoma,2.0,"Carcinoma, Squamous Cell",CHEMBL1789941
+leukemia,2.0,Leukemia,CHEMBL1789941
+primary myelofibrosis,3.0,Primary Myelofibrosis,CHEMBL1789941
+Hodgkins lymphoma,2.0,Hodgkin Disease,CHEMBL1789941
+breast carcinoma,2.0,Breast Neoplasms,CHEMBL1789941
+psoriasis,2.0,Psoriasis,CHEMBL1789941
+HIV infection,2.0,HIV Infections,CHEMBL1789941
+myeloproliferative disorder,3.0,Myeloproliferative Disorders,CHEMBL1789941
+chronic lymphocytic leukemia,2.0,"Leukemia, Lymphocytic, Chronic, B-Cell",CHEMBL1789941
+alopecia areata,2.0,Alopecia Areata,CHEMBL1789941
+rheumatoid arthritis,2.0,"Arthritis, Rheumatoid",CHEMBL1789941
+acute graft vs. host disease,3.0,Graft vs Host Disease,CHEMBL1789941
+Vitiligo,3.0,Vitiligo,CHEMBL1789941
+essential thrombocythemia,3.0,"Thrombocythemia, Essential",CHEMBL1789941
+polycythemia vera,3.0,Polycythemia Vera,CHEMBL1789941
+Cachexia,2.0,Cachexia,CHEMBL1789941
+acute lymphoblastic leukemia,2.0,Precursor Cell Lymphoblastic Leukemia-Lymphoma,CHEMBL1789941
+acute myeloid leukemia,2.0,"Leukemia, Myeloid, Acute",CHEMBL1789941
+atopic eczema,3.0,"Dermatitis, Atopic",CHEMBL1789941
+chronic myelogenous leukemia,2.0,"Leukemia, Myelogenous, Chronic, BCR-ABL Positive",CHEMBL1789941
+lymphoma,2.0,Lymphoma,CHEMBL1789941
+multiple myeloma,2.0,Multiple Myeloma,CHEMBL1789941
+pancreatic carcinoma,3.0,Pancreatic Neoplasms,CHEMBL1789941
+non-small cell lung carcinoma,2.0,"Carcinoma, Non-Small-Cell Lung",CHEMBL1789941
+non-Hodgkins lymphoma,1.0,"Lymphoma, Non-Hodgkin",CHEMBL1789941
+inflammatory breast carcinoma,2.0,Inflammatory Breast Neoplasms,CHEMBL1789941
+colorectal carcinoma,2.0,Colorectal Neoplasms,CHEMBL1789941
+T-cell acute lymphoblastic leukemia,1.0,"Leukemia, Biphenotypic, Acute",CHEMBL1789941
+glioblastoma multiforme,1.0,Glioblastoma,CHEMBL1789941
+lymphoid neoplasm,2.0,Hematologic Neoplasms,CHEMBL1789941
+lichen planus,2.0,Lichen Planus,CHEMBL1789941
+Hypereosinophilic syndrome,2.0,Hypereosinophilic Syndrome,CHEMBL1789941
+severe acute respiratory syndrome,3.0,Severe Acute Respiratory Syndrome,CHEMBL1789941
+breast cancer,2.0,Breast Neoplasms,CHEMBL1789941
+prostate cancer,2.0,"Prostatic Neoplasms, Castration-Resistant",CHEMBL1789941
+lung cancer,1.0,Lung Neoplasms,CHEMBL1789941
+classic Hodgkin lymphoma,2.0,Hodgkin Disease,CHEMBL1789941
+graft versus host disease,3.0,Graft vs Host Disease,CHEMBL1789941
+hemophagocytic syndrome,3.0,"Lymphohistiocytosis, Hemophagocytic",CHEMBL1789941
+myelofibrosis,3.0,Primary Myelofibrosis,CHEMBL1789941
+pneumonia,1.0,Pneumonia,CHEMBL1789941
+hidradenitis suppurativa,2.0,Hidradenitis Suppurativa,CHEMBL1789941
+necrobiosis lipoidica,2.0,Necrobiosis Lipoidica,CHEMBL1789941
+COVID-19,3.0,Severe Acute Respiratory Syndrome,CHEMBL1789941
+bronchiolitis obliterans,2.0,Bronchiolitis Obliterans,CHEMBL1789941
+discoid lupus erythematosus,2.0,"Lupus Erythematosus, Discoid",CHEMBL1789941
+macrophage activation syndrome,3.0,Macrophage Activation Syndrome,CHEMBL1789941
+Eczematoid dermatitis,4.0,Eczema,CHEMBL1789941
+dermatitis,1.0,Dermatitis,CHEMBL1789941
+beta-thalassemia major,2.0,beta-Thalassemia,CHEMBL1789941
+neuromyelitis optica,1.0,Neuromyelitis Optica,CHEMBL1789941
+anemia (phenotype),2.0,Anemia,CHEMBL1789941
+lichen disease,2.0,Lichen Sclerosus et Atrophicus,CHEMBL1789941
+seborrheic dermatitis,2.0,"Dermatitis, Seborrheic",CHEMBL1789941
+cancer,4.0,Neoplasms,CHEMBL1789941
+T-cell large granular lymphocyte leukemia,2.0,"Leukemia, Large Granular Lymphocytic",CHEMBL1789941
+chronic graft versus host disease,2.0,Bronchiolitis Obliterans Syndrome,CHEMBL1789941
+prurigo,3.0,Prurigo,CHEMBL1789941
+Paraganglioma,1.0,Paraganglioma,CHEMBL1789941
+Uveal Melanoma,1.0,Uveal Melanoma,CHEMBL1789941
+Histiocytosis,2.0,Histiocytosis,CHEMBL1789941
+inborn error of immunity,2.0,Primary Immunodeficiency Diseases,CHEMBL1789941
+pancreatic ductal adenocarcinoma,1.0,"Carcinoma, Pancreatic Ductal",CHEMBL1789941
+malignant atrophic papulosis,1.0,Malignant Atrophic Papulosis,CHEMBL1789941
+hematopoietic and lymphoid cell neoplasm,2.0,Hematologic Neoplasms,CHEMBL1789941
+neoplasm,1.0,Neoplasms,CHEMBL1822792
+cancer,1.0,Neoplasms,CHEMBL1822792
+cholangiocarcinoma,4.0,Cholangiocarcinoma,CHEMBL1834657
+neoplasm,1.0,Neoplasms,CHEMBL1834657
+intrahepatic cholangiocarcinoma,4.0,Cholangiocarcinoma,CHEMBL1834657
+glioblastoma multiforme,2.0,Glioblastoma,CHEMBL1852688
+neoplasm,4.0,Neoplasms,CHEMBL1852688
+melanoma,2.0,Melanoma,CHEMBL1852688
+cervical carcinoma,1.0,Uterine Cervical Neoplasms,CHEMBL1852688
+cholangiocarcinoma,3.0,Cholangiocarcinoma,CHEMBL1852688
+osteomalacia,2.0,Osteomalacia,CHEMBL1852688
+human papilloma virus infection,2.0,Papillomavirus Infections,CHEMBL1852688
+urinary bladder cancer,3.0,Urinary Bladder Neoplasms,CHEMBL1852688
+breast cancer,1.0,Breast Neoplasms,CHEMBL1852688
+oropharynx squamous cell carcinoma,2.0,Squamous Cell Carcinoma of Head and Neck,CHEMBL1852688
+Achondroplasia,2.0,Achondroplasia,CHEMBL1852688
+gastrointestinal stromal tumor,1.0,Gastrointestinal Stromal Tumors,CHEMBL1852688
+cancer,4.0,Neoplasms,CHEMBL1852688
+head and neck squamous cell carcinoma,2.0,"Carcinoma, Squamous Cell",CHEMBL1852688
+Paraganglioma,2.0,Paraganglioma,CHEMBL1852688
+breast carcinoma,4.0,Breast Neoplasms,CHEMBL189963
+Mantle cell lymphoma,2.0,"Lymphoma, Mantle-Cell",CHEMBL189963
+breast neoplasm,4.0,Breast Neoplasms,CHEMBL189963
+neoplasm,4.0,Neoplasms,CHEMBL1908391
+neoplasm,4.0,Neoplasms,CHEMBL189963
+non-Hodgkins lymphoma,1.0,"Lymphoma, Non-Hodgkin",CHEMBL189963
+rheumatoid arthritis,2.0,"Arthritis, Rheumatoid",CHEMBL1908391
+chronic progressive multiple sclerosis,3.0,"Multiple Sclerosis, Chronic Progressive",CHEMBL1908391
+hepatocellular carcinoma,2.0,"Carcinoma, Hepatocellular",CHEMBL189963
+liposarcoma,2.0,Liposarcoma,CHEMBL189963
+multiple myeloma,3.0,Multiple Myeloma,CHEMBL1908391
+metastatic melanoma,3.0,Melanoma,CHEMBL1908391
+psoriasis,2.0,Psoriasis,CHEMBL1908391
+pancreatic carcinoma,3.0,Pancreatic Neoplasms,CHEMBL1908391
+squamous cell lung carcinoma,3.0,"Carcinoma, Squamous Cell",CHEMBL189963
+head and neck squamous cell carcinoma,3.0,"Carcinoma, Squamous Cell",CHEMBL189963
+adenocarcinoma,2.0,Adenocarcinoma,CHEMBL189963
+glioblastoma multiforme,1.0,Glioblastoma,CHEMBL189963
+oligoastrocytoma,2.0,Oligodendroglioma,CHEMBL189963
+oligodendroglioma,2.0,Oligodendroglioma,CHEMBL189963
+squamous cell carcinoma,3.0,"Carcinoma, Squamous Cell",CHEMBL189963
+melanoma,2.0,Melanoma,CHEMBL189963
+multiple myeloma,1.0,Multiple Myeloma,CHEMBL189963
+thymus neoplasm,2.0,Thymus Neoplasms,CHEMBL189963
+non-small cell lung carcinoma,2.0,"Carcinoma, Non-Small-Cell Lung",CHEMBL189963
+pancreatic neuroendocrine tumor,2.0,Neuroendocrine Tumors,CHEMBL189963
+Ewing sarcoma,2.0,"Sarcoma, Ewing",CHEMBL189963
+acute lymphoblastic leukemia,1.0,Precursor Cell Lymphoblastic Leukemia-Lymphoma,CHEMBL189963
+acute myeloid leukemia,1.0,"Leukemia, Myeloid, Acute",CHEMBL189963
+pancreatic carcinoma,1.0,Pancreatic Neoplasms,CHEMBL189963
+urothelial carcinoma,2.0,Urinary Bladder Neoplasms,CHEMBL189963
+colon carcinoma,2.0,Colonic Neoplasms,CHEMBL189963
+soft tissue sarcoma,3.0,Sarcoma,CHEMBL189963
+Hereditary breast and ovarian cancer syndrome,1.0,Hereditary Breast and Ovarian Cancer Syndrome,CHEMBL189963
+Mastocytosis,2.0,Mastocytosis,CHEMBL1908391
+kidney disease,1.0,Kidney Diseases,CHEMBL189963
+breast ductal adenocarcinoma,1.0,"Carcinoma, Ductal",CHEMBL189963
+breast cancer,4.0,Breast Neoplasms,CHEMBL189963
+ovarian cancer,2.0,Ovarian Neoplasms,CHEMBL189963
+prostate cancer,2.0,"Prostatic Neoplasms, Castration-Resistant",CHEMBL189963
+lung cancer,1.0,Lung Neoplasms,CHEMBL189963
+endometrial cancer,2.0,Endometrial Neoplasms,CHEMBL189963
+ovarian cancer,2.0,Ovarian Neoplasms,CHEMBL1908391
+prostate cancer,3.0,"Prostatic Neoplasms, Castration-Resistant",CHEMBL1908391
+systemic mastocytosis,3.0,"Mastocytosis, Systemic",CHEMBL1908391
+lymphoma,2.0,Lymphoma,CHEMBL189963
+COVID-19,2.0,Severe Acute Respiratory Syndrome,CHEMBL1908391
+clear cell renal carcinoma,2.0,"Carcinoma, Renal Cell",CHEMBL189963
+osteosarcoma,2.0,Osteosarcoma,CHEMBL189963
+renal cell carcinoma,2.0,"Carcinoma, Renal Cell",CHEMBL189963
+chordoma,2.0,Chordoma,CHEMBL189963
+COVID-19,2.0,Severe Acute Respiratory Syndrome,CHEMBL189963
+Alzheimer disease,3.0,Alzheimer Disease,CHEMBL1908391
+amyotrophic lateral sclerosis,3.0,Amyotrophic Lateral Sclerosis,CHEMBL1908391
+asthma,3.0,Asthma,CHEMBL1908391
+multiple sclerosis,3.0,Multiple Sclerosis,CHEMBL1908391
+gastrointestinal stromal tumor,3.0,Gastrointestinal Stromal Tumors,CHEMBL1908391
+ovarian carcinoma,2.0,Ovarian Neoplasms,CHEMBL189963
+dedifferentiated liposarcoma,2.0,Liposarcoma,CHEMBL189963
+esophageal squamous cell carcinoma,2.0,Esophageal Neoplasms,CHEMBL189963
+HER2 Positive Breast Carcinoma,4.0,Breast Neoplasms,CHEMBL189963
+cancer,4.0,Neoplasms,CHEMBL189963
+breast ductal carcinoma in situ,2.0,"Carcinoma, Intraductal, Noninfiltrating",CHEMBL189963
+sarcoma,3.0,Sarcoma,CHEMBL189963
+breast disease,1.0,Breast Diseases,CHEMBL189963
+undifferentiated pleomorphic sarcoma,1.0,"Histiocytoma, Malignant Fibrous",CHEMBL189963
+urinary bladder cancer,2.0,Urinary Bladder Neoplasms,CHEMBL189963
+pancreatic ductal adenocarcinoma,1.0,"Carcinoma, Pancreatic Ductal",CHEMBL189963
+nasopharyngeal carcinoma,2.0,Nasopharyngeal Carcinoma,CHEMBL189963
+malignant tumor of neck,1.0,Head and Neck Neoplasms,CHEMBL189963
+leukemia,1.0,Leukemia,CHEMBL1952329
+non-Hodgkins lymphoma,1.0,"Lymphoma, Non-Hodgkin",CHEMBL1952329
+prostate cancer,1.0,"Prostatic Neoplasms, Castration-Resistant",CHEMBL1952329
+neoplasm,2.0,Neoplasms,CHEMBL1980297
+cancer,2.0,Neoplasms,CHEMBL1980297
+metastatic prostate cancer,2.0,Prostatic Neoplasms,CHEMBL2010872
+cancer,1.0,Neoplasms,CHEMBL2010872
+Thymoma,2.0,Thymoma,CHEMBL2017974
+Mantle cell lymphoma,2.0,"Lymphoma, Mantle-Cell",CHEMBL2017974
+neoplasm,2.0,Neoplasms,CHEMBL2017974
+chronic lymphocytic leukemia,2.0,"Leukemia, Lymphocytic, Chronic, B-Cell",CHEMBL2017974
+glioblastoma multiforme,2.0,Glioblastoma,CHEMBL2017974
+melanoma,2.0,Melanoma,CHEMBL2017974
+non-small cell lung carcinoma,2.0,"Carcinoma, Non-Small-Cell Lung",CHEMBL2017974
+liver disease,1.0,Liver Diseases,CHEMBL2017974
+head and neck squamous cell carcinoma,2.0,"Carcinoma, Squamous Cell",CHEMBL2017974
+leukemia,1.0,Leukemia,CHEMBL2017974
+diffuse large B-cell lymphoma,1.0,"Lymphoma, Large B-Cell, Diffuse",CHEMBL2017974
+small cell lung carcinoma,1.0,Small Cell Lung Carcinoma,CHEMBL2017974
+breast neoplasm,3.0,Breast Neoplasms,CHEMBL2017974
+kidney disease,1.0,Kidney Diseases,CHEMBL2017974
+head and neck malignant neoplasia,3.0,Head and Neck Neoplasms,CHEMBL2017974
+thyroid cancer,2.0,Thyroid Neoplasms,CHEMBL2017974
+cervical cancer,2.0,Uterine Cervical Neoplasms,CHEMBL2017974
+breast cancer,3.0,Breast Neoplasms,CHEMBL2017974
+esophageal cancer,2.0,Esophageal Neoplasms,CHEMBL2017974
+prostate cancer,2.0,"Prostatic Neoplasms, Castration-Resistant",CHEMBL2017974
+lung cancer,1.0,Lung Neoplasms,CHEMBL2017974
+endometrial cancer,2.0,Endometrial Neoplasms,CHEMBL2017974
+follicular lymphoma,1.0,"Lymphoma, Follicular",CHEMBL2017974
+myelofibrosis,1.0,Primary Myelofibrosis,CHEMBL2017974
+gastrointestinal stromal tumor,1.0,Gastrointestinal Stromal Tumors,CHEMBL2017974
+lymphoma,1.0,Lymphoma,CHEMBL2017974
+lymphoid leukemia,1.0,"Leukemia, Lymphoid",CHEMBL2017974
+colorectal cancer,1.0,Colorectal Neoplasms,CHEMBL2017974
+neoplasm,4.0,Neoplasms,CHEMBL2028663
+melanoma,3.0,Melanoma,CHEMBL2028663
+liver disease,1.0,Liver Diseases,CHEMBL2028663
+brain neoplasm,1.0,Brain Neoplasms,CHEMBL2028663
+cutaneous melanoma,3.0,Melanoma,CHEMBL2028663
+follicular thyroid carcinoma,2.0,"Adenocarcinoma, Follicular",CHEMBL2028663
+papillary thyroid carcinoma,3.0,Thyroid Neoplasms,CHEMBL2028663
+multiple myeloma,1.0,Multiple Myeloma,CHEMBL2028663
+metastatic melanoma,3.0,Melanoma,CHEMBL2028663
+thyroid carcinoma,3.0,Thyroid Neoplasms,CHEMBL2028663
+non-small cell lung carcinoma,2.0,"Carcinoma, Non-Small-Cell Lung",CHEMBL2028663
+Erdheim-Chester disease,2.0,Erdheim-Chester Disease,CHEMBL2028663
+kidney disease,1.0,Kidney Diseases,CHEMBL2028663
+thyroid cancer,3.0,Thyroid Neoplasms,CHEMBL2028663
+lung cancer,2.0,Lung Neoplasms,CHEMBL2028663
+ameloblastoma,3.0,Ameloblastoma,CHEMBL2028663
+undifferentiated carcinoma,2.0,Carcinoma,CHEMBL2028663
+malignant glioma,1.0,Glioma,CHEMBL2028663
+Craniopharyngioma,2.0,Craniopharyngioma,CHEMBL2028663
+cancer,4.0,Neoplasms,CHEMBL2028663
+Thyroid Gland Undifferentiated (Anaplastic) Carcinoma,2.0,"Thyroid Carcinoma, Anaplastic",CHEMBL2028663
+low grade glioma,1.0,Glioma,CHEMBL2028663
+malaria,2.0,Malaria,CHEMBL2041980
+Plasmodium falciparum malaria,1.0,"Malaria, Falciparum",CHEMBL2041980
+carcinoma,2.0,Carcinoma,CHEMBL2087361
+lung adenocarcinoma,2.0,Adenocarcinoma of Lung,CHEMBL2087361
+neoplasm,3.0,Neoplasms,CHEMBL2087361
+psoriasis,2.0,Psoriasis,CHEMBL2087361
+squamous cell lung carcinoma,2.0,"Carcinoma, Squamous Cell",CHEMBL2087361
+pancreatic carcinoma,1.0,Pancreatic Neoplasms,CHEMBL2087361
+non-small cell lung carcinoma,3.0,"Carcinoma, Non-Small-Cell Lung",CHEMBL2087361
+esophageal squamous cell carcinoma,2.0,Esophageal Neoplasms,CHEMBL2087361
+bronchial neoplasm,2.0,Bronchial Neoplasms,CHEMBL2087361
+breast cancer,2.0,Breast Neoplasms,CHEMBL2087361
+esophageal cancer,2.0,Esophageal Neoplasms,CHEMBL2087361
+lung cancer,3.0,Lung Neoplasms,CHEMBL2087361
+nasopharyngeal carcinoma,2.0,Nasopharyngeal Carcinoma,CHEMBL2087361
+rheumatoid arthritis,4.0,"Arthritis, Rheumatoid",CHEMBL2103743
+non-small cell lung carcinoma,2.0,"Carcinoma, Non-Small-Cell Lung",CHEMBL2105734
+diffuse large B-cell lymphoma,2.0,"Lymphoma, Large B-Cell, Diffuse",CHEMBL2105734
+neoplasm,4.0,Neoplasms,CHEMBL2105717
+renal cell carcinoma,3.0,"Carcinoma, Renal Cell",CHEMBL2105717
+prostate adenocarcinoma,2.0,Prostatic Neoplasms,CHEMBL2105717
+non-small cell lung carcinoma,3.0,"Carcinoma, Non-Small-Cell Lung",CHEMBL2105717
+hepatocellular carcinoma,3.0,"Carcinoma, Hepatocellular",CHEMBL2105717
+multiple myeloma,1.0,Multiple Myeloma,CHEMBL2105717
+liver disease,1.0,Liver Diseases,CHEMBL2105717
+acute myeloid leukemia,1.0,"Leukemia, Myeloid, Acute",CHEMBL2105717
+clear cell renal carcinoma,3.0,"Carcinoma, Renal Cell",CHEMBL2105717
+glioblastoma multiforme,2.0,Glioblastoma,CHEMBL2105717
+melanoma,2.0,Melanoma,CHEMBL2105717
+anaplastic astrocytoma,2.0,Astrocytoma,CHEMBL2105717
+pancreatic carcinoma,2.0,Pancreatic Neoplasms,CHEMBL2105717
+urogenital neoplasm,1.0,Urogenital Neoplasms,CHEMBL2105717
+melanoma,2.0,Melanoma,CHEMBL2105734
+non-Hodgkins lymphoma,2.0,"Lymphoma, Non-Hodgkin",CHEMBL2105734
+chromophobe renal cell carcinoma,3.0,"Carcinoma, Renal Cell",CHEMBL2105717
+follicular thyroid carcinoma,2.0,"Adenocarcinoma, Follicular",CHEMBL2105717
+papillary renal cell carcinoma,3.0,"Carcinoma, Renal Cell",CHEMBL2105717
+papillary thyroid carcinoma,3.0,Thyroid Neoplasms,CHEMBL2105717
+squamous cell carcinoma,1.0,"Carcinoma, Squamous Cell",CHEMBL2105717
+metastatic melanoma,2.0,Melanoma,CHEMBL2105717
+collecting duct carcinoma,3.0,"Carcinoma, Renal Cell",CHEMBL2105717
+urothelial carcinoma,2.0,Urinary Bladder Neoplasms,CHEMBL2105717
+adrenal cortex carcinoma,2.0,Adrenal Cortex Neoplasms,CHEMBL2105717
+prostate carcinoma,2.0,Prostatic Neoplasms,CHEMBL2105734
+carcinoid tumor,2.0,Carcinoid Tumor,CHEMBL2105717
+Uterine Carcinosarcoma,2.0,Retroviridae Infections,CHEMBL2105717
+intrahepatic cholangiocarcinoma,2.0,Cholangiocarcinoma,CHEMBL2105717
+soft tissue sarcoma,2.0,Sarcoma,CHEMBL2105717
+urinary bladder cancer,2.0,Urinary Bladder Neoplasms,CHEMBL2105717
+thyroid cancer,3.0,Thyroid Neoplasms,CHEMBL2105717
+cervical cancer,2.0,Uterine Cervical Neoplasms,CHEMBL2105717
+salivary gland cancer,2.0,Salivary Gland Neoplasms,CHEMBL2105717
+breast cancer,2.0,Breast Neoplasms,CHEMBL2105717
+prostate cancer,2.0,"Prostatic Neoplasms, Castration-Resistant",CHEMBL2105717
+medullary thyroid gland carcinoma,3.0,"Carcinoma, Medullary",CHEMBL2105717
+breast cancer,2.0,Breast Neoplasms,CHEMBL2105734
+prostate cancer,2.0,"Prostatic Neoplasms, Castration-Resistant",CHEMBL2105734
+neuroendocrine neoplasm,2.0,Neuroendocrine Tumors,CHEMBL2105717
+neuroendocrine carcinoma,2.0,"Carcinoma, Neuroendocrine",CHEMBL2105717
+discoid lupus erythematosus,0.5,"Lupus Erythematosus, Discoid",CHEMBL2103743
+pulmonary neuroendocrine tumor,2.0,Neuroendocrine Tumors,CHEMBL2105717
+rectum cancer,2.0,Rectal Neoplasms,CHEMBL2105717
+colon adenocarcinoma,2.0,"Pulmonary Disease, Chronic Obstructive",CHEMBL2105717
+psoriatic arthritis,4.0,"Arthritis, Psoriatic",CHEMBL2103743
+carcinoma,2.0,Carcinoma,CHEMBL2105717
+cutaneous melanoma,2.0,Melanoma,CHEMBL2105717
+osteosarcoma,2.0,Osteosarcoma,CHEMBL2105717
+gliosarcoma,1.0,Gliosarcoma,CHEMBL2105717
+kidney cancer,2.0,Kidney Neoplasms,CHEMBL2105717
+urinary bladder carcinoma,2.0,Urinary Bladder Neoplasms,CHEMBL2105717
+gastrointestinal stromal tumor,2.0,Gastrointestinal Stromal Tumors,CHEMBL2105717
+meningioma,2.0,Meningioma,CHEMBL2105717
+atopic eczema,1.0,"Dermatitis, Atopic",CHEMBL2103743
+cancer,4.0,Neoplasms,CHEMBL2105717
+cancer,1.0,Neoplasms,CHEMBL2105734
+ankylosing spondylitis,2.0,"Spondylitis, Ankylosing",CHEMBL2103743
+systemic lupus erythematosus,0.5,"Lupus Erythematosus, Systemic",CHEMBL2103743
+colorectal adenocarcinoma,2.0,Colorectal Neoplasms,CHEMBL2105717
+renal carcinoma,3.0,"Carcinoma, Renal Cell",CHEMBL2105717
+thyroid carcinoma,3.0,Thyroid Neoplasms,CHEMBL2105717
+bile duct carcinoma,2.0,Bile Duct Neoplasms,CHEMBL2105717
+renal cell adenocarcinoma,3.0,"Carcinoma, Renal Cell",CHEMBL2105717
+Malignant Pancreatic Neoplasm,2.0,Pancreatic Neoplasms,CHEMBL2105717
+liver cancer,2.0,Liver Neoplasms,CHEMBL2105717
+colorectal cancer,2.0,Colorectal Neoplasms,CHEMBL2105717
+lung cancer,2.0,Lung Neoplasms,CHEMBL2105717
+lung carcinoma,2.0,Lung Neoplasms,CHEMBL2105734
+neoplasm,1.0,Neoplasms,CHEMBL2133806
+myeloid leukemia,1.0,"Leukemia, Myeloid",CHEMBL2140408
+cancer,1.0,Neoplasms,CHEMBL2140408
+acute myeloid leukemia,1.0,"Leukemia, Myeloid, Acute",CHEMBL215152
+neoplasm,1.0,Neoplasms,CHEMBL215152
+small cell lung carcinoma,2.0,Small Cell Lung Carcinoma,CHEMBL215152
+type 2 diabetes mellitus,2.0,"Diabetes Mellitus, Type 2",CHEMBL2165615
+neoplasm,1.0,Neoplasms,CHEMBL2180604
+neoplasm,1.0,Neoplasms,CHEMBL2219422
+rheumatoid arthritis,3.0,"Arthritis, Rheumatoid",CHEMBL221959
+psoriatic arthritis,3.0,"Arthritis, Psoriatic",CHEMBL221959
+ulcerative colitis,3.0,"Colitis, Ulcerative",CHEMBL221959
+alopecia areata,2.0,Alopecia Areata,CHEMBL221959
+neoplasm,2.0,Neoplasms,CHEMBL2220486
+juvenile idiopathic arthritis,3.0,"Arthritis, Juvenile",CHEMBL221959
+psoriasis,3.0,Psoriasis,CHEMBL221959
+ankylosing spondylitis,3.0,"Spondylitis, Ankylosing",CHEMBL221959
+Crohn's disease,2.0,Crohn Disease,CHEMBL221959
+dermatomyositis,1.0,Dermatomyositis,CHEMBL221959
+systemic scleroderma,2.0,"Scleroderma, Systemic",CHEMBL221959
+chronic kidney disease,1.0,"Renal Insufficiency, Chronic",CHEMBL221959
+dry eye syndrome,2.0,Dry Eye Syndromes,CHEMBL221959
+leukemia,2.0,Leukemia,CHEMBL222280
+multiple myeloma,1.0,Multiple Myeloma,CHEMBL2219422
+Langerhans Cell Histiocytosis,2.0,"Histiocytosis, Langerhans-Cell",CHEMBL2219422
+small cell lung carcinoma,2.0,Small Cell Lung Carcinoma,CHEMBL2220486
+non-small cell lung carcinoma,2.0,"Carcinoma, Non-Small-Cell Lung",CHEMBL2220486
+injury,2.0,Wounds and Injuries,CHEMBL221959
+psoriasis vulgaris,3.0,Psoriasis,CHEMBL221959
+kidney disease,1.0,Kidney Diseases,CHEMBL221959
+pneumonia,2.0,Pneumonia,CHEMBL221959
+cutaneous lupus erythematosus,1.0,"Lupus Erythematosus, Cutaneous",CHEMBL221959
+extranodal nasal NK/T cell lymphoma,2.0,"Granuloma, Lethal Midline",CHEMBL221959
+prostate cancer,2.0,"Prostatic Neoplasms, Castration-Resistant",CHEMBL222280
+ovarian cancer,2.0,Ovarian Neoplasms,CHEMBL2219422
+breast cancer,2.0,Breast Neoplasms,CHEMBL2220486
+Sjogren syndrome,2.0,Sjogren's Syndrome,CHEMBL221959
+colitis,2.0,Colitis,CHEMBL221959
+pouchitis,2.0,Pouchitis,CHEMBL221959
+Myasthenia gravis,0.5,Myasthenia Gravis,CHEMBL221959
+polymyalgia rheumatica,3.0,Polymyalgia Rheumatica,CHEMBL221959
+COVID-19,3.0,Severe Acute Respiratory Syndrome,CHEMBL221959
+prostate cancer,1.0,"Prostatic Neoplasms, Castration-Resistant",CHEMBL2219422
+breast cancer,3.0,Breast Neoplasms,CHEMBL2219422
+female reproductive system neoplasm,1.0,"Genital Neoplasms, Female",CHEMBL2220486
+glioblastoma multiforme,3.0,Glioblastoma,CHEMBL221959
+myositis,2.0,Myositis,CHEMBL221959
+chronic granulomatous disease,1.0,"Granulomatous Disease, Chronic",CHEMBL221959
+sarcoidosis,1.0,Sarcoidosis,CHEMBL221959
+Down syndrome,2.0,Down Syndrome,CHEMBL221959
+granuloma annulare,1.0,Granuloma Annulare,CHEMBL221959
+Takayasu arteritis,3.0,Takayasu Arteritis,CHEMBL221959
+systemic lupus erythematosus,1.0,"Lupus Erythematosus, Systemic",CHEMBL221959
+cancer,1.0,Neoplasms,CHEMBL2219422
+cancer,2.0,Neoplasms,CHEMBL2220486
+toxic epidermal necrolysis,0.5,Stevens-Johnson Syndrome,CHEMBL221959
+cutaneous Leishmaniasis,2.0,"Leishmaniasis, Cutaneous",CHEMBL221959
+myocarditis,2.0,Myocarditis,CHEMBL221959
+lung cancer,2.0,Lung Neoplasms,CHEMBL2220486
+septic shock,3.0,"Shock, Septic",CHEMBL226345
+Skin ulcer,2.0,Skin Ulcer,CHEMBL230006
+apparent mineralocorticoid excess,2.0,"Mineralocorticoid Excess Syndrome, Apparent",CHEMBL230006
+major depressive disorder,1.0,"Depressive Disorder, Major",CHEMBL230006
+adenocarcinoma,2.0,Adenocarcinoma,CHEMBL2325741
+gastric adenocarcinoma,2.0,Stomach Neoplasms,CHEMBL2325741
+neoplasm,4.0,Neoplasms,CHEMBL2325741
+prostate adenocarcinoma,2.0,Prostatic Neoplasms,CHEMBL2325741
+squamous cell carcinoma,2.0,"Carcinoma, Squamous Cell",CHEMBL2325741
+non-small cell lung carcinoma,2.0,"Carcinoma, Non-Small-Cell Lung",CHEMBL2325741
+breast neoplasm,4.0,Breast Neoplasms,CHEMBL2325741
+Hereditary breast and ovarian cancer syndrome,1.0,Hereditary Breast and Ovarian Cancer Syndrome,CHEMBL2325741
+gastric cancer,2.0,Stomach Neoplasms,CHEMBL2325741
+cervical cancer,1.0,Uterine Cervical Neoplasms,CHEMBL2325741
+breast cancer,4.0,Breast Neoplasms,CHEMBL2325741
+prostate cancer,3.0,"Prostatic Neoplasms, Castration-Resistant",CHEMBL2325741
+multiple myeloma,2.0,Multiple Myeloma,CHEMBL2325741
+lymphoid neoplasm,1.0,Hematologic Neoplasms,CHEMBL2325741
+neoplasm of mature B-cells,2.0,"Lymphoma, Follicular",CHEMBL2325741
+triple-negative breast cancer,2.0,Triple Negative Breast Neoplasms,CHEMBL2325741
+cancer,4.0,Neoplasms,CHEMBL2325741
+uterine neoplasm,1.0,Uterine Neoplasms,CHEMBL2325741
+intracranial meningioma,2.0,Meningioma,CHEMBL2325741
+myelodysplastic syndrome,2.0,Myelodysplastic Syndromes,CHEMBL2364611
+hepatocellular carcinoma,2.0,"Carcinoma, Hepatocellular",CHEMBL2364611
+neoplasm,1.0,Neoplasms,CHEMBL2364611
+glioblastoma multiforme,2.0,Glioblastoma,CHEMBL2364611
+pancreatic carcinoma,1.0,Pancreatic Neoplasms,CHEMBL2364611
+pancreatic neoplasm,1.0,Pancreatic Neoplasms,CHEMBL2364611
+rectum cancer,2.0,Rectal Neoplasms,CHEMBL2364611
+metastasis,1.0,Neoplasm Metastasis,CHEMBL2364611
+prostate cancer,2.0,"Prostatic Neoplasms, Castration-Resistant",CHEMBL2364611
+triple-negative breast cancer,1.0,Triple Negative Breast Neoplasms,CHEMBL2364611
+Paraganglioma,1.0,Paraganglioma,CHEMBL2364611
+nasopharyngeal carcinoma,2.0,Nasopharyngeal Carcinoma,CHEMBL2364611
+non-Hodgkins lymphoma,1.0,"Lymphoma, Non-Hodgkin",CHEMBL2387080
+squamous cell lung carcinoma,2.0,"Carcinoma, Squamous Cell",CHEMBL2387080
+breast cancer,3.0,Breast Neoplasms,CHEMBL2387080
+multiple myeloma,2.0,Multiple Myeloma,CHEMBL2387080
+lung cancer,1.0,Lung Neoplasms,CHEMBL2387080
+triple-negative breast cancer,1.0,Triple Negative Breast Neoplasms,CHEMBL2387080
+age-related macular degeneration,1.0,Macular Degeneration,CHEMBL253969
+diabetic retinopathy,1.0,Diabetic Retinopathy,CHEMBL253969
+peritoneum cancer,2.0,Peritoneal Neoplasms,CHEMBL253969
+fallopian tube cancer,2.0,Fallopian Tube Neoplasms,CHEMBL253969
+ovarian cancer,2.0,Ovarian Neoplasms,CHEMBL253969
+lung neoplasm,1.0,Lung Neoplasms,CHEMBL253969
+neoplasm,3.0,Neoplasms,CHEMBL255863
+acute lymphoblastic leukemia,2.0,Precursor Cell Lymphoblastic Leukemia-Lymphoma,CHEMBL255863
+acute myeloid leukemia,2.0,"Leukemia, Myeloid, Acute",CHEMBL255863
+chronic myelogenous leukemia,3.0,"Leukemia, Myelogenous, Chronic, BCR-ABL Positive",CHEMBL255863
+melanoma,2.0,Melanoma,CHEMBL255863
+pulmonary arterial hypertension,2.0,"Hypertension, Pulmonary",CHEMBL255863
+cutaneous melanoma,2.0,Melanoma,CHEMBL255863
+leukemia,3.0,Leukemia,CHEMBL255863
+metastatic melanoma,2.0,Melanoma,CHEMBL255863
+soft tissue sarcoma,3.0,Sarcoma,CHEMBL255863
+cerebellar ataxia,2.0,Cerebellar Ataxia,CHEMBL255863
+myeloid leukemia,3.0,"Leukemia, Myeloid",CHEMBL255863
+breast cancer,1.0,Breast Neoplasms,CHEMBL255863
+graft versus host disease,2.0,Graft vs Host Disease,CHEMBL255863
+malignant colon neoplasm,0.5,Colonic Neoplasms,CHEMBL255863
+Alzheimer disease,3.0,Alzheimer Disease,CHEMBL255863
+Parkinson disease,2.0,Parkinson Disease,CHEMBL255863
+Huntington disease,1.0,Huntington Disease,CHEMBL255863
+chordoma,1.0,Chordoma,CHEMBL255863
+gastrointestinal stromal tumor,3.0,Gastrointestinal Stromal Tumors,CHEMBL255863
+Vestibular schwannoma,2.0,"Neuroma, Acoustic",CHEMBL255863
+cancer,3.0,Neoplasms,CHEMBL255863
+chronic graft versus host disease,1.0,Bronchiolitis Obliterans Syndrome,CHEMBL255863
+Paraganglioma,2.0,Paraganglioma,CHEMBL255863
+childhood acute lymphoblastic leukemia,2.0,Precursor Cell Lymphoblastic Leukemia-Lymphoma,CHEMBL255863
+low grade glioma,2.0,Glioma,CHEMBL255863
+"tenosynovial giant cell tumor, diffuse type",2.0,"Synovitis, Pigmented Villonodular",CHEMBL255863
+neoplasm,1.0,Neoplasms,CHEMBL258940
+chronic lymphocytic leukemia,2.0,"Leukemia, Lymphocytic, Chronic, B-Cell",CHEMBL269732
+hepatocellular carcinoma,3.0,"Carcinoma, Hepatocellular",CHEMBL269732
+Hodgkins lymphoma,3.0,Hodgkin Disease,CHEMBL269732
+myelodysplastic syndrome,2.0,Myelodysplastic Syndromes,CHEMBL269732
+acute lymphoblastic leukemia,2.0,Precursor Cell Lymphoblastic Leukemia-Lymphoma,CHEMBL269732
+acute myeloid leukemia,2.0,"Leukemia, Myeloid, Acute",CHEMBL269732
+atopic eczema,3.0,"Dermatitis, Atopic",CHEMBL269732
+chronic myelogenous leukemia,2.0,"Leukemia, Myelogenous, Chronic, BCR-ABL Positive",CHEMBL269732
+Crohn's disease,2.0,Crohn Disease,CHEMBL269732
+diabetes mellitus,2.0,Diabetes Mellitus,CHEMBL269732
+diffuse large B-cell lymphoma,2.0,"Lymphoma, Large B-Cell, Diffuse",CHEMBL269732
+reproductive system disease,1.0,"Paget Disease, Extramammary",CHEMBL269732
+infertility,3.0,Infertility,CHEMBL269732
+injury,3.0,Wounds and Injuries,CHEMBL269732
+leukemia,2.0,Leukemia,CHEMBL269732
+lymphoma,2.0,Lymphoma,CHEMBL269732
+neoplasm,2.0,Neoplasms,CHEMBL269732
+neuroblastoma,2.0,Neuroblastoma,CHEMBL269732
+psoriasis,3.0,Psoriasis,CHEMBL269732
+rheumatoid arthritis,3.0,"Arthritis, Rheumatoid",CHEMBL269732
+sarcoma,2.0,Sarcoma,CHEMBL269732
+systemic scleroderma,2.0,"Scleroderma, Systemic",CHEMBL269732
+ulcerative colitis,3.0,"Colitis, Ulcerative",CHEMBL269732
+pulmonary arterial hypertension,2.0,"Hypertension, Pulmonary",CHEMBL269732
+age-related macular degeneration,2.0,Macular Degeneration,CHEMBL269732
+multiple myeloma,2.0,Multiple Myeloma,CHEMBL269732
+liver disease,2.0,Liver Diseases,CHEMBL269732
+encephalomyelitis,2.0,Encephalomyelitis,CHEMBL269732
+lymphoid neoplasm,2.0,Hematologic Neoplasms,CHEMBL269732
+primary myelofibrosis,2.0,Primary Myelofibrosis,CHEMBL269732
+hepatitis C virus infection,2.0,Hepatitis C,CHEMBL269732
+kidney disease,3.0,Kidney Diseases,CHEMBL269732
+heart disease,3.0,Heart Diseases,CHEMBL269732
+lung disease,2.0,Lung Diseases,CHEMBL269732
+cutaneous lupus erythematosus,2.0,"Lupus Erythematosus, Cutaneous",CHEMBL269732
+colitis,2.0,Colitis,CHEMBL269732
+chronic kidney disease,3.0,"Renal Insufficiency, Chronic",CHEMBL269732
+IGA glomerulonephritis,2.0,"Glomerulonephritis, IGA",CHEMBL269732
+Vitiligo,3.0,Vitiligo,CHEMBL269732
+chronic hepatitis C virus infection,2.0,"Hepatitis C, Chronic",CHEMBL269732
+focal segmental glomerulosclerosis,2.0,"Glomerulosclerosis, Focal Segmental",CHEMBL269732
+nephrotic syndrome,3.0,Nephrotic Syndrome,CHEMBL269732
+venous thromboembolism,1.0,Venous Thromboembolism,CHEMBL269732
+acute graft vs. host disease,3.0,Graft vs Host Disease,CHEMBL269732
+Myasthenia gravis,3.0,Myasthenia Gravis,CHEMBL269732
+Autoimmune Hepatitis,2.0,"Hepatitis, Autoimmune",CHEMBL269732
+lupus nephritis,3.0,Lupus Nephritis,CHEMBL269732
+non-Hodgkins lymphoma,3.0,"Lymphoma, Non-Hodgkin",CHEMBL269732
+plasma cell leukemia,1.0,"Leukemia, Plasma Cell",CHEMBL269732
+severe aplastic anemia,2.0,"Anemia, Aplastic",CHEMBL269732
+allergic conjunctivitis,2.0,"Conjunctivitis, Allergic",CHEMBL269732
+aspergillosis,1.0,Aspergillosis,CHEMBL269732
+bronchiolitis obliterans,3.0,Bronchiolitis Obliterans,CHEMBL269732
+Juvenile Myelomonocytic Leukemia,2.0,"Leukemia, Myelomonocytic, Juvenile",CHEMBL269732
+Vulvar Lichen Sclerosus,2.0,Vulvar Lichen Sclerosus,CHEMBL269732
+epidermolysis bullosa,2.0,Epidermolysis Bullosa,CHEMBL269732
+seborrheic dermatitis,3.0,"Dermatitis, Seborrheic",CHEMBL269732
+Sezary's disease,2.0,Sezary Syndrome,CHEMBL269732
+acute kidney tubular necrosis,1.0,"Kidney Tubular Necrosis, Acute",CHEMBL269732
+mycosis fungoides,2.0,Mycosis Fungoides,CHEMBL269732
+Mantle cell lymphoma,2.0,"Lymphoma, Mantle-Cell",CHEMBL269732
+scleroderma,1.0,"Scleroderma, Localized",CHEMBL269732
+Aplastic anemia,2.0,"Anemia, Aplastic",CHEMBL269732
+Hypercholesterolemia,1.0,Hypercholesterolemia,CHEMBL269732
+Beta-thalassemia,1.0,beta-Thalassemia,CHEMBL269732
+unspecified peripheral T-cell lymphoma,2.0,"Lymphoma, T-Cell, Peripheral",CHEMBL269732
+angioimmunoblastic T-cell lymphoma,2.0,Immunoblastic Lymphadenopathy,CHEMBL269732
+Burkitts lymphoma,2.0,Burkitt Lymphoma,CHEMBL269732
+polycythemia vera,2.0,Polycythemia Vera,CHEMBL269732
+anaplastic large cell lymphoma,2.0,"Lymphoma, Large-Cell, Anaplastic",CHEMBL269732
+myeloproliferative disorder,2.0,Myeloproliferative Disorders,CHEMBL269732
+membranous glomerulonephritis,3.0,"Glomerulonephritis, Membranous",CHEMBL269732
+vasculitis,1.0,Vasculitis,CHEMBL269732
+oral lichen planus,2.0,"Lichen Planus, Oral",CHEMBL269732
+Waldenstrom macroglobulinemia,2.0,Waldenstrom Macroglobulinemia,CHEMBL269732
+peripheral nerve injury,1.0,Peripheral Nerve Injuries,CHEMBL269732
+Langerhans Cell Histiocytosis,2.0,"Histiocytosis, Langerhans-Cell",CHEMBL269732
+chronic myelomonocytic leukemia,2.0,"Leukemia, Myelomonocytic, Chronic",CHEMBL269732
+kidney failure,3.0,Renal Insufficiency,CHEMBL269732
+chronic myeloproliferative disorder,2.0,Myeloproliferative Disorders,CHEMBL269732
+childhood acute lymphoblastic leukemia,2.0,Precursor Cell Lymphoblastic Leukemia-Lymphoma,CHEMBL269732
+lymphoblastic lymphoma,2.0,Precursor Cell Lymphoblastic Leukemia-Lymphoma,CHEMBL269732
+kidney cancer,2.0,Kidney Neoplasms,CHEMBL269732
+skin cancer,3.0,Skin Neoplasms,CHEMBL269732
+prostate cancer,2.0,"Prostatic Neoplasms, Castration-Resistant",CHEMBL269732
+graft versus host disease,3.0,Graft vs Host Disease,CHEMBL269732
+follicular lymphoma,2.0,"Lymphoma, Follicular",CHEMBL269732
+T-cell large granular lymphocyte leukemia,2.0,"Leukemia, Large Granular Lymphocytic",CHEMBL269732
+adult T-cell leukemia/lymphoma,2.0,"Leukemia-Lymphoma, Adult T-Cell",CHEMBL269732
+extranodal nasal NK/T cell lymphoma,2.0,"Granuloma, Lethal Midline",CHEMBL269732
+neuroepithelial neoplasm,0.5,"Neoplasms, Neuroepithelial",CHEMBL269732
+hematopoietic and lymphoid cell neoplasm,2.0,Hematologic Neoplasms,CHEMBL269732
+myelofibrosis,2.0,Primary Myelofibrosis,CHEMBL269732
+autoimmune thrombocytopenic purpura,2.0,"Purpura, Thrombocytopenic, Idiopathic",CHEMBL269732
+"Blast Phase Chronic Myelogenous Leukemia, BCR-ABL1 Positive",1.0,Blast Crisis,CHEMBL269732
+lipoid nephrosis,2.0,"Nephrosis, Lipoid",CHEMBL269732
+Respiratory Syncytial Virus Infection,1.0,Respiratory Syncytial Virus Infections,CHEMBL269732
+COVID-19,3.0,Severe Acute Respiratory Syndrome,CHEMBL269732
+hematologic disease,1.0,Hematologic Diseases,CHEMBL269732
+edema,2.0,Edema,CHEMBL269732
+hematopoietic and lymphoid system neoplasm,2.0,Hematologic Neoplasms,CHEMBL269732
+myelodysplastic/myeloproliferative disease,2.0,Myelodysplastic-Myeloproliferative Diseases,CHEMBL269732
+MALT lymphoma,2.0,"Lymphoma, B-Cell, Marginal Zone",CHEMBL269732
+infection,1.0,Infections,CHEMBL269732
+ischemia reperfusion injury,2.0,Reperfusion Injury,CHEMBL269732
+acute pancreatitis,3.0,Pancreatitis,CHEMBL269732
+bone marrow failure syndrome,2.0,Bone Marrow Failure Disorders,CHEMBL269732
+alopecia,1.0,Alopecia,CHEMBL269732
+amyotrophic lateral sclerosis,2.0,Amyotrophic Lateral Sclerosis,CHEMBL269732
+asthma,2.0,Asthma,CHEMBL269732
+type 1 diabetes mellitus,3.0,"Diabetes Mellitus, Type 1",CHEMBL269732
+multiple sclerosis,2.0,Multiple Sclerosis,CHEMBL269732
+Shwachman-Diamond syndrome,2.0,Shwachman-Diamond Syndrome,CHEMBL269732
+Wiskott-Aldrich syndrome,2.0,Wiskott-Aldrich Syndrome,CHEMBL269732
+sickle cell anemia,2.0,"Anemia, Sickle Cell",CHEMBL269732
+Diamond-Blackfan anemia,2.0,"Anemia, Diamond-Blackfan",CHEMBL269732
+severe combined immunodeficiency,2.0,Severe Combined Immunodeficiency,CHEMBL269732
+22q11.2 deletion syndrome,1.0,DiGeorge Syndrome,CHEMBL269732
+lymphedema,2.0,Lymphedema,CHEMBL269732
+Sjogren syndrome,2.0,Sjogren's Syndrome,CHEMBL269732
+skin disease,2.0,Skin Diseases,CHEMBL269732
+alopecia areata,1.0,Alopecia Areata,CHEMBL269732
+medication adherence behavior,3.0,Medication Adherence,CHEMBL269732
+cancer,2.0,Neoplasms,CHEMBL269732
+chronic graft versus host disease,2.0,Bronchiolitis Obliterans Syndrome,CHEMBL269732
+paroxysmal nocturnal hemoglobinuria,2.0,Hemoglobinuria,CHEMBL269732
+diabetes mellitus,1.0,Diabetes Mellitus,CHEMBL269538
+plasma cell neoplasm,2.0,"Neoplasms, Plasma Cell",CHEMBL269732
+lymphoid leukemia,1.0,"Leukemia, Lymphoid",CHEMBL269732
+myeloid leukemia,1.0,"Leukemia, Myeloid",CHEMBL269732
+chronic renal failure syndrome,3.0,"Kidney Failure, Chronic",CHEMBL269732
+liver failure,2.0,Liver Failure,CHEMBL269732
+hepatitis B virus infection,2.0,"Hepatitis B, Chronic",CHEMBL271475
+neoplasm,1.0,Neoplasms,CHEMBL270995
+renal cell carcinoma,2.0,"Carcinoma, Renal Cell",CHEMBL270995
+hepatocellular carcinoma,1.0,"Carcinoma, Hepatocellular",CHEMBL270995
+Herpes simplex infection,2.0,Herpes Simplex,CHEMBL271475
+cancer,1.0,Neoplasms,CHEMBL270995
+cervical carcinoma,2.0,Uterine Cervical Neoplasms,CHEMBL270995
+colorectal cancer,3.0,Colorectal Neoplasms,CHEMBL270995
+neoplasm,1.0,Neoplasms,CHEMBL274654
+hepatocellular carcinoma,3.0,"Carcinoma, Hepatocellular",CHEMBL274654
+multiple myeloma,1.0,Multiple Myeloma,CHEMBL274654
+pancreatic carcinoma,1.0,Pancreatic Neoplasms,CHEMBL274654
+gastric cancer,1.0,Stomach Neoplasms,CHEMBL274654
+kidney cancer,1.0,Kidney Neoplasms,CHEMBL274654
+breast cancer,1.0,Breast Neoplasms,CHEMBL274654
+prostate cancer,1.0,"Prostatic Neoplasms, Castration-Resistant",CHEMBL274654
+lung cancer,1.0,Lung Neoplasms,CHEMBL274654
+colorectal cancer,1.0,Colorectal Neoplasms,CHEMBL274654
+renal cell carcinoma,2.0,"Carcinoma, Renal Cell",CHEMBL276711
+mesothelioma,2.0,Mesothelioma,CHEMBL276711
+melanoma,2.0,Melanoma,CHEMBL276711
+cutaneous melanoma,2.0,Melanoma,CHEMBL276711
+neoplasm,1.0,Neoplasms,CHEMBL276711
+sarcoma,2.0,Sarcoma,CHEMBL276711
+multiple myeloma,2.0,Multiple Myeloma,CHEMBL276711
+head and neck malignant neoplasia,1.0,Head and Neck Neoplasms,CHEMBL276711
+myelodysplastic syndrome,1.0,Myelodysplastic Syndromes,CHEMBL279115
+acute myeloid leukemia,1.0,"Leukemia, Myeloid, Acute",CHEMBL279115
+leukemia,2.0,Leukemia,CHEMBL279115
+colorectal adenocarcinoma,3.0,Colorectal Neoplasms,CHEMBL276711
+Central Nervous System Neoplasm,1.0,Central Nervous System Neoplasms,CHEMBL276711
+rectum cancer,1.0,Rectal Neoplasms,CHEMBL276711
+kidney cancer,2.0,Kidney Neoplasms,CHEMBL276711
+cervical cancer,2.0,Uterine Cervical Neoplasms,CHEMBL276711
+breast cancer,1.0,Breast Neoplasms,CHEMBL276711
+prostate cancer,2.0,"Prostatic Neoplasms, Castration-Resistant",CHEMBL276711
+malignant colon neoplasm,1.0,Colonic Neoplasms,CHEMBL276711
+plasma cell neoplasm,2.0,"Neoplasms, Plasma Cell",CHEMBL276711
+colorectal cancer,3.0,Colorectal Neoplasms,CHEMBL276711
+acne,4.0,Acne Vulgaris,CHEMBL290106
+Helminthiasis,4.0,Helminthiasis,CHEMBL290106
+Barrett's esophagus,1.0,Barrett Esophagus,CHEMBL297453
+benign prostatic hyperplasia,2.0,Prostatic Hyperplasia,CHEMBL297453
+leukemia,1.0,Leukemia,CHEMBL297453
+neoplasm,1.0,Neoplasms,CHEMBL297453
+prostate adenocarcinoma,1.0,Prostatic Neoplasms,CHEMBL297453
+HIV infection,1.0,HIV Infections,CHEMBL297453
+idiopathic pulmonary fibrosis,1.0,Idiopathic Pulmonary Fibrosis,CHEMBL297453
+Down syndrome,2.0,Down Syndrome,CHEMBL297453
+endometriosis,2.0,Endometriosis,CHEMBL297453
+multiple myeloma,2.0,Multiple Myeloma,CHEMBL297453
+cirrhosis of liver,2.0,Liver Cirrhosis,CHEMBL297453
+non-small cell lung carcinoma,1.0,"Carcinoma, Non-Small-Cell Lung",CHEMBL297453
+osteoporosis,1.0,Osteoporosis,CHEMBL297453
+relapsing-remitting multiple sclerosis,1.0,"Multiple Sclerosis, Relapsing-Remitting",CHEMBL297453
+anogenital venereal wart,3.0,Condylomata Acuminata,CHEMBL297453
+oral lichen planus,3.0,"Lichen Planus, Oral",CHEMBL297453
+multiple system atrophy,3.0,Multiple System Atrophy,CHEMBL297453
+Dystrophic epidermolysis bullosa,2.0,Epidermolysis Bullosa Dystrophica,CHEMBL297453
+breast ductal carcinoma in situ,2.0,"Carcinoma, Intraductal, Noninfiltrating",CHEMBL297453
+uterine fibroid,3.0,Leiomyoma,CHEMBL297453
+urinary bladder cancer,2.0,Urinary Bladder Neoplasms,CHEMBL297453
+breast cancer,2.0,Breast Neoplasms,CHEMBL297453
+prostate cancer,2.0,"Prostatic Neoplasms, Castration-Resistant",CHEMBL297453
+lung cancer,2.0,Lung Neoplasms,CHEMBL297453
+follicular lymphoma,2.0,"Lymphoma, Follicular",CHEMBL297453
+malignant colon neoplasm,0.5,Colonic Neoplasms,CHEMBL297453
+brain injury,2.0,Brain Injuries,CHEMBL297453
+inflammation,2.0,Inflammation,CHEMBL297453
+viral disease,2.0,Virus Diseases,CHEMBL297453
+Alzheimer disease,2.0,Alzheimer Disease,CHEMBL297453
+type 2 diabetes mellitus,2.0,"Diabetes Mellitus, Type 2",CHEMBL297453
+Parkinson disease,2.0,Parkinson Disease,CHEMBL297453
+multiple sclerosis,2.0,Multiple Sclerosis,CHEMBL297453
+Huntington disease,2.0,Huntington Disease,CHEMBL297453
+fragile X syndrome,2.0,Fragile X Syndrome,CHEMBL297453
+Duchenne muscular dystrophy,2.0,"Muscular Dystrophy, Duchenne",CHEMBL297453
+AL amyloidosis,2.0,"Amyloidosis, Familial",CHEMBL297453
+systemic lupus erythematosus,2.0,"Lupus Erythematosus, Systemic",CHEMBL297453
+plasma cell neoplasm,2.0,"Neoplasms, Plasma Cell",CHEMBL297453
+nasopharyngeal carcinoma,2.0,Nasopharyngeal Carcinoma,CHEMBL297453
+neoplasm,1.0,Neoplasms,CHEMBL3039525
+head and neck squamous cell carcinoma,1.0,"Carcinoma, Squamous Cell",CHEMBL3039525
+gastric cancer,1.0,Stomach Neoplasms,CHEMBL3039525
+cancer,1.0,Neoplasms,CHEMBL3039525
+bacterial conjunctivitis,4.0,"Conjunctivitis, Bacterial",CHEMBL31
+osteomyelitis,0.5,Osteomyelitis,CHEMBL31
+infection,4.0,Infections,CHEMBL31
+eye infection,4.0,Eye Infections,CHEMBL31
+bacterial disease,4.0,Bacterial Infections,CHEMBL31
+cataract,1.0,Cataract,CHEMBL31
+tuberculosis,3.0,Tuberculosis,CHEMBL31
+corneal ulcer,2.0,Corneal Ulcer,CHEMBL31
+neoplasm,2.0,Neoplasms,CHEMBL3115681
+endometrioid carcinoma,1.0,"Carcinoma, Endometrioid",CHEMBL3115681
+rheumatoid arthritis,3.0,"Arthritis, Rheumatoid",CHEMBL3137308
+psoriasis,2.0,Psoriasis,CHEMBL3137308
+neoplasm,1.0,Neoplasms,CHEMBL3137336
+liver disease,1.0,Liver Diseases,CHEMBL3137308
+acute myeloid leukemia,2.0,"Leukemia, Myeloid, Acute",CHEMBL3137336
+melanoma,2.0,Melanoma,CHEMBL3137336
+multiple myeloma,2.0,Multiple Myeloma,CHEMBL3137336
+ulcerative colitis,2.0,"Colitis, Ulcerative",CHEMBL3137308
+kidney disease,1.0,Kidney Diseases,CHEMBL3137308
+cervical cancer,2.0,Uterine Cervical Neoplasms,CHEMBL3137336
+triple-negative breast cancer,2.0,Triple Negative Breast Neoplasms,CHEMBL3137336
+cancer,1.0,Neoplasms,CHEMBL3137336
+breast carcinoma,2.0,Breast Neoplasms,CHEMBL3137336
+Uveal Melanoma,2.0,Uveal Melanoma,CHEMBL3137336
+viral disease,2.0,Virus Diseases,CHEMBL31634
+pancreatic carcinoma,2.0,Pancreatic Neoplasms,CHEMBL31634
+"osteoarthritis, knee",1.0,"Osteoarthritis, Knee",CHEMBL31574
+severe acute respiratory syndrome,2.0,Severe Acute Respiratory Syndrome,CHEMBL31574
+childhood cancer,2.0,Neoplasms,CHEMBL31574
+COVID-19,2.0,Severe Acute Respiratory Syndrome,CHEMBL31574
+carpal tunnel syndrome,2.0,Carpal Tunnel Syndrome,CHEMBL31574
+osteoarthritis,1.0,Osteoarthritis,CHEMBL31574
+breast cancer,2.0,Breast Neoplasms,CHEMBL31574
+colorectal cancer,1.0,Colorectal Neoplasms,CHEMBL31634
+non-small cell lung carcinoma,3.0,"Carcinoma, Non-Small-Cell Lung",CHEMBL3188267
+hepatocellular carcinoma,2.0,"Carcinoma, Hepatocellular",CHEMBL3188267
+cutaneous melanoma,2.0,Melanoma,CHEMBL3188267
+glioblastoma multiforme,1.0,Glioblastoma,CHEMBL3188267
+neoplasm,4.0,Neoplasms,CHEMBL3188267
+melanoma,2.0,Melanoma,CHEMBL3188267
+liver disease,1.0,Liver Diseases,CHEMBL3188267
+soft tissue sarcoma,3.0,Sarcoma,CHEMBL3188267
+kidney cancer,2.0,Kidney Neoplasms,CHEMBL3188267
+breast cancer,1.0,Breast Neoplasms,CHEMBL3188267
+lung cancer,2.0,Lung Neoplasms,CHEMBL3188267
+hepatocellular carcinoma,3.0,"Carcinoma, Hepatocellular",CHEMBL3186534
+adenoid cystic carcinoma,2.0,"Carcinoma, Adenoid Cystic",CHEMBL3186534
+gastric adenocarcinoma,3.0,Stomach Neoplasms,CHEMBL3186534
+neoplasm,2.0,Neoplasms,CHEMBL3186534
+cancer,4.0,Neoplasms,CHEMBL3188267
+gastrointestinal stromal tumor,2.0,Gastrointestinal Stromal Tumors,CHEMBL3186534
+gastric carcinoma,3.0,Stomach Neoplasms,CHEMBL3186534
+head and neck squamous cell carcinoma,2.0,"Carcinoma, Squamous Cell",CHEMBL3186534
+oral squamous cell carcinoma,2.0,Squamous Cell Carcinoma of Head and Neck,CHEMBL3186534
+unspecified peripheral T-cell lymphoma,1.0,"Lymphoma, T-Cell, Peripheral",CHEMBL3186534
+carcinoma,2.0,Carcinoma,CHEMBL3186534
+colorectal adenocarcinoma,3.0,Colorectal Neoplasms,CHEMBL3186534
+lung adenocarcinoma,2.0,Adenocarcinoma of Lung,CHEMBL3186534
+lymphoma,1.0,Lymphoma,CHEMBL3186534
+neuroblastoma,2.0,Neuroblastoma,CHEMBL3186534
+osteosarcoma,2.0,Osteosarcoma,CHEMBL3186534
+renal cell carcinoma,2.0,"Carcinoma, Renal Cell",CHEMBL3186534
+sarcoma,2.0,Sarcoma,CHEMBL3186534
+small cell lung carcinoma,3.0,Small Cell Lung Carcinoma,CHEMBL3186534
+squamous cell carcinoma,2.0,"Carcinoma, Squamous Cell",CHEMBL3186534
+melanoma,3.0,Melanoma,CHEMBL3186534
+cervical carcinoma,2.0,Uterine Cervical Neoplasms,CHEMBL3186534
+lung carcinoma,2.0,Lung Neoplasms,CHEMBL3186534
+pancreatic carcinoma,2.0,Pancreatic Neoplasms,CHEMBL3186534
+thyroid carcinoma,3.0,Thyroid Neoplasms,CHEMBL3186534
+esophageal carcinoma,3.0,Esophageal Neoplasms,CHEMBL3186534
+medulloblastoma,2.0,Medulloblastoma,CHEMBL3186534
+non-small cell lung carcinoma,3.0,"Carcinoma, Non-Small-Cell Lung",CHEMBL3186534
+pancreatic neoplasm,2.0,Pancreatic Neoplasms,CHEMBL3186534
+mouth neoplasm,1.0,Mouth Neoplasms,CHEMBL3186534
+breast neoplasm,3.0,Breast Neoplasms,CHEMBL3186534
+biliary tract neoplasm,2.0,Biliary Tract Neoplasms,CHEMBL3186534
+ovarian neoplasm,3.0,Ovarian Neoplasms,CHEMBL3186534
+stomach neoplasm,3.0,Stomach Neoplasms,CHEMBL3186534
+colorectal neoplasm,3.0,Colorectal Neoplasms,CHEMBL3186534
+nasopharyngeal neoplasm,2.0,Nasopharyngeal Neoplasms,CHEMBL3186534
+upper aerodigestive tract neoplasm,2.0,Head and Neck Neoplasms,CHEMBL3186534
+cholangiocarcinoma,2.0,Cholangiocarcinoma,CHEMBL3186534
+triple-negative breast cancer,2.0,Triple Negative Breast Neoplasms,CHEMBL3186534
+esophageal squamous cell carcinoma,3.0,Esophageal Neoplasms,CHEMBL3186534
+head and neck malignant neoplasia,2.0,Head and Neck Neoplasms,CHEMBL3186534
+metastasis,2.0,Neoplasm Metastasis,CHEMBL3186534
+Malignant Pancreatic Neoplasm,2.0,Pancreatic Neoplasms,CHEMBL3186534
+Olfactory Neuroblastoma,2.0,"Esthesioneuroblastoma, Olfactory",CHEMBL3186534
+Paraganglioma,2.0,Paraganglioma,CHEMBL3186534
+gallbladder carcinoma,2.0,Gallbladder Neoplasms,CHEMBL3186534
+intrahepatic cholangiocarcinoma,2.0,Cholangiocarcinoma,CHEMBL3186534
+soft tissue sarcoma,2.0,Sarcoma,CHEMBL3186534
+Ascites,2.0,Ascites,CHEMBL3186534
+gastric cancer,3.0,Stomach Neoplasms,CHEMBL3186534
+thyroid cancer,3.0,Thyroid Neoplasms,CHEMBL3186534
+neuroendocrine carcinoma,2.0,"Carcinoma, Neuroendocrine",CHEMBL3186534
+digestive system cancer,2.0,Digestive System Neoplasms,CHEMBL3186534
+cervical cancer,2.0,Uterine Cervical Neoplasms,CHEMBL3186534
+biliary tract cancer,2.0,Biliary Tract Neoplasms,CHEMBL3186534
+gastroesophageal junction adenocarcinoma,3.0,Adenocarcinoma,CHEMBL3186534
+cancer,2.0,Neoplasms,CHEMBL3186534
+colorectal cancer,3.0,Colorectal Neoplasms,CHEMBL3186534
+breast cancer,3.0,Breast Neoplasms,CHEMBL3186534
+esophageal cancer,3.0,Esophageal Neoplasms,CHEMBL3186534
+ovarian cancer,3.0,Ovarian Neoplasms,CHEMBL3186534
+prostate cancer,2.0,"Prostatic Neoplasms, Castration-Resistant",CHEMBL3186534
+lung cancer,2.0,Lung Neoplasms,CHEMBL3186534
+nasopharyngeal carcinoma,3.0,Nasopharyngeal Carcinoma,CHEMBL3186534
+gestational trophoblastic neoplasm,2.0,Gestational Trophoblastic Disease,CHEMBL3186534
+malignant colon neoplasm,2.0,Colonic Neoplasms,CHEMBL3186534
+malignant glioma,2.0,Glioma,CHEMBL3186534
+COVID-19,2.0,Severe Acute Respiratory Syndrome,CHEMBL3219124
+type 1 diabetes mellitus,1.0,"Diabetes Mellitus, Type 1",CHEMBL3219124
+type 2 diabetes mellitus,2.0,"Diabetes Mellitus, Type 2",CHEMBL3219124
+metastatic melanoma,1.0,Melanoma,CHEMBL3348923
+non-small cell lung carcinoma,3.0,"Carcinoma, Non-Small-Cell Lung",CHEMBL3353410
+neoplasm,4.0,Neoplasms,CHEMBL3353410
+adenocarcinoma,2.0,Adenocarcinoma,CHEMBL3353410
+squamous cell carcinoma,2.0,"Carcinoma, Squamous Cell",CHEMBL3353410
+carcinoma,2.0,Carcinoma,CHEMBL3353410
+glioblastoma multiforme,2.0,Glioblastoma,CHEMBL3353410
+melanoma,1.0,Melanoma,CHEMBL3348923
+lung cancer,3.0,Lung Neoplasms,CHEMBL3353410
+lung neoplasm,3.0,Lung Neoplasms,CHEMBL3353410
+brain neoplasm,1.0,Brain Neoplasms,CHEMBL3353410
+Craniopharyngioma,2.0,Craniopharyngioma,CHEMBL3348923
+Langerhans Cell Histiocytosis,2.0,"Histiocytosis, Langerhans-Cell",CHEMBL3348923
+cancer,4.0,Neoplasms,CHEMBL3353410
+neoplasm,2.0,Neoplasms,CHEMBL3348923
+papillary thyroid carcinoma,1.0,Thyroid Neoplasms,CHEMBL3348923
+pancreatic carcinoma,1.0,Pancreatic Neoplasms,CHEMBL3348923
+non-small cell lung carcinoma,1.0,"Carcinoma, Non-Small-Cell Lung",CHEMBL3348923
+cancer,2.0,Neoplasms,CHEMBL3348923
+pilocytic astrocytoma,1.0,Astrocytoma,CHEMBL3348923
+neoplasm,2.0,Neoplasms,CHEMBL3348846
+non-small cell lung adenocarcinoma,2.0,Adenocarcinoma of Lung,CHEMBL3353410
+colorectal cancer,2.0,Colorectal Neoplasms,CHEMBL3353410
+adenocarcinoma,1.0,Adenocarcinoma,CHEMBL3348923
+urinary bladder cancer,1.0,Urinary Bladder Neoplasms,CHEMBL3348923
+colorectal cancer,1.0,Colorectal Neoplasms,CHEMBL3348923
+low grade glioma,4.0,Glioma,CHEMBL3348923
+adenocarcinoma,2.0,Adenocarcinoma,CHEMBL3348846
+squamous cell carcinoma,2.0,"Carcinoma, Squamous Cell",CHEMBL3348846
+squamous cell lung carcinoma,2.0,"Carcinoma, Squamous Cell",CHEMBL3348846
+multiple myeloma,2.0,Multiple Myeloma,CHEMBL3348846
+non-small cell lung carcinoma,2.0,"Carcinoma, Non-Small-Cell Lung",CHEMBL3348846
+urothelial carcinoma,2.0,Urinary Bladder Neoplasms,CHEMBL3348846
+Paraganglioma,1.0,Paraganglioma,CHEMBL3348846
+gastric cancer,2.0,Stomach Neoplasms,CHEMBL3348846
+urinary bladder cancer,2.0,Urinary Bladder Neoplasms,CHEMBL3348846
+gastroesophageal junction adenocarcinoma,2.0,Adenocarcinoma,CHEMBL3348846
+cancer,2.0,Neoplasms,CHEMBL3348846
+breast cancer,2.0,Breast Neoplasms,CHEMBL3348846
+neoplasm,1.0,Neoplasms,CHEMBL3360203
+glioblastoma multiforme,1.0,Glioblastoma,CHEMBL3360203
+lymphoma,1.0,Lymphoma,CHEMBL3360203
+non-small cell lung carcinoma,1.0,"Carcinoma, Non-Small-Cell Lung",CHEMBL3360203
+endometrial neoplasm,2.0,Endometrial Neoplasms,CHEMBL3360203
+breast cancer,1.0,Breast Neoplasms,CHEMBL3360203
+endometrial cancer,2.0,Endometrial Neoplasms,CHEMBL3360203
+cancer,1.0,Neoplasms,CHEMBL3360203
+breast neoplasm,1.0,Breast Neoplasms,CHEMBL3360203
+retinopathy of prematurity,1.0,Retinopathy of Prematurity,CHEMBL3426621
+Fuchs endothelial corneal dystrophy,3.0,Fuchs' Endothelial Dystrophy,CHEMBL3426621
+corneal edema,3.0,Corneal Edema,CHEMBL3426621
+glaucoma,3.0,Glaucoma,CHEMBL3426621
+Fuchs' endothelial dystrophy,3.0,Fuchs' Endothelial Dystrophy,CHEMBL3426621
+non-small cell lung carcinoma,3.0,"Carcinoma, Non-Small-Cell Lung",CHEMBL3545308
+neoplasm,3.0,Neoplasms,CHEMBL3545308
+neoplasm,1.0,Neoplasms,CHEMBL3545154
+neoplasm,1.0,Neoplasms,CHEMBL3544966
+non-small cell lung carcinoma,3.0,"Carcinoma, Non-Small-Cell Lung",CHEMBL3545154
+upper aerodigestive tract neoplasm,2.0,Head and Neck Neoplasms,CHEMBL3545154
+lung adenocarcinoma,2.0,Adenocarcinoma of Lung,CHEMBL3545154
+esophageal squamous cell carcinoma,2.0,Esophageal Neoplasms,CHEMBL3545154
+gastric cancer,1.0,Stomach Neoplasms,CHEMBL3545154
+breast cancer,2.0,Breast Neoplasms,CHEMBL3545154
+cancer,1.0,Neoplasms,CHEMBL3545154
+lung cancer,2.0,Lung Neoplasms,CHEMBL3545154
+atopic eczema,3.0,"Dermatitis, Atopic",CHEMBL3622821
+Crohn's disease,3.0,Crohn Disease,CHEMBL3622821
+ulcerative colitis,3.0,"Colitis, Ulcerative",CHEMBL3622821
+psoriatic arthritis,3.0,"Arthritis, Psoriatic",CHEMBL3622821
+ankylosing spondylitis,3.0,"Spondylitis, Ankylosing",CHEMBL3622821
+juvenile idiopathic arthritis,3.0,"Arthritis, Juvenile",CHEMBL3622821
+temporal arteritis,3.0,Giant Cell Arteritis,CHEMBL3622821
+hidradenitis suppurativa,3.0,Hidradenitis Suppurativa,CHEMBL3622821
+Vitiligo,3.0,Vitiligo,CHEMBL3622821
+rheumatoid arthritis,3.0,"Arthritis, Rheumatoid",CHEMBL3622821
+systemic lupus erythematosus,2.0,"Lupus Erythematosus, Systemic",CHEMBL3622821
+alopecia areata,3.0,Alopecia Areata,CHEMBL3622821
+Takayasu arteritis,3.0,Takayasu Arteritis,CHEMBL3622821
+multiple myeloma,1.0,Multiple Myeloma,CHEMBL3651966
+acute myeloid leukemia,1.0,"Leukemia, Myeloid, Acute",CHEMBL3651966
+myelofibrosis,1.0,Primary Myelofibrosis,CHEMBL3651966
+amyotrophic lateral sclerosis,1.0,Amyotrophic Lateral Sclerosis,CHEMBL3732012
+hepatocellular carcinoma,3.0,"Carcinoma, Hepatocellular",CHEMBL377300
+neoplasm,1.0,Neoplasms,CHEMBL377300
+carcinoma,3.0,Carcinoma,CHEMBL377300
+colorectal adenocarcinoma,2.0,Colorectal Neoplasms,CHEMBL377300
+metastasis,1.0,Neoplasm Metastasis,CHEMBL377300
+liver cancer,3.0,Liver Neoplasms,CHEMBL377300
+ovarian cancer,1.0,Ovarian Neoplasms,CHEMBL377300
+cervical cancer,2.0,Uterine Cervical Neoplasms,CHEMBL377300
+cancer,1.0,Neoplasms,CHEMBL377300
+colorectal cancer,2.0,Colorectal Neoplasms,CHEMBL377300
+non-small cell lung carcinoma,2.0,"Carcinoma, Non-Small-Cell Lung",CHEMBL3786098
+acne,4.0,Acne Vulgaris,CHEMBL38
+acute myeloid leukemia,3.0,"Leukemia, Myeloid, Acute",CHEMBL38
+lymphoma,2.0,Lymphoma,CHEMBL38
+neoplasm,4.0,Neoplasms,CHEMBL38
+rosacea,3.0,Rosacea,CHEMBL38
+multiple myeloma,2.0,Multiple Myeloma,CHEMBL38
+myelodysplastic syndrome,3.0,Myelodysplastic Syndromes,CHEMBL38
+acute promyelocytic leukemia,4.0,"Leukemia, Promyelocytic, Acute",CHEMBL38
+cutaneous melanoma,2.0,Melanoma,CHEMBL38
+leukemia,3.0,Leukemia,CHEMBL38
+neuroblastoma,2.0,Neuroblastoma,CHEMBL38
+small cell lung carcinoma,2.0,Small Cell Lung Carcinoma,CHEMBL38
+squamous cell carcinoma,3.0,"Carcinoma, Squamous Cell",CHEMBL38
+melanoma,2.0,Melanoma,CHEMBL38
+actinic keratosis,2.0,"Keratosis, Actinic",CHEMBL38
+non-small cell lung carcinoma,3.0,"Carcinoma, Non-Small-Cell Lung",CHEMBL38
+freckles,4.0,Melanosis,CHEMBL38
+basal cell carcinoma,3.0,"Carcinoma, Basal Cell",CHEMBL38
+sclerosing cholangitis,2.0,"Cholangitis, Sclerosing",CHEMBL38
+anti-neutrophil antibody associated vasculitis,2.0,Anti-Neutrophil Cytoplasmic Antibody-Associated Vasculitis,CHEMBL38
+autoimmune thrombocytopenic purpura,3.0,"Purpura, Thrombocytopenic, Idiopathic",CHEMBL38
+adenoid cystic carcinoma,2.0,"Carcinoma, Adenoid Cystic",CHEMBL38
+prostate adenocarcinoma,2.0,Prostatic Neoplasms,CHEMBL38
+breast neoplasm,3.0,Breast Neoplasms,CHEMBL38
+myeloproliferative disorder,3.0,Myeloproliferative Disorders,CHEMBL38
+Hypercholesterolemia,0.5,Hypercholesterolemia,CHEMBL38
+emphysema,2.0,Emphysema,CHEMBL38
+pancreatic carcinoma,2.0,Pancreatic Neoplasms,CHEMBL38
+anemia,2.0,Anemia,CHEMBL38
+kidney cancer,2.0,Kidney Neoplasms,CHEMBL38
+lung cancer,2.0,Lung Neoplasms,CHEMBL38
+autoimmune thrombocytopenia,3.0,"Purpura, Thrombocytopenic, Idiopathic",CHEMBL38
+hematopoietic and lymphoid cell neoplasm,1.0,Hematologic Neoplasms,CHEMBL38
+COVID-19,2.0,Severe Acute Respiratory Syndrome,CHEMBL38
+myelodysplastic/myeloproliferative disease,1.0,Myelodysplastic-Myeloproliferative Diseases,CHEMBL38
+autism,0.5,Autistic Disorder,CHEMBL38
+Striae distensae,2.0,Striae Distensae,CHEMBL38
+amyotrophic lateral sclerosis,1.0,Amyotrophic Lateral Sclerosis,CHEMBL38
+breast cancer,3.0,Breast Neoplasms,CHEMBL38
+hyperpigmentation of the skin,4.0,Hyperpigmentation,CHEMBL38
+plasma cell neoplasm,1.0,"Neoplasms, Plasma Cell",CHEMBL38
+glioblastoma multiforme,1.0,Glioblastoma,CHEMBL38
+skin neoplasm,3.0,Skin Neoplasms,CHEMBL38
+colorectal cancer,2.0,Colorectal Neoplasms,CHEMBL38
+prostate cancer,2.0,"Prostatic Neoplasms, Castration-Resistant",CHEMBL38
+neoplasm,2.0,Neoplasms,CHEMBL3818247
+cardiovascular disease,3.0,Cardiovascular Diseases,CHEMBL38380
+retinal vein occlusion,2.0,Retinal Vein Occlusion,CHEMBL38380
+retinopathy of prematurity,2.0,Retinopathy of Prematurity,CHEMBL38380
+Dementia,2.0,Dementia,CHEMBL38380
+amyotrophic lateral sclerosis,2.0,Amyotrophic Lateral Sclerosis,CHEMBL38380
+gout,4.0,Gout,CHEMBL388590
+neoplasm,4.0,Neoplasms,CHEMBL3889654
+hyperuricemia,2.0,Hyperuricemia,CHEMBL388590
+idiopathic pulmonary arterial hypertension,2.0,Familial Primary Pulmonary Hypertension,CHEMBL388590
+diffuse intrinsic pontine glioma,0.5,Diffuse Intrinsic Pontine Glioma,CHEMBL3889654
+multiple myeloma,2.0,Multiple Myeloma,CHEMBL3889654
+thyroid carcinoma,2.0,Thyroid Neoplasms,CHEMBL3889654
+Chemotherapy-induced nausea and vomiting,2.0,Nausea,CHEMBL39
+non-small cell lung carcinoma,1.0,"Carcinoma, Non-Small-Cell Lung",CHEMBL3904602
+breast ductal adenocarcinoma,1.0,"Carcinoma, Ductal",CHEMBL3904602
+neoplasm,2.0,Neoplasms,CHEMBL3907479
+breast cancer,1.0,Breast Neoplasms,CHEMBL3907479
+breast cancer,3.0,Breast Neoplasms,CHEMBL3904602
+endometrial carcinoma,3.0,Endometrial Neoplasms,CHEMBL3904602
+lung cancer,1.0,Lung Neoplasms,CHEMBL3904602
+cancer,1.0,Neoplasms,CHEMBL3924132
+neoplasm,2.0,Neoplasms,CHEMBL3977543
+melanoma,1.0,Melanoma,CHEMBL3977543
+diffuse large B-cell lymphoma,2.0,"Lymphoma, Large B-Cell, Diffuse",CHEMBL3979920
+neoplasm,1.0,Neoplasms,CHEMBL3979920
+ovarian carcinoma,1.0,Ovarian Neoplasms,CHEMBL3979920
+hematopoietic and lymphoid system neoplasm,1.0,Hematologic Neoplasms,CHEMBL3979920
+cancer,2.0,Neoplasms,CHEMBL3977543
+non-small cell lung carcinoma,2.0,"Carcinoma, Non-Small-Cell Lung",CHEMBL3989914
+non-small cell lung carcinoma,1.0,"Carcinoma, Non-Small-Cell Lung",CHEMBL3989970
+cancer,1.0,Neoplasms,CHEMBL3989914
+multiple myeloma,2.0,Multiple Myeloma,CHEMBL402548
+leukemia,2.0,Leukemia,CHEMBL402548
+prostate cancer,2.0,"Prostatic Neoplasms, Castration-Resistant",CHEMBL402548
+diabetic retinopathy,1.0,Diabetic Retinopathy,CHEMBL403989
+macular degeneration,2.0,Macular Degeneration,CHEMBL403989
+choroidal neovascularization,2.0,Choroidal Neovascularization,CHEMBL403989
+urothelial carcinoma,1.0,Urinary Bladder Neoplasms,CHEMBL4068509
+breast cancer,1.0,Breast Neoplasms,CHEMBL4076837
+diabetes mellitus,4.0,Diabetes Mellitus,CHEMBL408
+sarcoma,2.0,Sarcoma,CHEMBL408
+glioblastoma multiforme,2.0,Glioblastoma,CHEMBL4084907
+lymphoma,2.0,Lymphoma,CHEMBL4084907
+neoplasm,1.0,Neoplasms,CHEMBL4084907
+non-Hodgkins lymphoma,2.0,"Lymphoma, Non-Hodgkin",CHEMBL4084907
+breast cancer,1.0,Breast Neoplasms,CHEMBL4084907
+head and neck squamous cell carcinoma,2.0,"Carcinoma, Squamous Cell",CHEMBL4084907
+actinic keratosis,2.0,"Keratosis, Actinic",CHEMBL4084907
+atopic eczema,2.0,"Dermatitis, Atopic",CHEMBL4114766
+type II hypersensitivity reaction disease,1.0,Autoimmune Diseases,CHEMBL4114766
+acute lymphoblastic leukemia,2.0,Precursor Cell Lymphoblastic Leukemia-Lymphoma,CHEMBL413
+kidney disease,1.0,Kidney Diseases,CHEMBL413
+Abnormality of the cardiovascular system,3.0,Cardiovascular Abnormalities,CHEMBL413
+acute graft vs. host disease,3.0,Graft vs Host Disease,CHEMBL413
+diabetic retinopathy,1.0,Diabetic Retinopathy,CHEMBL413
+neoplasm,4.0,Neoplasms,CHEMBL413
+sarcoma,2.0,Sarcoma,CHEMBL413
+hepatocellular carcinoma,3.0,"Carcinoma, Hepatocellular",CHEMBL413
+hypertension,2.0,Hypertension,CHEMBL413
+multiple myeloma,2.0,Multiple Myeloma,CHEMBL413
+age-related macular degeneration,2.0,Macular Degeneration,CHEMBL413
+Cutaneous T-cell lymphoma,2.0,"Lymphoma, T-Cell, Cutaneous",CHEMBL413
+fibroma,3.0,Fibroma,CHEMBL413
+dry eye syndrome,2.0,Dry Eye Syndromes,CHEMBL413
+HIV-1 infection,1.0,HIV Infections,CHEMBL413
+systemic scleroderma,2.0,"Scleroderma, Systemic",CHEMBL413
+chronic kidney disease,3.0,"Renal Insufficiency, Chronic",CHEMBL413
+relapsing-remitting multiple sclerosis,1.0,"Multiple Sclerosis, Relapsing-Remitting",CHEMBL413
+pancreatic carcinoma,2.0,Pancreatic Neoplasms,CHEMBL413
+rectum cancer,1.0,Rectal Neoplasms,CHEMBL413
+chronic lymphocytic leukemia,2.0,"Leukemia, Lymphocytic, Chronic, B-Cell",CHEMBL413
+Hodgkins lymphoma,3.0,Hodgkin Disease,CHEMBL413
+myelodysplastic syndrome,2.0,Myelodysplastic Syndromes,CHEMBL413
+acute myeloid leukemia,2.0,"Leukemia, Myeloid, Acute",CHEMBL413
+chronic myelogenous leukemia,1.0,"Leukemia, Myelogenous, Chronic, BCR-ABL Positive",CHEMBL413
+diffuse large B-cell lymphoma,2.0,"Lymphoma, Large B-Cell, Diffuse",CHEMBL413
+germ cell tumor,2.0,"Neoplasms, Germ Cell and Embryonal",CHEMBL413
+glioblastoma multiforme,2.0,Glioblastoma,CHEMBL413
+leukemia,2.0,Leukemia,CHEMBL413
+lymphoma,2.0,Lymphoma,CHEMBL413
+neuroblastoma,2.0,Neuroblastoma,CHEMBL413
+osteosarcoma,2.0,Osteosarcoma,CHEMBL413
+renal cell carcinoma,2.0,"Carcinoma, Renal Cell",CHEMBL413
+small cell lung carcinoma,1.0,Small Cell Lung Carcinoma,CHEMBL413
+squamous cell lung carcinoma,1.0,"Carcinoma, Squamous Cell",CHEMBL413
+non-small cell lung carcinoma,1.0,"Carcinoma, Non-Small-Cell Lung",CHEMBL413
+IGA glomerulonephritis,2.0,"Glomerulonephritis, IGA",CHEMBL413
+focal segmental glomerulosclerosis,2.0,"Glomerulosclerosis, Focal Segmental",CHEMBL413
+non-Hodgkins lymphoma,3.0,"Lymphoma, Non-Hodgkin",CHEMBL413
+vascular malformation,2.0,Vascular Malformations,CHEMBL413
+severe aplastic anemia,2.0,"Anemia, Aplastic",CHEMBL413
+inclusion body myositis,3.0,"Myositis, Inclusion Body",CHEMBL413
+Pineoblastoma,2.0,Pinealoma,CHEMBL413
+sarcopenia,1.0,Sarcopenia,CHEMBL413
+anterior uveitis,1.0,"Uveitis, Anterior",CHEMBL413
+intermediate uveitis,2.0,"Uveitis, Intermediate",CHEMBL413
+posterior uveitis,2.0,"Uveitis, Posterior",CHEMBL413
+gliosarcoma,2.0,Gliosarcoma,CHEMBL413
+Mantle cell lymphoma,2.0,"Lymphoma, Mantle-Cell",CHEMBL413
+Autosomal dominant polycystic kidney disease,3.0,"Polycystic Kidney, Autosomal Dominant",CHEMBL413
+Abnormality of blood and blood-forming tissues,2.0,Hematologic Diseases,CHEMBL413
+Aplastic anemia,2.0,"Anemia, Aplastic",CHEMBL413
+Hypercholesterolemia,1.0,Hypercholesterolemia,CHEMBL413
+Glycogen storage disease due to acid maltase deficiency,1.0,Glycogen Storage Disease Type II,CHEMBL413
+Cerebral arteriovenous malformation,2.0,Intracranial Arteriovenous Malformations,CHEMBL413
+Familial adenomatous polyposis,2.0,Adenomatous Polyposis Coli,CHEMBL413
+glioblastoma multiforme,2.0,Glioblastoma,CHEMBL411907
+neoplasm,1.0,Neoplasms,CHEMBL411907
+metastatic prostate cancer,1.0,Prostatic Neoplasms,CHEMBL413
+lung adenocarcinoma,1.0,Adenocarcinoma of Lung,CHEMBL413
+ovarian carcinoma,2.0,Ovarian Neoplasms,CHEMBL413
+plasma cell leukemia,1.0,"Leukemia, Plasma Cell",CHEMBL413
+oral lichen planus,3.0,"Lichen Planus, Oral",CHEMBL413
+skin carcinoma,3.0,Skin Neoplasms,CHEMBL413
+bronchitis,2.0,Bronchitis,CHEMBL413
+metastasis,2.0,Neoplasm Metastasis,CHEMBL413
+Fallopian Tube Carcinoma,1.0,Fallopian Tube Neoplasms,CHEMBL413
+soft tissue sarcoma,2.0,Sarcoma,CHEMBL413
+kidney failure,2.0,Renal Insufficiency,CHEMBL413
+Birt-Hogg-Dube syndrome,3.0,Birt-Hogg-Dube Syndrome,CHEMBL413
+malignant peripheral nerve sheath tumor,1.0,Neurilemmoma,CHEMBL413
+brain aneurysm,2.0,Intracranial Aneurysm,CHEMBL413
+eye disease,4.0,Eye Diseases,CHEMBL413
+Polycystic Kidney Disease,2.0,Polycystic Kidney Diseases,CHEMBL413
+Central Nervous System Neoplasm,1.0,Central Nervous System Neoplasms,CHEMBL413
+urinary bladder cancer,3.0,Urinary Bladder Neoplasms,CHEMBL413
+scleritis,1.0,Scleritis,CHEMBL413
+thyroid cancer,2.0,Thyroid Neoplasms,CHEMBL413
+hyperinsulinism,1.0,Hyperinsulinism,CHEMBL413
+anemia,2.0,Anemia,CHEMBL413
+liver cancer,2.0,Liver Neoplasms,CHEMBL413
+skin cancer,3.0,Skin Neoplasms,CHEMBL413
+pulmonary hypertension,1.0,"Hypertension, Pulmonary",CHEMBL413
+breast cancer,3.0,Breast Neoplasms,CHEMBL413
+prostate cancer,2.0,"Prostatic Neoplasms, Castration-Resistant",CHEMBL413
+lung cancer,1.0,Lung Neoplasms,CHEMBL413
+graft versus host disease,3.0,Graft vs Host Disease,CHEMBL413
+Castleman disease,2.0,Castleman Disease,CHEMBL413
+carcinoma of liver and intrahepatic biliary tract,2.0,Liver Neoplasms,CHEMBL413
+hematopoietic and lymphoid cell neoplasm,1.0,Hematologic Neoplasms,CHEMBL413
+Beta-thalassemia,2.0,beta-Thalassemia,CHEMBL413
+prostate cancer,2.0,"Prostatic Neoplasms, Castration-Resistant",CHEMBL411907
+diabetic nephropathy,3.0,Diabetic Nephropathies,CHEMBL413
+acute lung injury,1.0,Acute Lung Injury,CHEMBL413
+acute respiratory distress syndrome,1.0,Respiratory Distress Syndrome,CHEMBL413
+pemphigus,0.5,Pemphigus,CHEMBL413
+Graves ophthalmopathy,2.0,Graves Ophthalmopathy,CHEMBL413
+lymphoblastic lymphoma,2.0,Precursor Cell Lymphoblastic Leukemia-Lymphoma,CHEMBL413
+depressive disorder,2.0,Depressive Disorder,CHEMBL413
+COVID-19,2.0,Severe Acute Respiratory Syndrome,CHEMBL413
+Gaucher disease type 2,1.0,Gaucher Disease,CHEMBL413
+lupus nephritis,2.0,Lupus Nephritis,CHEMBL413
+Desmoid-type fibromatosis,1.0,Desmoid Tumors,CHEMBL413
+IgG4-related retroperitoneal fibrosis,2.0,Retroperitoneal Fibrosis,CHEMBL413
+heart failure,1.0,Heart Failure,CHEMBL413
+Vitiligo,2.0,Vitiligo,CHEMBL413
+neurofibromatosis,3.0,Neurofibromatoses,CHEMBL413
+multiple system atrophy,2.0,Multiple System Atrophy,CHEMBL413
+Thalassemia,1.0,Thalassemia,CHEMBL413
+Immunodeficiency,2.0,Immunologic Deficiency Syndromes,CHEMBL413
+tuberous sclerosis,4.0,Tuberous Sclerosis,CHEMBL413
+amyotrophic lateral sclerosis,2.0,Amyotrophic Lateral Sclerosis,CHEMBL413
+urinary bladder carcinoma,3.0,Urinary Bladder Neoplasms,CHEMBL413
+type 1 diabetes mellitus,3.0,"Diabetes Mellitus, Type 1",CHEMBL413
+Parkinson disease,1.0,Parkinson Disease,CHEMBL413
+alcohol dependence,1.0,Alcoholism,CHEMBL413
+familial multiple nevi flammei,1.0,Port-Wine Stain,CHEMBL413
+Sturge-Weber syndrome,2.0,Sturge-Weber Syndrome,CHEMBL413
+sickle cell anemia,2.0,"Anemia, Sickle Cell",CHEMBL413
+lymphangioleiomyomatosis,3.0,Lymphangioleiomyomatosis,CHEMBL413
+severe combined immunodeficiency,2.0,Severe Combined Immunodeficiency,CHEMBL413
+pachyonychia congenita,3.0,Pachyonychia Congenita,CHEMBL413
+frontotemporal dementia,1.0,Frontotemporal Dementia,CHEMBL413
+gangliosidosis,1.0,Gangliosidoses,CHEMBL413
+chronic granulomatous disease,1.0,"Granulomatous Disease, Chronic",CHEMBL413
+neurofibromatosis type 1,2.0,Neurofibromatosis 1,CHEMBL413
+lymphatic malformation,3.0,Lymphedema,CHEMBL413
+sarcoidosis,2.0,Sarcoidosis,CHEMBL413
+Fanconi anemia,2.0,Fanconi Anemia,CHEMBL413
+hemangioendothelioma,2.0,Hemangioendothelioma,CHEMBL413
+Sjogren syndrome,1.0,Sjogren's Syndrome,CHEMBL413
+liver disease,2.0,Liver Diseases,CHEMBL413
+influenza,3.0,"Influenza, Human",CHEMBL413
+kidney transplant,4.0,Kidney Transplantation,CHEMBL413
+PEComa,2.0,Perivascular Epithelioid Cell Neoplasms,CHEMBL413
+"Anemia, Hemolytic, Autoimmune",2.0,"Anemia, Hemolytic, Autoimmune",CHEMBL413
+atrophic macular degeneration,2.0,Geographic Atrophy,CHEMBL413
+Angiofibroma,4.0,Angiofibroma,CHEMBL413
+cancer,4.0,Neoplasms,CHEMBL413
+systemic lupus erythematosus,2.0,"Lupus Erythematosus, Systemic",CHEMBL413
+chronic graft versus host disease,2.0,Bronchiolitis Obliterans Syndrome,CHEMBL413
+,4.0,Delayed Graft Function,CHEMBL413
+cancer,1.0,Neoplasms,CHEMBL411907
+Respiratory Syncytial Virus Infection,1.0,Respiratory Syncytial Virus Infections,CHEMBL412142
+Sensorineural hearing impairment,1.0,"Hearing Loss, Sensorineural",CHEMBL412142
+plasma cell neoplasm,1.0,"Neoplasms, Plasma Cell",CHEMBL413
+leiomyosarcoma,1.0,Leiomyosarcoma,CHEMBL413
+prostate carcinoma,1.0,Prostatic Neoplasms,CHEMBL413
+eosinophilic esophagitis,1.0,Eosinophilic Esophagitis,CHEMBL413
+lymphoid leukemia,0.5,"Leukemia, Lymphoid",CHEMBL413
+respiratory failure,1.0,Respiratory Insufficiency,CHEMBL413
+aging,2.0,Aging,CHEMBL413
+Paraganglioma,2.0,Paraganglioma,CHEMBL413
+panuveitis,1.0,Panuveitis,CHEMBL413
+Adenoma sebaceum,4.0,Tuberous Sclerosis,CHEMBL413
+fallopian tube cancer,1.0,Fallopian Tube Neoplasms,CHEMBL413
+blood platelet disease,2.0,Blood Platelet Disorders,CHEMBL413
+inborn error of immunity,1.0,Primary Immunodeficiency Diseases,CHEMBL413
+Alzheimer disease,1.0,Alzheimer Disease,CHEMBL413
+ovarian cancer,2.0,Ovarian Neoplasms,CHEMBL413
+low grade glioma,1.0,Glioma,CHEMBL413
+chronic renal failure syndrome,3.0,"Kidney Failure, Chronic",CHEMBL413
+choroidal neovascularization,2.0,Choroidal Neovascularization,CHEMBL413
+hemorrhage,2.0,Hemorrhage,CHEMBL413
+rheumatic disease,4.0,Rheumatic Diseases,CHEMBL416146
+pain,3.0,Pain,CHEMBL416146
+HIV infection,2.0,HIV Infections,CHEMBL416146
+rheumatoid arthritis,3.0,"Arthritis, Rheumatoid",CHEMBL416146
+ankylosing spondylitis,3.0,"Spondylitis, Ankylosing",CHEMBL416146
+"osteoarthritis, knee",3.0,"Osteoarthritis, Knee",CHEMBL416146
+injury,3.0,Wounds and Injuries,CHEMBL416146
+melanoma,1.0,Melanoma,CHEMBL416146
+bone neoplasm,2.0,Bone Neoplasms,CHEMBL416146
+Dysmenorrhea,3.0,Dysmenorrhea,CHEMBL416146
+toothache,3.0,Toothache,CHEMBL416146
+Low back pain,3.0,Low Back Pain,CHEMBL416146
+prostate cancer,2.0,"Prostatic Neoplasms, Castration-Resistant",CHEMBL416146
+osteoarthritis,3.0,Osteoarthritis,CHEMBL416146
+tuberculosis,1.0,Tuberculosis,CHEMBL416146
+non-Hodgkins lymphoma,1.0,"Lymphoma, Non-Hodgkin",CHEMBL4169078
+ankylosing spondylitis,2.0,"Spondylitis, Ankylosing",CHEMBL421
+neuropathy,2.0,Peripheral Nervous System Diseases,CHEMBL421
+rheumatoid arthritis,4.0,"Arthritis, Rheumatoid",CHEMBL421
+osteomyelitis,0.5,Osteomyelitis,CHEMBL421
+Chemotherapy-induced nausea and vomiting,1.0,Nausea,CHEMBL421
+juvenile idiopathic arthritis,4.0,"Arthritis, Juvenile",CHEMBL421
+sclerosing cholangitis,2.0,"Cholangitis, Sclerosing",CHEMBL421
+glioblastoma multiforme,1.0,Glioblastoma,CHEMBL421
+intestinal obstruction,1.0,Intestinal Obstruction,CHEMBL421
+pulmonary arterial hypertension,1.0,"Hypertension, Pulmonary",CHEMBL421
+psoriatic arthritis,3.0,"Arthritis, Psoriatic",CHEMBL421
+ulcerative colitis,4.0,"Colitis, Ulcerative",CHEMBL421
+acute myeloid leukemia,1.0,"Leukemia, Myeloid, Acute",CHEMBL421
+premature birth,2.0,Premature Birth,CHEMBL421
+Paraganglioma,1.0,Paraganglioma,CHEMBL421
+neoplasm,2.0,Neoplasms,CHEMBL4277900
+small cell lung carcinoma,2.0,Small Cell Lung Carcinoma,CHEMBL4442620
+Mantle cell lymphoma,2.0,"Lymphoma, Mantle-Cell",CHEMBL445813
+chronic lymphocytic leukemia,2.0,"Leukemia, Lymphocytic, Chronic, B-Cell",CHEMBL445813
+neoplasm,2.0,Neoplasms,CHEMBL4442620
+lymphoma,1.0,Lymphoma,CHEMBL445813
+multiple myeloma,1.0,Multiple Myeloma,CHEMBL445813
+non-small cell lung carcinoma,1.0,"Carcinoma, Non-Small-Cell Lung",CHEMBL4442620
+neoplasm,1.0,Neoplasms,CHEMBL445813
+allergic disease,2.0,Hypersensitivity,CHEMBL4483575
+multiple sclerosis,3.0,Multiple Sclerosis,CHEMBL4483575
+cancer,2.0,Neoplasms,CHEMBL4462530
+liver disease,1.0,Liver Diseases,CHEMBL4483575
+neoplasm,2.0,Neoplasms,CHEMBL4462530
+immune system disease,3.0,Immune System Diseases,CHEMBL4483575
+Sjogren syndrome,2.0,Sjogren's Syndrome,CHEMBL4483575
+chronic idiopathic urticaria,3.0,Chronic Urticaria,CHEMBL4483575
+neoplasm,1.0,Neoplasms,CHEMBL4482864
+diabetes mellitus,1.0,Diabetes Mellitus,CHEMBL457077
+diabetic neuropathy,1.0,Diabetic Neuropathies,CHEMBL457077
+melanoma,3.0,Melanoma,CHEMBL4583691
+non-small cell lung carcinoma,1.0,"Carcinoma, Non-Small-Cell Lung",CHEMBL4583691
+asthma,2.0,Asthma,CHEMBL4558527
+non-alcoholic fatty liver disease,2.0,Non-alcoholic Fatty Liver Disease,CHEMBL4549658
+neoplasm,1.0,Neoplasms,CHEMBL4583691
+liver disease,1.0,Liver Diseases,CHEMBL4549658
+neoplasm,1.0,Neoplasms,CHEMBL460702
+liposarcoma,1.0,Liposarcoma,CHEMBL4754493
+pain,2.0,Pain,CHEMBL477
+neoplasm,3.0,Neoplasms,CHEMBL477
+myocardial infarction,3.0,Myocardial Infarction,CHEMBL477
+cardiovascular disease,4.0,Cardiovascular Diseases,CHEMBL477
+chronic lymphocytic leukemia,1.0,"Leukemia, Lymphocytic, Chronic, B-Cell",CHEMBL477
+atrial fibrillation,3.0,Atrial Fibrillation,CHEMBL477
+cardiomyopathy,2.0,Cardiomyopathies,CHEMBL477
+Wolff-Parkinson-White Syndrome,4.0,Wolff-Parkinson-White Syndrome,CHEMBL477
+angina pectoris,3.0,"Angina, Stable",CHEMBL477
+coronary artery disease,2.0,Coronary Disease,CHEMBL477
+Takotsubo cardiomyopathy,2.0,Takotsubo Cardiomyopathy,CHEMBL477
+inflammation,1.0,Inflammation,CHEMBL477
+ischemia,1.0,Ischemia,CHEMBL477
+ST Elevation Myocardial Infarction,2.0,ST Elevation Myocardial Infarction,CHEMBL477
+paroxysmal tachycardia,4.0,"Tachycardia, Paroxysmal",CHEMBL477
+acute respiratory distress syndrome,2.0,Respiratory Distress Syndrome,CHEMBL477
+ventricular tachycardia,3.0,"Tachycardia, Ventricular",CHEMBL477
+acute myocardial infarction,3.0,Myocardial Infarction,CHEMBL477
+Myocardial Ischemia,3.0,Myocardial Ischemia,CHEMBL477
+cancer,3.0,Neoplasms,CHEMBL477
+coronary stenosis,3.0,Coronary Stenosis,CHEMBL477
+leukemia,1.0,Leukemia,CHEMBL477
+myelodysplastic syndrome,1.0,Myelodysplastic Syndromes,CHEMBL4784318
+acute myeloid leukemia,1.0,"Leukemia, Myeloid, Acute",CHEMBL4784318
+myeloid leukemia,1.0,"Leukemia, Myeloid",CHEMBL4784318
+neoplasm,1.0,Neoplasms,CHEMBL482967
+prostate adenocarcinoma,2.0,Prostatic Neoplasms,CHEMBL488025
+non-small cell lung carcinoma,3.0,"Carcinoma, Non-Small-Cell Lung",CHEMBL488025
+breast neoplasm,1.0,Breast Neoplasms,CHEMBL488025
+prostate cancer,2.0,"Prostatic Neoplasms, Castration-Resistant",CHEMBL488025
+lung cancer,2.0,Lung Neoplasms,CHEMBL488025
+metastasis,1.0,Neoplasm Metastasis,CHEMBL488025
+colorectal cancer,2.0,Colorectal Neoplasms,CHEMBL488025
+neoplasm,1.0,Neoplasms,CHEMBL488436
+neoplasm,3.0,Neoplasms,CHEMBL491473
+renal cell carcinoma,2.0,"Carcinoma, Renal Cell",CHEMBL491473
+glioblastoma multiforme,3.0,Glioblastoma,CHEMBL491473
+rectum cancer,1.0,Rectal Neoplasms,CHEMBL491473
+acute myeloid leukemia,1.0,"Leukemia, Myeloid, Acute",CHEMBL491473
+breast carcinoma,2.0,Breast Neoplasms,CHEMBL491473
+leukemia,1.0,Leukemia,CHEMBL491473
+prostate adenocarcinoma,2.0,Prostatic Neoplasms,CHEMBL491473
+non-small cell lung carcinoma,2.0,"Carcinoma, Non-Small-Cell Lung",CHEMBL491473
+biliary tract neoplasm,2.0,Biliary Tract Neoplasms,CHEMBL491473
+ovarian neoplasm,3.0,Ovarian Neoplasms,CHEMBL491473
+alveolar soft part sarcoma,2.0,"Sarcoma, Alveolar Soft Part",CHEMBL491473
+small cell lung carcinoma,2.0,Small Cell Lung Carcinoma,CHEMBL491473
+metastatic melanoma,1.0,Melanoma,CHEMBL491473
+metastatic neoplasm,1.0,Neoplasm Metastasis,CHEMBL491473
+thyroid carcinoma,1.0,Thyroid Neoplasms,CHEMBL491473
+gastric cancer,1.0,Stomach Neoplasms,CHEMBL491473
+peritoneum cancer,1.0,Peritoneal Neoplasms,CHEMBL491473
+fallopian tube cancer,1.0,Fallopian Tube Neoplasms,CHEMBL491473
+cervical cancer,2.0,Uterine Cervical Neoplasms,CHEMBL491473
+breast cancer,2.0,Breast Neoplasms,CHEMBL491473
+ovarian cancer,3.0,Ovarian Neoplasms,CHEMBL491473
+prostate cancer,2.0,"Prostatic Neoplasms, Castration-Resistant",CHEMBL491473
+lung cancer,1.0,Lung Neoplasms,CHEMBL491473
+endometrial cancer,1.0,Endometrial Neoplasms,CHEMBL491473
+brain neoplasm,1.0,Brain Neoplasms,CHEMBL491473
+metastatic prostate cancer,2.0,Prostatic Neoplasms,CHEMBL491473
+cancer,3.0,Neoplasms,CHEMBL491473
+colorectal cancer,2.0,Colorectal Neoplasms,CHEMBL491473
+cancer,1.0,Neoplasms,CHEMBL494089
+neoplasm,3.0,Neoplasms,CHEMBL502835
+renal cell carcinoma,2.0,"Carcinoma, Renal Cell",CHEMBL502835
+systemic scleroderma,3.0,"Scleroderma, Systemic",CHEMBL502835
+idiopathic pulmonary fibrosis,3.0,Idiopathic Pulmonary Fibrosis,CHEMBL502835
+non-small cell lung carcinoma,3.0,"Carcinoma, Non-Small-Cell Lung",CHEMBL502835
+hepatocellular carcinoma,2.0,"Carcinoma, Hepatocellular",CHEMBL502835
+acute myeloid leukemia,2.0,"Leukemia, Myeloid, Acute",CHEMBL502835
+small cell lung carcinoma,2.0,Small Cell Lung Carcinoma,CHEMBL502835
+multiple myeloma,1.0,Multiple Myeloma,CHEMBL502835
+cervical adenocarcinoma,2.0,Uterine Cervical Neoplasms,CHEMBL502835
+mesothelioma,2.0,Mesothelioma,CHEMBL502835
+pancreatic carcinoma,1.0,Pancreatic Neoplasms,CHEMBL502835
+sarcoma,2.0,Sarcoma,CHEMBL502835
+malignant pleural mesothelioma,2.0,Mesothelioma,CHEMBL502835
+gastric adenocarcinoma,2.0,Stomach Neoplasms,CHEMBL502835
+prostate adenocarcinoma,2.0,Prostatic Neoplasms,CHEMBL502835
+glioblastoma multiforme,2.0,Glioblastoma,CHEMBL502835
+cutaneous melanoma,1.0,Melanoma,CHEMBL502835
+squamous cell lung carcinoma,2.0,"Carcinoma, Squamous Cell",CHEMBL502835
+anaplastic astrocytoma,2.0,Astrocytoma,CHEMBL502835
+anaplastic oligodendroglioma,2.0,Oligodendroglioma,CHEMBL502835
+ovarian neoplasm,2.0,Ovarian Neoplasms,CHEMBL502835
+colorectal neoplasm,3.0,Colorectal Neoplasms,CHEMBL502835
+interstitial lung disease,3.0,"Lung Diseases, Interstitial",CHEMBL502835
+upper aerodigestive tract neoplasm,2.0,Head and Neck Neoplasms,CHEMBL502835
+"Genital neoplasm, female",1.0,"Genital Neoplasms, Female",CHEMBL502835
+gliosarcoma,2.0,Gliosarcoma,CHEMBL502835
+bronchiolitis obliterans,2.0,Bronchiolitis Obliterans,CHEMBL502835
+urothelial carcinoma,2.0,Urinary Bladder Neoplasms,CHEMBL502835
+pulmonary fibrosis,3.0,Pulmonary Fibrosis,CHEMBL502835
+chronic obstructive pulmonary disease,1.0,"Pulmonary Disease, Chronic Obstructive",CHEMBL50
+prostate adenocarcinoma,1.0,Prostatic Neoplasms,CHEMBL50
+chronic kidney disease,2.0,"Renal Insufficiency, Chronic",CHEMBL50
+gastroesophageal reflux disease,1.0,Gastroesophageal Reflux,CHEMBL50
+chronic hepatitis C virus infection,1.0,"Hepatitis C, Chronic",CHEMBL50
+oral lichen planus,1.0,"Lichen Planus, Oral",CHEMBL50
+lung adenocarcinoma,1.0,Adenocarcinoma of Lung,CHEMBL502835
+carcinoid tumor,2.0,Carcinoid Tumor,CHEMBL502835
+colon adenocarcinoma,1.0,"Pulmonary Disease, Chronic Obstructive",CHEMBL502835
+appendix cancer,2.0,Appendiceal Neoplasms,CHEMBL502835
+peritoneum cancer,2.0,Peritoneal Neoplasms,CHEMBL502835
+fallopian tube cancer,2.0,Fallopian Tube Neoplasms,CHEMBL502835
+salivary gland cancer,2.0,Salivary Gland Neoplasms,CHEMBL502835
+breast cancer,2.0,Breast Neoplasms,CHEMBL502835
+ovarian cancer,2.0,Ovarian Neoplasms,CHEMBL502835
+lung cancer,2.0,Lung Neoplasms,CHEMBL502835
+endometrial cancer,2.0,Endometrial Neoplasms,CHEMBL502835
+medullary thyroid gland carcinoma,2.0,"Carcinoma, Medullary",CHEMBL502835
+rectal carcinoma,1.0,Rectal Neoplasms,CHEMBL502835
+follicular lymphoma,2.0,"Lymphoma, Follicular",CHEMBL50
+COVID-19,3.0,Severe Acute Respiratory Syndrome,CHEMBL502835
+coronary artery disease,3.0,Coronary Disease,CHEMBL50
+childhood cancer,2.0,Neoplasms,CHEMBL50
+COVID-19,1.0,Severe Acute Respiratory Syndrome,CHEMBL50
+lymphangioleiomyomatosis,2.0,Lymphangioleiomyomatosis,CHEMBL502835
+hereditary hemorrhagic telangiectasia,2.0,"Telangiectasia, Hereditary Hemorrhagic",CHEMBL502835
+age-related macular degeneration,2.0,Macular Degeneration,CHEMBL50
+mouth neoplasm,2.0,Mouth Neoplasms,CHEMBL50
+type 2 diabetes mellitus,2.0,"Diabetes Mellitus, Type 2",CHEMBL50
+osteoarthritis,1.0,Osteoarthritis,CHEMBL50
+cystic fibrosis,2.0,Cystic Fibrosis,CHEMBL50
+Fanconi anemia,1.0,Fanconi Anemia,CHEMBL50
+squamous cell carcinoma,2.0,"Carcinoma, Squamous Cell",CHEMBL50
+idiopathic pulmonary fibrosis,1.0,Idiopathic Pulmonary Fibrosis,CHEMBL50
+obesity,2.0,Obesity,CHEMBL50
+Alzheimer disease,1.0,Alzheimer Disease,CHEMBL50
+colorectal adenocarcinoma,3.0,Colorectal Neoplasms,CHEMBL502835
+neuroendocrine neoplasm,2.0,Neuroendocrine Tumors,CHEMBL502835
+colorectal cancer,3.0,Colorectal Neoplasms,CHEMBL502835
+malignant colon neoplasm,1.0,Colonic Neoplasms,CHEMBL502835
+triple-negative breast cancer,2.0,Triple Negative Breast Neoplasms,CHEMBL50
+aging,2.0,Aging,CHEMBL50
+prostate cancer,1.0,"Prostatic Neoplasms, Castration-Resistant",CHEMBL50
+inflammation,1.0,Inflammation,CHEMBL50
+rheumatic disease,4.0,Rheumatic Diseases,CHEMBL509
+Arthralgia,4.0,Arthralgia,CHEMBL509
+Myalgia,4.0,Myalgia,CHEMBL509
+neoplasm,2.0,Neoplasms,CHEMBL5095260
+multiple sclerosis,2.0,Multiple Sclerosis,CHEMBL5083772
+non-small cell lung carcinoma,1.0,"Carcinoma, Non-Small-Cell Lung",CHEMBL5095260
+neoplasm,2.0,Neoplasms,CHEMBL5095099
+postherpetic neuralgia,2.0,"Neuralgia, Postherpetic",CHEMBL5089410
+neoplasm,1.0,Neoplasms,CHEMBL5199065
+non-Hodgkins lymphoma,1.0,"Lymphoma, Non-Hodgkin",CHEMBL521851
+neoplasm,1.0,Neoplasms,CHEMBL521851
+non-small cell lung carcinoma,2.0,"Carcinoma, Non-Small-Cell Lung",CHEMBL521851
+breast cancer,2.0,Breast Neoplasms,CHEMBL521851
+cancer,1.0,Neoplasms,CHEMBL521851
+peritoneum cancer,2.0,Peritoneal Neoplasms,CHEMBL52609
+fallopian tube cancer,2.0,Fallopian Tube Neoplasms,CHEMBL52609
+ovarian cancer,2.0,Ovarian Neoplasms,CHEMBL52609
+ovarian neoplasm,3.0,Ovarian Neoplasms,CHEMBL53463
+lymphoid leukemia,2.0,"Leukemia, Lymphoid",CHEMBL53463
+neoplasm,4.0,Neoplasms,CHEMBL53463
+hepatocellular carcinoma,3.0,"Carcinoma, Hepatocellular",CHEMBL53463
+breast carcinoma,3.0,Breast Neoplasms,CHEMBL53463
+osteosarcoma,3.0,Osteosarcoma,CHEMBL53463
+sarcoma,3.0,Sarcoma,CHEMBL53463
+ovarian carcinoma,3.0,Ovarian Neoplasms,CHEMBL53463
+non-Hodgkins lymphoma,3.0,"Lymphoma, Non-Hodgkin",CHEMBL53463
+carcinoma,3.0,Carcinoma,CHEMBL53463
+glioblastoma multiforme,2.0,Glioblastoma,CHEMBL53463
+Cutaneous T-cell lymphoma,1.0,"Lymphoma, T-Cell, Cutaneous",CHEMBL53463
+acute lymphoblastic leukemia,3.0,Precursor Cell Lymphoblastic Leukemia-Lymphoma,CHEMBL53463
+lymphoma,3.0,Lymphoma,CHEMBL53463
+small cell lung carcinoma,3.0,Small Cell Lung Carcinoma,CHEMBL53463
+endometrial neoplasm,3.0,Endometrial Neoplasms,CHEMBL53463
+Mantle cell lymphoma,3.0,"Lymphoma, Mantle-Cell",CHEMBL53463
+breast neoplasm,3.0,Breast Neoplasms,CHEMBL53463
+drug-induced liver injury,3.0,Chemical and Drug Induced Liver Injury,CHEMBL539
+B-cell acute lymphoblastic leukemia,3.0,"Leukemia, Biphenotypic, Acute",CHEMBL53463
+chronic lymphocytic leukemia,3.0,"Leukemia, Lymphocytic, Chronic, B-Cell",CHEMBL53463
+neoplasm of mature B-cells,3.0,"Lymphoma, Follicular",CHEMBL53463
+Ewing sarcoma,3.0,"Sarcoma, Ewing",CHEMBL53463
+Hodgkins lymphoma,3.0,Hodgkin Disease,CHEMBL53463
+T-cell acute lymphoblastic leukemia,3.0,"Leukemia, Biphenotypic, Acute",CHEMBL53463
+unspecified peripheral T-cell lymphoma,3.0,"Lymphoma, T-Cell, Peripheral",CHEMBL53463
+adenoid cystic carcinoma,2.0,"Carcinoma, Adenoid Cystic",CHEMBL53463
+angioimmunoblastic T-cell lymphoma,3.0,Immunoblastic Lymphadenopathy,CHEMBL53463
+Burkitts lymphoma,2.0,Burkitt Lymphoma,CHEMBL53463
+diffuse large B-cell lymphoma,3.0,"Lymphoma, Large B-Cell, Diffuse",CHEMBL53463
+Kaposi's sarcoma,3.0,"Sarcoma, Kaposi",CHEMBL53463
+leiomyosarcoma,3.0,Leiomyosarcoma,CHEMBL53463
+leukemia,3.0,Leukemia,CHEMBL53463
+mesothelioma,2.0,Mesothelioma,CHEMBL53463
+neuroblastoma,3.0,Neuroblastoma,CHEMBL53463
+oligoastrocytoma,2.0,Oligodendroglioma,CHEMBL53463
+oligodendroglioma,2.0,Oligodendroglioma,CHEMBL53463
+prostate adenocarcinoma,2.0,Prostatic Neoplasms,CHEMBL53463
+renal cell carcinoma,2.0,"Carcinoma, Renal Cell",CHEMBL53463
+malignant pleural mesothelioma,2.0,Mesothelioma,CHEMBL53463
+multiple myeloma,3.0,Multiple Myeloma,CHEMBL53463
+anaplastic astrocytoma,2.0,Astrocytoma,CHEMBL53463
+pancreatic carcinoma,2.0,Pancreatic Neoplasms,CHEMBL53463
+rhabdomyosarcoma,2.0,Rhabdomyosarcoma,CHEMBL53463
+anaplastic large cell lymphoma,2.0,"Lymphoma, Large-Cell, Anaplastic",CHEMBL53463
+nasopharyngeal neoplasm,2.0,Nasopharyngeal Neoplasms,CHEMBL53463
+cholangiocarcinoma,2.0,Cholangiocarcinoma,CHEMBL53463
+triple-negative breast cancer,3.0,Triple Negative Breast Neoplasms,CHEMBL53463
+plasma cell leukemia,2.0,"Leukemia, Plasma Cell",CHEMBL53463
+male breast carcinoma,1.0,"Breast Neoplasms, Male",CHEMBL53463
+inflammatory breast carcinoma,3.0,Inflammatory Breast Neoplasms,CHEMBL53463
+"Lymphoma, AIDS-Related",2.0,"Lymphoma, AIDS-Related",CHEMBL53463
+soft tissue sarcoma,3.0,Sarcoma,CHEMBL53463
+Hereditary breast and ovarian cancer syndrome,2.0,Hereditary Breast and Ovarian Cancer Syndrome,CHEMBL53463
+inflammation,4.0,Inflammation,CHEMBL539
+myelodysplastic syndrome,2.0,Myelodysplastic Syndromes,CHEMBL53463
+acute myeloid leukemia,2.0,"Leukemia, Myeloid, Acute",CHEMBL53463
+non-small cell lung carcinoma,2.0,"Carcinoma, Non-Small-Cell Lung",CHEMBL53463
+optic nerve glioblastoma,2.0,Optic Nerve Glioma,CHEMBL53463
+metastasis,2.0,Neoplasm Metastasis,CHEMBL53463
+Fallopian Tube Carcinoma,3.0,Fallopian Tube Neoplasms,CHEMBL53463
+Thymic Carcinoma,1.0,Thymoma,CHEMBL53463
+Thymoma,1.0,Thymoma,CHEMBL53463
+peritoneal neoplasm,3.0,Peritoneal Neoplasms,CHEMBL53463
+Nausea and vomiting,3.0,Postoperative Nausea and Vomiting,CHEMBL53463
+breast ductal carcinoma in situ,2.0,"Carcinoma, Intraductal, Noninfiltrating",CHEMBL53463
+ganglioneuroblastoma,3.0,Ganglioneuroblastoma,CHEMBL53463
+gastric adenocarcinoma,2.0,Stomach Neoplasms,CHEMBL53463
+"Blast Phase Chronic Myelogenous Leukemia, BCR-ABL1 Positive",2.0,Blast Crisis,CHEMBL53463
+Hepatoblastoma,3.0,Hepatoblastoma,CHEMBL53463
+neuroendocrine neoplasm,2.0,Neuroendocrine Tumors,CHEMBL53463
+Abnormality of blood and blood-forming tissues,1.0,Hematologic Diseases,CHEMBL53463
+childhood acute lymphoblastic leukemia,3.0,Precursor Cell Lymphoblastic Leukemia-Lymphoma,CHEMBL53463
+lymphoblastic lymphoma,3.0,Precursor Cell Lymphoblastic Leukemia-Lymphoma,CHEMBL53463
+gastric cancer,2.0,Stomach Neoplasms,CHEMBL53463
+urinary bladder cancer,3.0,Urinary Bladder Neoplasms,CHEMBL53463
+neutropenia,3.0,Neutropenia,CHEMBL53463
+brain cancer,3.0,Brain Neoplasms,CHEMBL53463
+peritoneum cancer,3.0,Peritoneal Neoplasms,CHEMBL53463
+thyroid cancer,2.0,Thyroid Neoplasms,CHEMBL53463
+fallopian tube cancer,3.0,Fallopian Tube Neoplasms,CHEMBL53463
+liver cancer,3.0,Liver Neoplasms,CHEMBL53463
+carcinosarcoma,2.0,Carcinosarcoma,CHEMBL53463
+cervical cancer,2.0,Uterine Cervical Neoplasms,CHEMBL53463
+urethra cancer,1.0,Urethral Neoplasms,CHEMBL53463
+breast carcinoma in situ,1.0,Breast Carcinoma In Situ,CHEMBL53463
+salivary gland cancer,2.0,Salivary Gland Neoplasms,CHEMBL53463
+breast cancer,3.0,Breast Neoplasms,CHEMBL53463
+ovarian cancer,3.0,Ovarian Neoplasms,CHEMBL53463
+prostate cancer,2.0,"Prostatic Neoplasms, Castration-Resistant",CHEMBL53463
+classic Hodgkin lymphoma,3.0,Hodgkin Disease,CHEMBL53463
+endometrial cancer,3.0,Endometrial Neoplasms,CHEMBL53463
+hemophagocytic syndrome,3.0,"Lymphohistiocytosis, Hemophagocytic",CHEMBL53463
+Castleman disease,1.0,Castleman Disease,CHEMBL53463
+T-cell non-Hodgkin lymphoma,2.0,"Lymphoma, T-Cell",CHEMBL53463
+pilocytic astrocytoma,2.0,Astrocytoma,CHEMBL53463
+choroid plexus neoplasm,3.0,Choroid Plexus Neoplasms,CHEMBL53463
+carcinoma of liver and intrahepatic biliary tract,3.0,Liver Neoplasms,CHEMBL53463
+follicular lymphoma,3.0,"Lymphoma, Follicular",CHEMBL53463
+kidney Wilms tumor,2.0,Wilms Tumor,CHEMBL53463
+acute leukemia of ambiguous lineage,3.0,"Leukemia, Biphenotypic, Acute",CHEMBL53463
+adult T-cell leukemia/lymphoma,3.0,"Leukemia-Lymphoma, Adult T-Cell",CHEMBL53463
+extranodal nasal NK/T cell lymphoma,3.0,"Granuloma, Lethal Midline",CHEMBL53463
+metastatic melanoma,1.0,Melanoma,CHEMBL53463
+urothelial carcinoma,3.0,Urinary Bladder Neoplasms,CHEMBL53463
+malignant glioma,2.0,Glioma,CHEMBL53463
+angiosarcoma,2.0,Hemangiosarcoma,CHEMBL53463
+Malignant Bone Neoplasm,2.0,Bone Neoplasms,CHEMBL53463
+lymphoplasmacytic lymphoma,3.0,Waldenstrom Macroglobulinemia,CHEMBL53463
+kidney cancer,3.0,Kidney Neoplasms,CHEMBL53463
+childhood kidney neoplasm,3.0,Kidney Neoplasms,CHEMBL53463
+lung neoplasm,2.0,Lung Neoplasms,CHEMBL53463
+dedifferentiated liposarcoma,2.0,Liposarcoma,CHEMBL53463
+mouth neoplasm,2.0,Mouth Neoplasms,CHEMBL53463
+mature T-cell and NK-cell non-Hodgkin lymphoma,3.0,"Lymphoma, T-Cell, Peripheral",CHEMBL53463
+urinary bladder carcinoma,3.0,Urinary Bladder Neoplasms,CHEMBL53463
+retinoblastoma,3.0,Retinoblastoma,CHEMBL53463
+primary systemic amyloidosis,1.0,Immunoglobulin Light-chain Amyloidosis,CHEMBL53463
+malignant epithelial tumor of ovary,2.0,"Carcinoma, Ovarian Epithelial",CHEMBL53463
+hematopoietic and lymphoid cell neoplasm,2.0,Hematologic Neoplasms,CHEMBL53463
+brain neoplasm,3.0,Brain Neoplasms,CHEMBL53463
+Desmoid-type fibromatosis,3.0,Desmoid Tumors,CHEMBL53463
+adrenal cortex carcinoma,2.0,Adrenal Cortex Neoplasms,CHEMBL53463
+cancer,4.0,Neoplasms,CHEMBL53463
+T-lymphoblastic lymphoma,3.0,Precursor T-Cell Lymphoblastic Leukemia-Lymphoma,CHEMBL53463
+neoplasm,2.0,Neoplasms,CHEMBL5314497
+injury,1.0,Wounds and Injuries,CHEMBL539
+Skin ulcer,3.0,Skin Ulcer,CHEMBL539
+plasma cell neoplasm,2.0,"Neoplasms, Plasma Cell",CHEMBL53463
+astrocytoma,2.0,Astrocytoma,CHEMBL53463
+liposarcoma,2.0,Liposarcoma,CHEMBL53463
+lymphoid neoplasm,2.0,Hematologic Neoplasms,CHEMBL53463
+bone neoplasm,2.0,Bone Neoplasms,CHEMBL53463
+pancreatic neoplasm,2.0,Pancreatic Neoplasms,CHEMBL53463
+blastic plasmacytoid dendritic cell neoplasm,2.0,Blastic Plasmacytoid Dendritic Cell Neoplasm,CHEMBL53463
+Paraganglioma,2.0,Paraganglioma,CHEMBL53463
+Primary Effusion Lymphoma,1.0,"Lymphoma, Primary Effusion",CHEMBL53463
+marginal zone B-cell lymphoma,3.0,"Lymphoma, B-Cell, Marginal Zone",CHEMBL53463
+B-cell non-Hodgkins lymphoma,1.0,"Lymphoma, B-Cell",CHEMBL53463
+mixed glioma,2.0,Glioma,CHEMBL53463
+pancreatic ductal adenocarcinoma,1.0,"Carcinoma, Pancreatic Ductal",CHEMBL53463
+adult hepatocellular carcinoma,3.0,Liver Neoplasms,CHEMBL53463
+cancer,2.0,Neoplasms,CHEMBL5314497
+actinic keratosis,2.0,"Keratosis, Actinic",CHEMBL547
+neuroblastoma,3.0,Neuroblastoma,CHEMBL547
+acne,4.0,Acne Vulgaris,CHEMBL547
+infection,1.0,Infections,CHEMBL547
+HIV-1 infection,2.0,HIV Infections,CHEMBL547
+rosacea,3.0,Rosacea,CHEMBL547
+Hodgkins lymphoma,1.0,Hodgkin Disease,CHEMBL547
+myelodysplastic syndrome,1.0,Myelodysplastic Syndromes,CHEMBL547
+acute myeloid leukemia,1.0,"Leukemia, Myeloid, Acute",CHEMBL547
+acute promyelocytic leukemia,1.0,"Leukemia, Promyelocytic, Acute",CHEMBL547
+Burkitts lymphoma,1.0,Burkitt Lymphoma,CHEMBL547
+chronic myelogenous leukemia,1.0,"Leukemia, Myelogenous, Chronic, BCR-ABL Positive",CHEMBL547
+diffuse large B-cell lymphoma,1.0,"Lymphoma, Large B-Cell, Diffuse",CHEMBL547
+glioblastoma multiforme,2.0,Glioblastoma,CHEMBL547
+leukemia,2.0,Leukemia,CHEMBL547
+neoplasm,1.0,Neoplasms,CHEMBL547
+renal cell carcinoma,1.0,"Carcinoma, Renal Cell",CHEMBL547
+multiple myeloma,2.0,Multiple Myeloma,CHEMBL547
+anaplastic astrocytoma,1.0,Astrocytoma,CHEMBL547
+anaplastic oligodendroglioma,1.0,Oligodendroglioma,CHEMBL547
+medulloblastoma,3.0,Medulloblastoma,CHEMBL547
+focal segmental glomerulosclerosis,2.0,"Glomerulosclerosis, Focal Segmental",CHEMBL547
+head and neck malignant neoplasia,3.0,Head and Neck Neoplasms,CHEMBL547
+Juvenile Myelomonocytic Leukemia,2.0,"Leukemia, Myelomonocytic, Juvenile",CHEMBL547
+epidermolysis bullosa,1.0,Epidermolysis Bullosa,CHEMBL547
+mycosis fungoides,2.0,Mycosis Fungoides,CHEMBL547
+gliosarcoma,1.0,Gliosarcoma,CHEMBL547
+tinea pedis,2.0,Tinea Pedis,CHEMBL547
+azoospermia,2.0,Azoospermia,CHEMBL547
+emphysema,2.0,Emphysema,CHEMBL547
+ganglioneuroblastoma,3.0,Ganglioneuroblastoma,CHEMBL547
+brain neoplasm,3.0,Brain Neoplasms,CHEMBL547
+Central Nervous System Neoplasm,3.0,Central Nervous System Neoplasms,CHEMBL547
+dysplasia of cervix,3.0,Uterine Cervical Dysplasia,CHEMBL547
+Klinefelter's syndrome,2.0,Klinefelter Syndrome,CHEMBL547
+childhood acute lymphoblastic leukemia,1.0,Precursor Cell Lymphoblastic Leukemia-Lymphoma,CHEMBL547
+lymphoblastic lymphoma,1.0,Precursor Cell Lymphoblastic Leukemia-Lymphoma,CHEMBL547
+kidney cancer,3.0,Kidney Neoplasms,CHEMBL547
+cervical cancer,2.0,Uterine Cervical Neoplasms,CHEMBL547
+mixed glioma,1.0,Glioma,CHEMBL547
+prostate cancer,2.0,"Prostatic Neoplasms, Castration-Resistant",CHEMBL547
+lung cancer,3.0,Lung Neoplasms,CHEMBL547
+ichthyosis,2.0,Ichthyosis,CHEMBL547
+COVID-19,3.0,Severe Acute Respiratory Syndrome,CHEMBL547
+Alzheimer disease,1.0,Alzheimer Disease,CHEMBL547
+Wilms tumor,1.0,Wilms Tumor,CHEMBL547
+breast cancer,3.0,Breast Neoplasms,CHEMBL547
+lymphoma,2.0,Lymphoma,CHEMBL547
+freckles,1.0,Melanosis,CHEMBL547
+adult oligodendroglioma,1.0,Oligodendroglioma,CHEMBL547
+adult glioblastoma,2.0,Glioblastoma,CHEMBL547
+B-cell acute lymphoblastic leukemia,4.0,Precursor Cell Lymphoblastic Leukemia-Lymphoma,CHEMBL5416410
+"Blast Phase Chronic Myelogenous Leukemia, BCR-ABL1 Positive",4.0,"Leukemia, Myelogenous, Chronic, BCR-ABL Positive",CHEMBL5416410
+neoplasm,3.0,Neoplasms,CHEMBL553
+neoplasm,3.0,Neoplasms,CHEMBL554
+head and neck squamous cell carcinoma,2.0,"Carcinoma, Squamous Cell",CHEMBL554
+head and neck squamous cell carcinoma,3.0,"Carcinoma, Squamous Cell",CHEMBL553
+breast carcinoma,3.0,Breast Neoplasms,CHEMBL554
+pancreatic carcinoma,3.0,Pancreatic Neoplasms,CHEMBL553
+non-small cell lung carcinoma,3.0,"Carcinoma, Non-Small-Cell Lung",CHEMBL553
+leukemia,2.0,Leukemia,CHEMBL553
+breast neoplasm,3.0,Breast Neoplasms,CHEMBL554
+psoriasis,2.0,Psoriasis,CHEMBL553
+squamous cell carcinoma,3.0,"Carcinoma, Squamous Cell",CHEMBL553
+ependymoma,2.0,Ependymoma,CHEMBL553
+myelodysplastic syndrome,2.0,Myelodysplastic Syndromes,CHEMBL553
+mouth neoplasm,3.0,Mouth Neoplasms,CHEMBL553
+chronic kidney disease,1.0,"Renal Insufficiency, Chronic",CHEMBL554
+melanoma,2.0,Melanoma,CHEMBL554
+chronic hepatitis C virus infection,1.0,"Hepatitis C, Chronic",CHEMBL553
+squamous cell carcinoma,2.0,"Carcinoma, Squamous Cell",CHEMBL554
+polycythemia vera,2.0,Polycythemia Vera,CHEMBL553
+non-small cell lung carcinoma,2.0,"Carcinoma, Non-Small-Cell Lung",CHEMBL554
+carcinoma,2.0,Carcinoma,CHEMBL553
+adenocarcinoma,2.0,Adenocarcinoma,CHEMBL554
+colorectal adenocarcinoma,2.0,Colorectal Neoplasms,CHEMBL554
+renal cell carcinoma,1.0,"Carcinoma, Renal Cell",CHEMBL554
+pancreatic carcinoma,2.0,Pancreatic Neoplasms,CHEMBL554
+brain disease,3.0,Brain Diseases,CHEMBL554
+Pituitary Gland Adenoma,2.0,Pituitary Neoplasms,CHEMBL554
+hepatocellular carcinoma,3.0,"Carcinoma, Hepatocellular",CHEMBL553
+acute myeloid leukemia,2.0,"Leukemia, Myeloid, Acute",CHEMBL553
+bronchoalveolar adenocarcinoma,2.0,"Adenocarcinoma, Bronchiolo-Alveolar",CHEMBL553
+clear cell renal carcinoma,1.0,"Carcinoma, Renal Cell",CHEMBL553
+germ cell tumor,2.0,"Neoplasms, Germ Cell and Embryonal",CHEMBL553
+glioblastoma multiforme,2.0,Glioblastoma,CHEMBL553
+mesothelioma,2.0,Mesothelioma,CHEMBL553
+renal cell carcinoma,1.0,"Carcinoma, Renal Cell",CHEMBL553
+anaplastic astrocytoma,1.0,Astrocytoma,CHEMBL553
+anaplastic oligodendroglioma,1.0,Oligodendroglioma,CHEMBL553
+esophageal carcinoma,2.0,Esophageal Neoplasms,CHEMBL553
+large cell lung carcinoma,3.0,"Carcinoma, Large Cell",CHEMBL553
+pancreatic neoplasm,3.0,Pancreatic Neoplasms,CHEMBL553
+ovarian neoplasm,2.0,Ovarian Neoplasms,CHEMBL553
+nasopharyngeal neoplasm,2.0,Nasopharyngeal Neoplasms,CHEMBL553
+head and neck malignant neoplasia,3.0,Head and Neck Neoplasms,CHEMBL553
+Ebola hemorrhagic fever,1.0,"Hemorrhagic Fever, Ebola",CHEMBL553
+Thymoma,2.0,Thymoma,CHEMBL553
+rectum cancer,1.0,Rectal Neoplasms,CHEMBL553
+gliosarcoma,2.0,Gliosarcoma,CHEMBL553
+Familial adenomatous polyposis,2.0,Adenomatous Polyposis Coli,CHEMBL553
+thyroid carcinoma,1.0,Thyroid Neoplasms,CHEMBL554
+esophageal squamous cell carcinoma,2.0,Esophageal Neoplasms,CHEMBL554
+soft tissue sarcoma,3.0,Sarcoma,CHEMBL554
+lung adenocarcinoma,1.0,Adenocarcinoma of Lung,CHEMBL553
+melanoma,1.0,Melanoma,CHEMBL553
+breast ductal adenocarcinoma,2.0,"Carcinoma, Ductal",CHEMBL554
+head and neck malignant neoplasia,3.0,Head and Neck Neoplasms,CHEMBL554
+gastric cancer,2.0,Stomach Neoplasms,CHEMBL554
+brain cancer,2.0,Brain Neoplasms,CHEMBL554
+peritoneum cancer,2.0,Peritoneal Neoplasms,CHEMBL554
+cervical cancer,2.0,Uterine Cervical Neoplasms,CHEMBL554
+breast cancer,3.0,Breast Neoplasms,CHEMBL554
+esophageal cancer,2.0,Esophageal Neoplasms,CHEMBL554
+ovarian cancer,2.0,Ovarian Neoplasms,CHEMBL554
+prostate cancer,1.0,"Prostatic Neoplasms, Castration-Resistant",CHEMBL554
+endometrial cancer,1.0,Endometrial Neoplasms,CHEMBL554
+multiple myeloma,1.0,Multiple Myeloma,CHEMBL553
+pharynx cancer,0.5,Pharyngeal Neoplasms,CHEMBL553
+gastrointestinal disease,2.0,Digestive System Diseases,CHEMBL553
+diffuse intrinsic pontine glioma,2.0,Diffuse Intrinsic Pontine Glioma,CHEMBL553
+Central Nervous System Neoplasm,1.0,Central Nervous System Neoplasms,CHEMBL553
+neuroendocrine neoplasm,2.0,Neuroendocrine Tumors,CHEMBL553
+urinary bladder cancer,2.0,Urinary Bladder Neoplasms,CHEMBL553
+brain cancer,1.0,Brain Neoplasms,CHEMBL553
+fallopian tube cancer,2.0,Fallopian Tube Neoplasms,CHEMBL553
+liver cancer,2.0,Liver Neoplasms,CHEMBL553
+skin cancer,2.0,Skin Neoplasms,CHEMBL553
+biliary tract cancer,3.0,Biliary Tract Neoplasms,CHEMBL553
+mixed glioma,1.0,Glioma,CHEMBL553
+childhood ependymoma,2.0,Ependymoma,CHEMBL553
+breast cancer,2.0,Breast Neoplasms,CHEMBL553
+esophageal cancer,2.0,Esophageal Neoplasms,CHEMBL553
+ovarian cancer,2.0,Ovarian Neoplasms,CHEMBL553
+prostate cancer,2.0,"Prostatic Neoplasms, Castration-Resistant",CHEMBL553
+lung cancer,3.0,Lung Neoplasms,CHEMBL553
+pilocytic astrocytoma,1.0,Astrocytoma,CHEMBL553
+subependymal giant cell astrocytoma,1.0,Astrocytoma,CHEMBL553
+carcinoma of liver and intrahepatic biliary tract,2.0,Liver Neoplasms,CHEMBL553
+lung neoplasm,3.0,Lung Neoplasms,CHEMBL553
+hematopoietic and lymphoid cell neoplasm,2.0,Hematologic Neoplasms,CHEMBL553
+head and neck neoplasia,3.0,Head and Neck Neoplasms,CHEMBL554
+metastasis,3.0,Neoplasm Metastasis,CHEMBL553
+urinary bladder carcinoma,0.5,Urinary Bladder Neoplasms,CHEMBL554
+HER2 Positive Breast Carcinoma,3.0,Breast Neoplasms,CHEMBL554
+cancer,3.0,Neoplasms,CHEMBL554
+Malignant Pancreatic Neoplasm,3.0,Pancreatic Neoplasms,CHEMBL553
+cancer,3.0,Neoplasms,CHEMBL553
+bile duct carcinoma,2.0,Bile Duct Neoplasms,CHEMBL554
+Paraganglioma,2.0,Paraganglioma,CHEMBL554
+gallbladder cancer,2.0,Gallbladder Neoplasms,CHEMBL554
+colorectal cancer,2.0,Colorectal Neoplasms,CHEMBL554
+astrocytoma,1.0,Astrocytoma,CHEMBL553
+breast neoplasm,2.0,Breast Neoplasms,CHEMBL553
+colonic neoplasm,1.0,Colonic Neoplasms,CHEMBL553
+colorectal cancer,3.0,Colorectal Neoplasms,CHEMBL553
+adult glioblastoma,2.0,Glioblastoma,CHEMBL553
+diffuse large B-cell lymphoma,1.0,"Lymphoma, Large B-Cell, Diffuse",CHEMBL565612
+ulcerative colitis,2.0,"Colitis, Ulcerative",CHEMBL565612
+posterior uveitis,2.0,"Uveitis, Posterior",CHEMBL565612
+psoriasis,2.0,Psoriasis,CHEMBL565612
+lymphoma,1.0,Lymphoma,CHEMBL565612
+Uveal Melanoma,1.0,Uveal Melanoma,CHEMBL565612
+panuveitis,2.0,Panuveitis,CHEMBL565612
+leukemia,2.0,Leukemia,CHEMBL572878
+non-small cell lung carcinoma,2.0,"Carcinoma, Non-Small-Cell Lung",CHEMBL572878
+myelodysplastic syndrome,1.0,Myelodysplastic Syndromes,CHEMBL572878
+acute lymphoblastic leukemia,1.0,Precursor Cell Lymphoblastic Leukemia-Lymphoma,CHEMBL572878
+chronic myelogenous leukemia,1.0,"Leukemia, Myelogenous, Chronic, BCR-ABL Positive",CHEMBL572878
+lymphoid leukemia,1.0,"Leukemia, Lymphoid",CHEMBL572878
+cancer,1.0,Neoplasms,CHEMBL572878
+neoplasm,1.0,Neoplasms,CHEMBL572878
+colorectal cancer,1.0,Colorectal Neoplasms,CHEMBL572878
+neoplasm,1.0,Neoplasms,CHEMBL575448
+breast cancer,2.0,Breast Neoplasms,CHEMBL575448
+neoplasm,4.0,Neoplasms,CHEMBL58
+acute myeloid leukemia,3.0,"Leukemia, Myeloid, Acute",CHEMBL58
+central nervous system cancer,1.0,Glioma,CHEMBL58
+diffuse large B-cell lymphoma,3.0,"Lymphoma, Large B-Cell, Diffuse",CHEMBL58
+lymphoid leukemia,3.0,"Leukemia, Lymphoid",CHEMBL58
+Mantle cell lymphoma,2.0,"Lymphoma, Mantle-Cell",CHEMBL58
+unspecified peripheral T-cell lymphoma,1.0,"Lymphoma, T-Cell, Peripheral",CHEMBL58
+lymphoma,2.0,Lymphoma,CHEMBL58
+multiple sclerosis,3.0,Multiple Sclerosis,CHEMBL58
+chronic lymphocytic leukemia,3.0,"Leukemia, Lymphocytic, Chronic, B-Cell",CHEMBL58
+metastatic prostate cancer,3.0,Prostatic Neoplasms,CHEMBL58
+myelodysplastic syndrome,2.0,Myelodysplastic Syndromes,CHEMBL58
+acute lymphoblastic leukemia,3.0,Precursor Cell Lymphoblastic Leukemia-Lymphoma,CHEMBL58
+acute promyelocytic leukemia,3.0,"Leukemia, Promyelocytic, Acute",CHEMBL58
+angioimmunoblastic T-cell lymphoma,1.0,Immunoblastic Lymphadenopathy,CHEMBL58
+chronic myelogenous leukemia,1.0,"Leukemia, Myelogenous, Chronic, BCR-ABL Positive",CHEMBL58
+leukemia,3.0,Leukemia,CHEMBL58
+prostate adenocarcinoma,3.0,Prostatic Neoplasms,CHEMBL58
+prostate carcinoma,3.0,Prostatic Neoplasms,CHEMBL58
+relapsing-remitting multiple sclerosis,2.0,"Multiple Sclerosis, Relapsing-Remitting",CHEMBL58
+non-Hodgkins lymphoma,2.0,"Lymphoma, Non-Hodgkin",CHEMBL58
+secondary progressive multiple sclerosis,3.0,"Multiple Sclerosis, Chronic Progressive",CHEMBL58
+precursor T-cell lymphoblastic leukemia-lymphoma,1.0,Precursor T-Cell Lymphoblastic Leukemia-Lymphoma,CHEMBL58
+lymphoblastic lymphoma,3.0,Precursor Cell Lymphoblastic Leukemia-Lymphoma,CHEMBL58
+cancer,4.0,Neoplasms,CHEMBL58
+prostate cancer,3.0,"Prostatic Neoplasms, Castration-Resistant",CHEMBL58
+follicular lymphoma,3.0,"Lymphoma, Follicular",CHEMBL58
+acute leukemia of ambiguous lineage,2.0,"Leukemia, Biphenotypic, Acute",CHEMBL58
+acute promyelocytic leukemia,3.0,"Leukemia, Promyelocytic, Acute",CHEMBL599552
+atopic eczema,2.0,"Dermatitis, Atopic",CHEMBL599552
+psoriasis,2.0,Psoriasis,CHEMBL599552
+anal neoplasm,2.0,Anus Neoplasms,CHEMBL599552
+psoriasis vulgaris,2.0,Psoriasis,CHEMBL599552
+acute myeloid leukemia,1.0,"Leukemia, Myeloid, Acute",CHEMBL599552
+Airway obstruction,4.0,"Lung Diseases, Obstructive",CHEMBL603
+breast cancer,2.0,Breast Neoplasms,CHEMBL603
+ovarian cancer,2.0,Ovarian Neoplasms,CHEMBL603
+asthma,4.0,Asthma,CHEMBL603
+allergic disease,2.0,Hypersensitivity,CHEMBL603
+neoplasm,1.0,Neoplasms,CHEMBL607707
+non-small cell lung carcinoma,2.0,"Carcinoma, Non-Small-Cell Lung",CHEMBL607707
+colonic neoplasm,2.0,Colonic Neoplasms,CHEMBL607707
+rectum cancer,2.0,Rectal Neoplasms,CHEMBL607707
+colorectal neoplasm,2.0,Colorectal Neoplasms,CHEMBL607707
+lung neoplasm,2.0,Lung Neoplasms,CHEMBL607707
+neoplasm,2.0,Neoplasms,CHEMBL6068018
+Herpes Zoster,2.0,Herpes Zoster,CHEMBL70046
+postherpetic neuralgia,2.0,"Neuralgia, Postherpetic",CHEMBL70046
+viral disease,4.0,Virus Diseases,CHEMBL788
+leukemia,2.0,Leukemia,CHEMBL788
+chronic obstructive pulmonary disease,2.0,"Pulmonary Disease, Chronic Obstructive",CHEMBL790
+infection,4.0,Infections,CHEMBL790
+periodontitis,3.0,Periodontitis,CHEMBL790
+bacteriemia,3.0,Bacteremia,CHEMBL790
+pneumonia,3.0,Pneumonia,CHEMBL790
+dental caries,3.0,Dental Caries,CHEMBL790
+Staphylococcus aureus infection,3.0,Staphylococcal Infections,CHEMBL790
+infectious disease,3.0,Communicable Diseases,CHEMBL790
+Peri-Implantitis,2.0,Peri-Implantitis,CHEMBL790
+ventilator-associated pneumonia,2.0,"Pneumonia, Ventilator-Associated",CHEMBL790
+oral mucositis,2.0,Stomatitis,CHEMBL790
+Neonatal sepsis,2.0,Neonatal Sepsis,CHEMBL790
+bacterial disease,3.0,Bacterial Infections,CHEMBL790
+Acanthamoeba keratitis,2.0,Acanthamoeba Keratitis,CHEMBL790
+diabetic foot,2.0,Diabetic Foot,CHEMBL790
+eye infection,4.0,Eye Infections,CHEMBL788
+eye infection,4.0,Eye Infections,CHEMBL790
+neutropenia,3.0,Neutropenia,CHEMBL790
+pharyngitis,3.0,Pharyngitis,CHEMBL790
+gingivitis,3.0,Gingivitis,CHEMBL790
+periodontal disorder,2.0,Periodontal Diseases,CHEMBL790
+COVID-19,2.0,Severe Acute Respiratory Syndrome,CHEMBL790
+ischemia,1.0,Ischemia,CHEMBL752
+non-small cell lung carcinoma,2.0,"Carcinoma, Non-Small-Cell Lung",CHEMBL790
+Periodontal Pocket,1.0,Periodontal Pocket,CHEMBL790
+influenza,2.0,"Influenza, Human",CHEMBL8260
+rheumatic disease,4.0,Rheumatic Diseases,CHEMBL93645
+Myalgia,4.0,Myalgia,CHEMBL93645
+Arthralgia,4.0,Arthralgia,CHEMBL93645
+pulpitis,2.0,Pulpitis,CHEMBL93645
+rheumatoid arthritis,4.0,"Arthritis, Rheumatoid",CHEMBL93645
+spondylitis,4.0,Spondylitis,CHEMBL93645
+osteoarthritis,4.0,Osteoarthritis,CHEMBL93645
+acute lymphoblastic leukemia,3.0,Precursor Cell Lymphoblastic Leukemia-Lymphoma,CHEMBL941
+acute myeloid leukemia,2.0,"Leukemia, Myeloid, Acute",CHEMBL941
+chronic myelogenous leukemia,3.0,"Leukemia, Myelogenous, Chronic, BCR-ABL Positive",CHEMBL941
+clear cell renal carcinoma,1.0,"Carcinoma, Renal Cell",CHEMBL941
+colorectal adenocarcinoma,1.0,Colorectal Neoplasms,CHEMBL941
+fibromatosis,2.0,Fibroma,CHEMBL941
+gastric adenocarcinoma,2.0,Stomach Neoplasms,CHEMBL941
+glioblastoma multiforme,2.0,Glioblastoma,CHEMBL941
+leukemia,3.0,Leukemia,CHEMBL941
+neoplasm,3.0,Neoplasms,CHEMBL941
+rheumatoid arthritis,2.0,"Arthritis, Rheumatoid",CHEMBL941
+sarcoma,3.0,Sarcoma,CHEMBL941
+systemic scleroderma,2.0,"Scleroderma, Systemic",CHEMBL941
+melanoma,2.0,Melanoma,CHEMBL941
+pulmonary arterial hypertension,3.0,"Hypertension, Pulmonary",CHEMBL941
+fibrosarcoma,1.0,Fibrosarcoma,CHEMBL941
+metastatic melanoma,2.0,Melanoma,CHEMBL941
+anaplastic large cell lymphoma,1.0,"Lymphoma, Large-Cell, Anaplastic",CHEMBL941
+stomach neoplasm,2.0,Stomach Neoplasms,CHEMBL941
+seasonal allergic rhinitis,1.0,"Rhinitis, Allergic, Seasonal",CHEMBL941
+colonic neoplasm,2.0,Colonic Neoplasms,CHEMBL941
+acute lung injury,1.0,Acute Lung Injury,CHEMBL941
+non-Hodgkins lymphoma,1.0,"Lymphoma, Non-Hodgkin",CHEMBL941
+Plasmodium falciparum malaria,2.0,"Malaria, Falciparum",CHEMBL941
+desmoplastic small round cell tumor,1.0,Desmoplastic Small Round Cell Tumor,CHEMBL941
+papillary thyroid carcinoma,2.0,Thyroid Neoplasms,CHEMBL941
+stroke,3.0,Stroke,CHEMBL941
+Thymic Carcinoma,1.0,Thymoma,CHEMBL941
+Hypereosinophilic syndrome,2.0,Hypereosinophilic Syndrome,CHEMBL941
+lymphoblastic lymphoma,3.0,Precursor Cell Lymphoblastic Leukemia-Lymphoma,CHEMBL941
+thyroid cancer,2.0,Thyroid Neoplasms,CHEMBL941
+myeloid leukemia,3.0,"Leukemia, Myeloid",CHEMBL941
+pulmonary hypertension,3.0,"Hypertension, Pulmonary",CHEMBL941
+breast cancer,2.0,Breast Neoplasms,CHEMBL941
+lung cancer,2.0,Lung Neoplasms,CHEMBL941
+graft versus host disease,3.0,Graft vs Host Disease,CHEMBL941
+hematopoietic and lymphoid cell neoplasm,1.0,Hematologic Neoplasms,CHEMBL941
+Spinal cord injury,2.0,Spinal Cord Injuries,CHEMBL941
+COVID-19,3.0,Severe Acute Respiratory Syndrome,CHEMBL941
+Desmoid-type fibromatosis,2.0,Desmoid Tumors,CHEMBL941
+cirrhosis of liver,1.0,Liver Cirrhosis,CHEMBL941
+chordoma,2.0,Chordoma,CHEMBL941
+gastrointestinal stromal tumor,3.0,Gastrointestinal Stromal Tumors,CHEMBL941
+tuberculosis,2.0,Tuberculosis,CHEMBL941
+head and neck squamous cell carcinoma,0.5,"Carcinoma, Squamous Cell",CHEMBL941
+pneumonia,3.0,Pneumonia,CHEMBL941
+influenza,3.0,"Influenza, Human",CHEMBL941
+Malignant Pancreatic Neoplasm,1.0,Pancreatic Neoplasms,CHEMBL941
+cancer,3.0,Neoplasms,CHEMBL941
+lymphoid leukemia,2.0,"Leukemia, Lymphoid",CHEMBL941
+head and neck malignant neoplasia,0.5,Head and Neck Neoplasms,CHEMBL941
+colorectal cancer,1.0,Colorectal Neoplasms,CHEMBL941

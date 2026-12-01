@@ -1,0 +1,25 @@
+stage,operation,columns,n_records_affected,reason,action
+0,Baseline recorded,all,20407,"Raw shape (20407, 19); raw copy and working copy created",none (diagnostic)
+1,ID relationship analysed,"molecule_chembl_id, resolved_chembl_id",14100,Added has_chembl_id and id_resolved_differs; no ID value was changed,column added (2 flags)
+1,Resolved IDs shared by several records,resolved_chembl_id,58,Resolved ID is not unique; examined in Stage 7,none (diagnostic)
+2,Exact duplicate check,all original columns,0,Rows identical in every original column; removal (if any) happens in Stage 10,none (diagnostic)
+3,Missing SMILES,smiles,62,"Structure-based analysis impossible; rows are moved to the audit table in Stage 10, not deleted",none (diagnostic)
+3,descriptors_missing flag,descriptor columns,64,Flag only; nothing imputed,column added
+4,Whitespace stripping,text columns,0,Only applied where whitespace was found,none (nothing to strip)
+4,name_type / iupac_is_copy_of_name / is_small_molecule flags,"name, iupac_name, molecule_type",19415,Flags only; original text untouched,columns added (3)
+5,Count columns converted float -> Int64,"max_phase, first_approval, hbd, hba, rtb, aromatic_rings, ro5_violations",20407,All values were whole numbers; NaN preserved as <NA>,type converted
+5,max_phase = -1 recoded to missing in max_phase_clean,"max_phase, max_phase_clean",1,-1 is not a valid development phase; original column kept,column added
+5,large_mw_flag (mol_weight > 1500),mol_weight,25,"Very large molecules can be legitimate (peptides, macrocycles); flagged, not removed",column added
+6,SMILES parsed with RDKit,smiles,62,Records without a parseable structure (missing or invalid); moved to audit table in Stage 10,none (diagnostic)
+6,Multi-fragment records flagged,smiles,55,Salts/solvates kept as deposited; parent structure stored in separate columns,columns added
+6,InChIKey compared with RDKit,inchi_key,0,Original inchi_key never overwritten,none (diagnostic)
+7,InChIKey duplicate groups found,inchi_key,58,Same structure registered more than once; removal decided in Stage 10,none (diagnostic)
+7,Parent-level duplicate groups found,parent_inchikey,108,"Same parent compound (salt/solvate forms, plus the tautomer duplicates of the InChIKey check); salt forms are kept and flagged with parent_group_id in Stage 10",none (diagnostic)
+8,Source vs RDKit descriptor comparison,descriptor columns,20407,Saved as molecules_descriptor_qc.csv; source values kept as they are,none (diagnostic)
+8,hba_differs_rdkit_flag,hba,152,HBA definition differs between sources/tools; flag only,column added
+8,ro5_inconsistent_flag,ro5_violations,41,ro5_violations does not match the row's own descriptors (often salt MW); flag only,column added
+9,Approval-field consistency,"max_phase, first_approval, is_approved",1,"Records where is_approved and max_phase disagree; reported, not overwritten",none (diagnostic)
+10,Exact duplicates removed,all original columns,0,Identical in every original column,rows removed (kept in audit table)
+10,Redundant records of the same compound removed,"inchi_key, resolved_chembl_id",29,"Same InChIKey + same resolved ChEMBL ID + same source; representative kept, mapping saved",rows removed (kept in audit table)
+10,Records without usable structure moved to audit table,smiles,62,Cannot be used for structure-based analysis; kept in molecules_invalid_smiles for annotation joins,rows removed (kept in audit table)
+10,parent_group_id / parent_group_size,parent_inchikey,50,"Records sharing a parent compound (different salt/solvate forms); kept, flagged",columns added (2)

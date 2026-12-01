@@ -1,0 +1,149 @@
+action_type,max_phase,mechanism_of_action,molecule_chembl_id,target_chembl_id
+INHIBITOR,3,Stem cell growth factor receptor inhibitor,CHEMBL101253,CHEMBL1936
+INHIBITOR,3,Platelet-derived growth factor receptor inhibitor,CHEMBL101253,CHEMBL2095189
+INHIBITOR,3,Vascular endothelial growth factor receptor inhibitor,CHEMBL101253,CHEMBL2095227
+INHIBITOR,3,Macrophage colony stimulating factor receptor inhibitor,CHEMBL101253,CHEMBL1844
+INHIBITOR,4,Epidermal growth factor receptor erbB1 inhibitor,CHEMBL1079742,CHEMBL203
+INHIBITOR,2,Serine/threonine-protein kinase AKT inhibitor,CHEMBL1079175,CHEMBL2111353
+INHIBITOR,3,Insulin-like growth factor I receptor inhibitor,CHEMBL1091644,CHEMBL1957
+INHIBITOR,3,Insulin receptor inhibitor,CHEMBL1091644,CHEMBL1981
+INHIBITOR,3,Heat shock protein HSP90 inhibitor,CHEMBL109480,CHEMBL2095165
+INHIBITOR,4,"PARP 1, 2 and 3 inhibitor",CHEMBL1173055,CHEMBL3390820
+INHIBITOR,4,Cyclooxygenase-2 inhibitor,CHEMBL118,CHEMBL230
+INHIBITOR,2,Bromodomain and extra-terminal motif (BET) inhibitor,CHEMBL1232461,CHEMBL4296614
+INHIBITOR,4,Human immunodeficiency virus type 1 reverse transcriptase inhibitor,CHEMBL129,CHEMBL247
+INHIBITOR,4,Vascular endothelial growth factor receptor inhibitor,CHEMBL1289926,CHEMBL2095227
+INHIBITOR,4,Vascular endothelial growth factor receptor inhibitor,CHEMBL1289494,CHEMBL2095227
+INHIBITOR,4,Vitamin k epoxide reductase complex subunit 1 isoform 1 inhibitor,CHEMBL1466,CHEMBL1930
+INHIBITOR,4,DNA inhibitor,CHEMBL1448,CHEMBL2366043
+INHIBITOR,4,DNA inhibitor,CHEMBL1448,CHEMBL2366044
+INHIBITOR,1,Stem cell growth factor receptor inhibitor,CHEMBL1614710,CHEMBL1936
+INHIBITOR,1,Vascular endothelial growth factor receptor inhibitor,CHEMBL1614710,CHEMBL2095227
+INHIBITOR,2,PI3-kinase class I inhibitor,CHEMBL1684984,CHEMBL3559703
+INHIBITOR,2,Hepatocyte growth factor receptor inhibitor,CHEMBL1822792,CHEMBL3717
+INHIBITOR,4,Fibroblast growth factor receptor inhibitor,CHEMBL1834657,CHEMBL2095217
+INHIBITOR,4,Fibroblast growth factor receptor inhibitor,CHEMBL1852688,CHEMBL2095217
+INHIBITOR,4,CDK6/cyclin D1 inhibitor,CHEMBL189963,CHEMBL2111455
+INHIBITOR,4,Cyclin-dependent kinase 4/cyclin D1 inhibitor,CHEMBL189963,CHEMBL1907601
+INHIBITOR,3,Fibroblast growth factor receptor 3 inhibitor,CHEMBL1908391,CHEMBL2742
+INHIBITOR,3,Stem cell growth factor receptor inhibitor,CHEMBL1908391,CHEMBL1936
+INHIBITOR,3,Platelet-derived growth factor receptor inhibitor,CHEMBL1908391,CHEMBL2095189
+INHIBITOR,1,Serine/threonine-protein kinase PIM inhibitor,CHEMBL1952329,CHEMBL3559682
+INHIBITOR,1,Glycogen synthase kinase-3 inhibitor,CHEMBL1969664,CHEMBL2095188
+INHIBITOR,2,Serine/threonine-protein kinase Aurora inhibitor,CHEMBL1980297,CHEMBL3430911
+INHIBITOR,2,Vascular endothelial growth factor receptor inhibitor,CHEMBL1980297,CHEMBL2095227
+INHIBITOR,2,SRC inhibitor,CHEMBL1980297,CHEMBL2363074
+INHIBITOR,2,Platelet-derived growth factor receptor inhibitor,CHEMBL1980297,CHEMBL2095189
+INHIBITOR,2,Tyrosine-protein kinase TIE-2 inhibitor,CHEMBL2010872,CHEMBL4128
+INHIBITOR,2,Vascular endothelial growth factor receptor inhibitor,CHEMBL2010872,CHEMBL2095227
+INHIBITOR,3,PI3-kinase class I inhibitor,CHEMBL2017974,CHEMBL3559703
+INHIBITOR,3,Epidermal growth factor receptor erbB1 inhibitor,CHEMBL2087361,CHEMBL203
+INHIBITOR,4,Janus Kinase (JAK) inhibitor,CHEMBL2103743,CHEMBL2363062
+INHIBITOR,1,Hepatocyte growth factor receptor inhibitor,CHEMBL2133806,CHEMBL3717
+INHIBITOR,1,Serine/threonine-protein kinase Aurora inhibitor,CHEMBL2140408,CHEMBL3430911
+INHIBITOR,2,PI3-kinase class I inhibitor,CHEMBL2165191,CHEMBL3559703
+ACTIVATOR,2,Hexokinase type IV activator,CHEMBL2165615,CHEMBL3820
+INHIBITOR,1,Platelet-derived growth factor receptor inhibitor,CHEMBL2180604,CHEMBL2095189
+INHIBITOR,1,Vascular endothelial growth factor receptor inhibitor,CHEMBL2180604,CHEMBL2095227
+INHIBITOR,3,FK506-binding protein 1A inhibitor,CHEMBL219410,CHEMBL1902
+INHIBITOR,2,Fibroblast growth factor receptor 1 inhibitor,CHEMBL2220486,CHEMBL3650
+INHIBITOR,2,Vascular endothelial growth factor receptor inhibitor,CHEMBL2220486,CHEMBL2095227
+INHIBITOR,2,Fibroblast growth factor receptor 2 inhibitor,CHEMBL2220486,CHEMBL4142
+INHIBITOR,3,Serine/threonine-protein kinase AKT inhibitor,CHEMBL2219422,CHEMBL2111353
+INHIBITOR,4,Serine/threonine-protein kinase AKT inhibitor,CHEMBL2325741,CHEMBL2111353
+INHIBITOR,2,TGF-beta receptor type I inhibitor,CHEMBL2364611,CHEMBL4439
+INHIBITOR,3,PI3-kinase class I inhibitor,CHEMBL2387080,CHEMBL3559703
+,4,Unknown,CHEMBL24944,
+INHIBITOR,2,Vascular endothelial growth factor receptor 2 inhibitor,CHEMBL253969,CHEMBL279
+INHIBITOR,2,Epidermal growth factor receptor erbB1 inhibitor,CHEMBL258940,CHEMBL203
+ANTAGONIST,1,Adenosine A2b receptor antagonist,CHEMBL260933,CHEMBL255
+INHIBITOR,3,Fibroblast growth factor receptor inhibitor,CHEMBL270995,CHEMBL2095217
+INHIBITOR,3,Vascular endothelial growth factor receptor inhibitor,CHEMBL270995,CHEMBL2095227
+INHIBITOR,3,Fibroblast growth factor receptor inhibitor,CHEMBL274654,CHEMBL2095217
+INHIBITOR,3,Platelet-derived growth factor receptor inhibitor,CHEMBL274654,CHEMBL2095189
+INHIBITOR,3,Vascular endothelial growth factor receptor 2 inhibitor,CHEMBL274654,CHEMBL279
+INHIBITOR,3,Stem cell growth factor receptor inhibitor,CHEMBL276711,CHEMBL1936
+INHIBITOR,3,Vascular endothelial growth factor receptor inhibitor,CHEMBL276711,CHEMBL2095227
+,4,Unknown,CHEMBL291338,
+,4,Unknown,CHEMBL290106,
+INHIBITOR,2,Hepatocyte growth factor receptor inhibitor,CHEMBL3039525,CHEMBL3717
+INHIBITOR,2,Vascular endothelial growth factor receptor 2 inhibitor,CHEMBL3039525,CHEMBL279
+INHIBITOR,4,DNA gyrase inhibitor,CHEMBL31,CHEMBL2311225
+INHIBITOR,4,Topoisomerase IV inhibitor,CHEMBL31,CHEMBL2363033
+INHIBITOR,4,Janus Kinase (JAK) inhibitor,CHEMBL3137308,CHEMBL2363062
+INHIBITOR,2,Serine/threonine-protein kinase AKT inhibitor,CHEMBL3137336,CHEMBL2111353
+INHIBITOR,4,Hepatocyte growth factor receptor inhibitor,CHEMBL3188267,CHEMBL3717
+ACTIVATOR,2,Hexokinase type IV activator,CHEMBL3219124,CHEMBL3820
+INHIBITOR,4,RAF serine/threonine protein kinase inhibitor,CHEMBL3348923,CHEMBL3559685
+INHIBITOR,2,Fibroblast growth factor receptor inhibitor,CHEMBL3348846,CHEMBL2095217
+INHIBITOR,4,Epidermal growth factor receptor erbB1 inhibitor,CHEMBL3353410,CHEMBL203
+INHIBITOR,2,PI3-kinase class I inhibitor,CHEMBL3360203,CHEMBL3559703
+INHIBITOR,3,Rho-associated protein kinase inhibitor,CHEMBL3426621,CHEMBL2111459
+INHIBITOR,1,PI3-kinase class I inhibitor,CHEMBL3544966,CHEMBL3559703
+INHIBITOR,3,Epidermal growth factor receptor erbB1 inhibitor,CHEMBL3545308,CHEMBL203
+INHIBITOR,3,Epidermal growth factor receptor inhibitor,CHEMBL3545154,CHEMBL2363049
+INHIBITOR,1,Serine/threonine-protein kinase PIM inhibitor,CHEMBL3651966,CHEMBL3559682
+INHIBITOR,3,Fibroblast growth factor receptor inhibitor,CHEMBL377300,CHEMBL2095217
+INHIBITOR,3,Vascular endothelial growth factor receptor inhibitor,CHEMBL377300,CHEMBL2095227
+INHIBITOR,2,Epidermal growth factor receptor erbB1 inhibitor,CHEMBL3786098,CHEMBL203
+AGONIST,4,Retinoic acid receptor agonist,CHEMBL38,CHEMBL2363069
+INHIBITOR,3,Rho-associated protein kinase inhibitor,CHEMBL38380,CHEMBL2111459
+INHIBITOR,4,Neurotrophic tyrosine kinase receptor inhibitor,CHEMBL3889654,CHEMBL3559684
+INHIBITOR,4,Solute carrier family 22 member 12 inhibitor,CHEMBL388590,CHEMBL6120
+INHIBITOR,2,Fibroblast growth factor receptor 2 inhibitor,CHEMBL3907479,CHEMBL4142
+INHIBITOR,2,Fibroblast growth factor receptor 3 inhibitor,CHEMBL3907479,CHEMBL2742
+INHIBITOR,2,Fibroblast growth factor receptor 1 inhibitor,CHEMBL3907479,CHEMBL3650
+INHIBITOR,2,RAF serine/threonine protein kinase inhibitor,CHEMBL3977543,CHEMBL3559685
+INHIBITOR,2,Hepatocyte growth factor receptor inhibitor,CHEMBL3989914,CHEMBL3717
+INHIBITOR,2,Macrophage-stimulating protein receptor inhibitor,CHEMBL3989914,CHEMBL2689
+INHIBITOR,2,Vascular endothelial growth factor receptor inhibitor,CHEMBL3989914,CHEMBL2095227
+INHIBITOR,2,Tyrosine-protein kinase TIE-2 inhibitor,CHEMBL3989914,CHEMBL4128
+INHIBITOR,2,Epidermal growth factor receptor erbB1 inhibitor,CHEMBL3989970,CHEMBL203
+INHIBITOR,2,Epidermal growth factor receptor erbB1 inhibitor,CHEMBL3989970,CHEMBL203
+INHIBITOR,2,Epidermal growth factor receptor erbB1 inhibitor,CHEMBL3989970,CHEMBL203
+INHIBITOR,2,Epidermal growth factor receptor erbB1 inhibitor,CHEMBL3989970,CHEMBL203
+INHIBITOR,2,Serine/threonine-protein kinase Aurora inhibitor,CHEMBL402548,CHEMBL3430911
+INHIBITOR,2,SRC inhibitor,CHEMBL403989,CHEMBL2363074
+INHIBITOR,2,Ephrin type-B receptor 4 inhibitor,CHEMBL403989,CHEMBL5147
+INHIBITOR,2,Fibroblast growth factor receptor 1 inhibitor,CHEMBL403989,CHEMBL3650
+INHIBITOR,2,Fibroblast growth factor receptor 2 inhibitor,CHEMBL403989,CHEMBL4142
+INHIBITOR,2,Platelet-derived growth factor receptor beta inhibitor,CHEMBL403989,CHEMBL1913
+INHIBITOR,2,Vascular endothelial growth factor receptor 1 inhibitor,CHEMBL403989,CHEMBL1868
+INHIBITOR,2,Vascular endothelial growth factor receptor 2 inhibitor,CHEMBL403989,CHEMBL279
+AGONIST,4,Peroxisome proliferator-activated receptor gamma agonist,CHEMBL408,CHEMBL235
+INHIBITOR,4,FK506-binding protein 1A inhibitor,CHEMBL413,CHEMBL1902
+INHIBITOR,2,PI3-kinase class I inhibitor,CHEMBL411907,CHEMBL3559703
+INHIBITOR,4,Cyclooxygenase-2 inhibitor,CHEMBL416146,CHEMBL230
+INHIBITOR,4,Arachidonate 5-lipoxygenase inhibitor,CHEMBL421,CHEMBL215
+INHIBITOR,4,Cyclooxygenase inhibitor,CHEMBL421,CHEMBL2094253
+INHIBITOR,2,Cyclin-dependent kinase inhibitor,CHEMBL445813,CHEMBL3559691
+INHIBITOR,2,Cyclin-dependent kinase inhibitor,CHEMBL4442620,CHEMBL3559691
+INHIBITOR,3,B-raf/RAF proto-oncogene serine/threonine-protein kinase inhibitor,CHEMBL4583691,CHEMBL3883317
+INHIBITOR,2,Hepatocyte growth factor receptor inhibitor,CHEMBL460702,CHEMBL3717
+AGONIST,4,Adenosine receptor agonist,CHEMBL477,CHEMBL2111329
+INHIBITOR,1,Serine/threonine-protein kinase Aurora inhibitor,CHEMBL482967,CHEMBL3430911
+INHIBITOR,1,Vascular endothelial growth factor receptor 2 inhibitor,CHEMBL482967,CHEMBL279
+INHIBITOR,1,Cyclin-dependent kinase inhibitor,CHEMBL488436,CHEMBL3559691
+INHIBITOR,3,Stem cell growth factor receptor inhibitor,CHEMBL491473,CHEMBL1936
+INHIBITOR,3,Platelet-derived growth factor receptor inhibitor,CHEMBL491473,CHEMBL2095189
+INHIBITOR,3,Vascular endothelial growth factor receptor inhibitor,CHEMBL491473,CHEMBL2095227
+INHIBITOR,1,Serine/threonine-protein kinase AKT inhibitor,CHEMBL494089,CHEMBL2111353
+INHIBITOR,1,cAMP-dependent protein kinase (PKA) inhibitor,CHEMBL494089,CHEMBL2094138
+INHIBITOR,1,Protein kinase C (PKC) inhibitor,CHEMBL494089,CHEMBL2093867
+INHIBITOR,4,Bacterial enoyl-[acyl-carrier-protein] reductase inhibitor,CHEMBL496,CHEMBL2364678
+INHIBITOR,2,PI3-kinase class I inhibitor,CHEMBL521851,CHEMBL3559703
+AGONIST,4,Retinoic acid receptor agonist,CHEMBL547,CHEMBL2363069
+INHIBITOR,4,Bcr/Abl fusion protein inhibitor,CHEMBL5416410,CHEMBL2096618
+INHIBITOR,1,Insulin-like growth factor I receptor inhibitor,CHEMBL551064,CHEMBL1957
+INHIBITOR,2,Protein kinase C (PKC) inhibitor,CHEMBL565612,CHEMBL2093867
+INHIBITOR,1,Rho-associated protein kinase inhibitor,CHEMBL571948,CHEMBL2111459
+INHIBITOR,2,Serine/threonine-protein kinase Aurora inhibitor,CHEMBL572878,CHEMBL3430911
+INHIBITOR,2,Insulin-like growth factor I receptor inhibitor,CHEMBL575448,CHEMBL1957
+INHIBITOR,2,Insulin receptor inhibitor,CHEMBL575448,CHEMBL1981
+ANTAGONIST,4,Cysteinyl leukotriene receptor 1 antagonist,CHEMBL603,CHEMBL1798
+INHIBITOR,2,Epidermal growth factor receptor erbB1 inhibitor,CHEMBL607707,CHEMBL203
+INHIBITOR,4,DNA polymerase catalytic subunit inhibitor,CHEMBL70046,CHEMBL5944
+INHIBITOR,4,DNA polymerase inhibitor,CHEMBL70046,CHEMBL4859
+INHIBITOR,4,DNA inhibitor,CHEMBL788,CHEMBL2366042
+,4,Unknown,CHEMBL752,
+INHIBITOR,2,Cyclooxygenase-2 inhibitor,CHEMBL93645,CHEMBL230

@@ -1,0 +1,21 @@
+{
+  "POPULATION": "all",
+  "TAUTOMER_KEY": true,
+  "EXCLUDE_FRAGMENT_REVIEW": true,
+  "EXCLUDE_METALS": true,
+  "MIN_HEAVY_ATOMS": null,
+  "MAX_HEAVY_ATOMS": null,
+  "CORR_THRESHOLD": 0.9,
+  "CLIP_Z": 5.0,
+  "FP_RADIUS": 2,
+  "FP_BITS": 2048,
+  "descriptors_used": [
+    "mol_weight",
+    "alogp",
+    "hbd",
+    "hba",
+    "psa",
+    "rtb",
+    "aromatic_rings"
+  ]
+}

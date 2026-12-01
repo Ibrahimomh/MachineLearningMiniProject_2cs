@@ -1,0 +1,13 @@
+metric,raw,cleaned,difference
+rows,20407,20316,-91
+columns,19,39,20
+rows: chembl_original,407,345,-62
+rows: zenodo_new,20000,19971,-29
+missing SMILES,62,0,-62
+invalid SMILES,0,0,0
+multi-fragment records,55,55,0
+exact duplicate rows,0,0,0
+duplicate InChIKeys (rows beyond the first),29,0,-29
+unique resolved_chembl_id,20378,20316,-62
+rows with real ChEMBL ID (CHEMBL...),14507,14416,-91
+approved (is_approved=1),96,93,-3

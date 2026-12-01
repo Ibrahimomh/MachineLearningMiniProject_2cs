@@ -1,0 +1,1130 @@
+item,item_type,detail,n_all,n_annotated,support_all,support_annotated,in_structure_db,in_bio_db,dropped_reason_structure,dropped_reason_bio,col_structure_db,col_bio_db
+FG:amide,structure,[NX3][CX3](=[OX1])[#6],10760,172,0.5307,0.5358,True,True,,,0,0
+FG:tertiary_amide,structure,[NX3;H0]([#6])([#6])[CX3](=[OX1])[#6],3192,51,0.1574,0.1589,True,True,,,1,1
+FG:lactam,structure,[NX3;R][CX3;R](=[OX1]),2213,42,0.1091,0.1308,True,True,,,2,2
+FG:urea,structure,[NX3][CX3](=[OX1])[NX3],1847,26,0.0911,0.081,True,True,,,3,3
+FG:diaryl_urea,structure,c[NX3;H1][CX3](=[OX1])[NX3;H1]c,684,12,0.0337,0.0374,True,True,,,4,4
+FG:carbamate,structure,[NX3][CX3](=[OX1])[OX2][#6],513,4,0.0253,0.0125,True,False,,too_rare,5,
+FG:sulfonamide,structure,[SX4](=[OX1])(=[OX1])[NX3],1210,21,0.0597,0.0654,True,True,,,6,5
+FG:sulfone,structure,[#6][SX4](=[OX1])(=[OX1])[#6],579,8,0.0286,0.0249,True,True,,,7,6
+FG:thioether,structure,[#6][SX2][#6],640,6,0.0316,0.0187,True,False,,too_rare,8,
+FG:carboxylic_acid,structure,"[CX3](=[OX1])[OX2H1,OX1-]",526,8,0.0259,0.0249,True,True,,,9,7
+FG:ester,structure,[#6][CX3](=[OX1])[OX2][#6],586,7,0.0289,0.0218,True,False,,too_rare,10,
+FG:nitrile,structure,[NX1]#[CX2],2286,23,0.1127,0.0717,True,True,,,11,8
+FG:nitro,structure,"[$([NX3](=O)=O),$([NX3+](=O)[O-])]",198,1,0.0098,0.0031,True,False,,too_rare,12,
+FG:fluorine,structure,[F],6708,141,0.3309,0.4393,True,True,,,13,9
+FG:chlorine,structure,[Cl],3628,65,0.1789,0.2025,True,True,,,14,10
+FG:bromine,structure,[Br],617,7,0.0304,0.0218,True,False,,too_rare,15,
+FG:iodine,structure,[I],76,9,0.0037,0.028,True,True,,,16,11
+FG:trifluoromethyl,structure,[CX4](F)(F)F,2105,36,0.1038,0.1121,True,True,,,17,12
+FG:aryl_fluoride,structure,c[F],4234,107,0.2088,0.3333,True,True,,,18,13
+FG:aryl_chloride,structure,c[Cl],3579,64,0.1765,0.1994,True,True,,,19,14
+FG:aliphatic_hydroxyl,structure,[OX2H][CX4],2804,55,0.1383,0.1713,True,True,,,20,15
+FG:phenol,structure,[OX2H]c,1126,12,0.0555,0.0374,True,True,,,21,16
+FG:aryl_methyl_ether,structure,c[OX2][CH3],3343,59,0.1649,0.1838,True,True,,,22,17
+FG:aryl_ether,structure,c[OX2][#6],6982,133,0.3444,0.4143,True,True,,,23,18
+FG:aniline_NH2,structure,[NX3;H2]c,2861,39,0.1411,0.1215,True,True,,,24,19
+FG:basic_aliphatic_amine,structure,"[NX3;!$(N-[#6,#16]=[O,N,S]);!$(N-a);!$(N-[#7,#8]);!$(N-C#N)]([CX4])",6349,135,0.3131,0.4206,True,True,,,25,20
+FG:piperazine,structure,[NX3]1CC[NX3]CC1,2187,50,0.1079,0.1558,True,True,,,26,21
+FG:N_methylpiperazine,structure,[CH3][NX3]1CC[NX3]CC1,770,25,0.038,0.0779,True,True,,,27,22
+FG:morpholine,structure,[NX3]1CCOCC1,1879,39,0.0927,0.1215,True,True,,,28,23
+FG:piperidine,structure,[NX3]1CCCCC1,3000,56,0.148,0.1745,True,True,,,29,24
+FG:pyrrolidine,structure,[NX3]1CCCC1,1708,27,0.0842,0.0841,True,True,,,30,25
+FG:diarylamine_NH,structure,c[NX3;H1]c,5159,115,0.2545,0.3583,True,True,,,31,26
+FG:anilino_heteroaryl,structure,[c;!$(c:n)][NX3;H1][c;$(c:n)],3916,82,0.1931,0.2555,True,True,,,32,27
+FG:aminopyrimidine,structure,[NX3]c1nccc[n]1,3087,68,0.1523,0.2118,True,True,,,33,28
+FG:aminopyridine_like,structure,[NX3;!$(N-C=O)]c(:n),10567,184,0.5212,0.5732,True,True,,,34,29
+FG:pyridine_N,structure,[nX2;r6],15553,233,0.7671,0.7259,True,True,,,35,30
+FG:imidazole_like,structure,"[nX2;r5]:[c,n]:[nX3;r5]",4156,61,0.205,0.19,True,True,,,36,31
+FG:NH_heteroaromatic,structure,"[nX3;H1;r5,r6]",5467,79,0.2696,0.2461,True,True,,,37,32
+FG:biaryl,structure,[a;R]-!@[a;R],11489,144,0.5667,0.4486,True,True,,,38,33
+FG:acrylamide_warhead,structure,[CH2]=[CH][CX3](=[OX1])[NX3],608,14,0.03,0.0436,True,True,,,39,34
+FG:michael_acceptor,structure,[CX3]=[CX3][CX3]=[OX1],1512,34,0.0746,0.1059,True,True,,,40,35
+FG:alkyne,structure,[CX2]#[CX2],636,11,0.0314,0.0343,True,True,,,41,36
+FG:phosphorus,structure,[#15],112,5,0.0055,0.0156,True,False,,too_rare,42,
+FG:boron,structure,[#5],12,0,0.0006,0.0,False,False,too_rare,too_rare,,
+RING:c1ccccc1,ring_system,c1ccccc1,13824,223,0.6818,0.6947,True,True,,,43,37
+RING:c1ccncc1,ring_system,c1ccncc1,5643,66,0.2783,0.2056,True,True,,,44,38
+RING:c1cncnc1,ring_system,c1cncnc1,2875,50,0.1418,0.1558,True,True,,,45,39
+RING:C1CCNCC1,ring_system,C1CCNCC1,2747,53,0.1355,0.1651,True,True,,,46,40
+RING:C1CNCCN1,ring_system,C1CNCCN1,2049,47,0.1011,0.1464,True,True,,,47,41
+RING:c1cnnc1,ring_system,c1cnnc1,2041,29,0.1007,0.0903,True,True,,,48,42
+RING:C1COCCN1,ring_system,C1COCCN1,1795,39,0.0885,0.1215,True,False,,identical_to:FG:morpholine,49,
+RING:C1CC1,ring_system,C1CC1,1495,22,0.0737,0.0685,True,True,,,50,43
+RING:C1CCNC1,ring_system,C1CCNC1,1198,20,0.0591,0.0623,True,True,,,51,44
+RING:c1ccc2ncncc2c1,ring_system,c1ccc2ncncc2c1,1029,29,0.0508,0.0903,True,True,,,52,45
+RING:C1CCCCC1,ring_system,C1CCCCC1,993,12,0.049,0.0374,True,True,,,53,46
+RING:c1ccc2ncccc2c1,ring_system,c1ccc2ncccc2c1,916,16,0.0452,0.0498,True,True,,,54,47
+RING:c1cn[nH]c1,ring_system,c1cn[nH]c1,707,16,0.0349,0.0498,True,True,,,55,48
+RING:c1cscn1,ring_system,c1cscn1,605,7,0.0298,0.0218,True,False,,too_rare,56,
+RING:C1CCOCC1,ring_system,C1CCOCC1,579,4,0.0286,0.0125,True,False,,too_rare,57,
+RING:c1ncc2cc[nH]c2n1,ring_system,c1ncc2cc[nH]c2n1,509,7,0.0251,0.0218,True,False,,too_rare,58,
+RING:c1cncn1,ring_system,c1cncn1,504,5,0.0249,0.0156,True,False,,too_rare,59,
+RING:c1ccc2[nH]ccc2c1,ring_system,c1ccc2[nH]ccc2c1,502,6,0.0248,0.0187,True,False,,too_rare,60,
+RING:c1cnc2ccnn2c1,ring_system,c1cnc2ccnn2c1,488,4,0.0241,0.0125,True,False,,too_rare,61,
+RING:c1ccsc1,ring_system,c1ccsc1,480,3,0.0237,0.0093,True,False,,too_rare,62,
+RING:c1ccc2[nH]ncc2c1,ring_system,c1ccc2[nH]ncc2c1,444,10,0.0219,0.0312,True,True,,,63,49
+RING:C1CCC1,ring_system,C1CCC1,442,4,0.0218,0.0125,True,False,,too_rare,64,
+RING:c1cnccn1,ring_system,c1cnccn1,441,8,0.0218,0.0249,True,True,,,65,50
+RING:C1CNC1,ring_system,C1CNC1,424,5,0.0209,0.0156,True,False,,too_rare,66,
+RING:C1CCCC1,ring_system,C1CCCC1,424,4,0.0209,0.0125,True,False,,too_rare,67,
+RING:c1ccc2[nH]cnc2c1,ring_system,c1ccc2[nH]cnc2c1,399,4,0.0197,0.0125,True,False,,too_rare,68,
+RING:c1cc2cncnn2c1,ring_system,c1cc2cncnn2c1,380,3,0.0187,0.0093,True,False,,too_rare,69,
+RING:c1ccc2ncnc2c1,ring_system,c1ccc2ncnc2c1,360,8,0.0178,0.0249,True,True,,,70,51
+RING:c1ncc2cnnc2n1,ring_system,c1ncc2cnnc2n1,351,7,0.0173,0.0218,True,False,,too_rare,71,
+RING:c1cnc2[nH]ccc2c1,ring_system,c1cnc2[nH]ccc2c1,335,5,0.0165,0.0156,True,False,,too_rare,72,
+RING:c1ccn2ccnc2c1,ring_system,c1ccn2ccnc2c1,320,2,0.0158,0.0062,True,False,,too_rare,73,
+RING:c1ccn2nccc2c1,ring_system,c1ccn2nccc2c1,320,1,0.0158,0.0031,True,False,,too_rare,74,
+RING:c1cnn2ccnc2c1,ring_system,c1cnn2ccnc2c1,306,4,0.0151,0.0125,True,False,,too_rare,75,
+RING:C1Cc2ccccc2N1,ring_system,C1Cc2ccccc2N1,282,7,0.0139,0.0218,True,False,,too_rare,76,
+RING:c1ccc2ccccc2c1,ring_system,c1ccc2ccccc2c1,278,5,0.0137,0.0156,True,False,,too_rare,77,
+RING:c1ncc2ccnc2n1,ring_system,c1ncc2ccnc2n1,254,1,0.0125,0.0031,True,False,,too_rare,78,
+RING:c1c[nH]cn1,ring_system,c1c[nH]cn1,246,5,0.0121,0.0156,True,False,,too_rare,79,
+RING:c1cnnn1,ring_system,c1cnnn1,243,2,0.012,0.0062,True,False,,too_rare,80,
+RING:c1cnoc1,ring_system,c1cnoc1,240,4,0.0118,0.0125,True,False,,too_rare,81,
+RING:c1ccc2scnc2c1,ring_system,c1ccc2scnc2c1,239,1,0.0118,0.0031,True,False,,too_rare,82,
+RING:c1ccc2cnccc2c1,ring_system,c1ccc2cnccc2c1,237,4,0.0117,0.0125,True,False,,too_rare,83,
+RING:c1ccoc1,ring_system,c1ccoc1,228,2,0.0112,0.0062,True,False,,too_rare,84,
+RING:c1ccc2nncc2c1,ring_system,c1ccc2nncc2c1,228,4,0.0112,0.0125,True,False,,too_rare,85,
+RING:C1NCc2ccccc21,ring_system,C1NCc2ccccc21,226,2,0.0111,0.0062,True,False,,too_rare,86,
+RING:c1ncc2ncnc2n1,ring_system,c1ncc2ncnc2n1,220,5,0.0109,0.0156,True,False,,too_rare,87,
+RING:c1ccc2nccc2c1,ring_system,c1ccc2nccc2c1,211,4,0.0104,0.0125,True,False,,too_rare,88,
+RING:c1cc2[nH]ncc2cn1,ring_system,c1cc2[nH]ncc2cn1,209,0,0.0103,0.0,True,False,,too_rare,89,
+RING:C1COC1,ring_system,C1COC1,206,6,0.0102,0.0187,True,False,,too_rare,90,
+RING:c1ccn2ncnc2c1,ring_system,c1ccn2ncnc2c1,204,4,0.0101,0.0125,True,False,,too_rare,91,
+RING:c1ccc2nccnc2c1,ring_system,c1ccc2nccnc2c1,200,0,0.0099,0.0,True,False,,too_rare,92,
+RING:c1ccnnc1,ring_system,c1ccnnc1,181,3,0.0089,0.0093,True,False,,too_rare,93,
+RING:c1cnc2ncncc2c1,ring_system,c1cnc2ncncc2c1,180,10,0.0089,0.0312,True,True,,,94,52
+RING:c1ncc2sccc2n1,ring_system,c1ncc2sccc2n1,168,3,0.0083,0.0093,True,False,,too_rare,95,
+RING:C1CCCN1,ring_system,C1CCCN1,164,2,0.0081,0.0062,True,False,,too_rare,96,
+RING:c1cn2cncc2cn1,ring_system,c1cn2cncc2cn1,160,1,0.0079,0.0031,True,False,,too_rare,97,
+RING:C1CCOC1,ring_system,C1CCOC1,159,2,0.0078,0.0062,True,False,,too_rare,98,
+RING:c1ncncn1,ring_system,c1ncncn1,147,4,0.0073,0.0125,True,False,,too_rare,99,
+RING:c1cc[nH]c1,ring_system,c1cc[nH]c1,145,3,0.0072,0.0093,True,False,,too_rare,100,
+RING:c1nnco1,ring_system,c1nnco1,136,0,0.0067,0.0,True,False,,too_rare,101,
+RING:c1ccc2occcc2c1,ring_system,c1ccc2occcc2c1,135,8,0.0067,0.0249,True,True,,,102,53
+RING:c1cocn1,ring_system,c1cocn1,128,3,0.0063,0.0093,True,False,,too_rare,103,
+RING:c1ccc2c(c1)OCO2,ring_system,c1ccc2c(c1)OCO2,120,2,0.0059,0.0062,True,False,,too_rare,104,
+RING:c1cnc2[nH]ncc2c1,ring_system,c1cnc2[nH]ncc2c1,114,0,0.0056,0.0,True,False,,too_rare,105,
+RING:C1Nc2ccnc3scc(c23)N1,ring_system,C1Nc2ccnc3scc(c23)N1,113,0,0.0056,0.0,True,False,,too_rare,106,
+RING:c1nncn1,ring_system,c1nncn1,110,1,0.0054,0.0031,True,False,,too_rare,107,
+RING:c1cc2nncc2c[nH]1,ring_system,c1cc2nncc2c[nH]1,110,0,0.0054,0.0,True,False,,too_rare,108,
+RING:C1C=CCN1,ring_system,C1C=CCN1,108,5,0.0053,0.0156,True,False,,too_rare,109,
+RING:c1cnc2nncc2c1,ring_system,c1cnc2nncc2c1,107,0,0.0053,0.0,True,False,,too_rare,110,
+RING:c1ncon1,ring_system,c1ncon1,102,0,0.005,0.0,True,False,,too_rare,111,
+RING:c1ncc2nc[nH]c2n1,ring_system,c1ncc2nc[nH]c2n1,100,4,0.0049,0.0125,True,False,,too_rare,112,
+RING:c1cnc[nH]c1,ring_system,c1cnc[nH]c1,99,1,0.0049,0.0031,True,False,,too_rare,113,
+RING:c1cnn2cccc2c1,ring_system,c1cnn2cccc2c1,98,0,0.0048,0.0,True,False,,too_rare,114,
+RING:C1=CCNCC1,ring_system,C1=CCNCC1,97,1,0.0048,0.0031,True,False,,too_rare,115,
+RING:c1ccc2c(c1)CCNC2,ring_system,c1ccc2c(c1)CCNC2,95,0,0.0047,0.0,True,False,,too_rare,116,
+RING:C1CCCc2[nH]ccc21,ring_system,C1CCCc2[nH]ccc21,94,0,0.0046,0.0,True,False,,too_rare,117,
+RING:c1nncs1,ring_system,c1nncs1,94,0,0.0046,0.0,True,False,,too_rare,118,
+RING:c1ccc2ocnc2c1,ring_system,c1ccc2ocnc2c1,91,2,0.0045,0.0062,True,False,,too_rare,119,
+RING:c1ccc2c(c1)CCN2,ring_system,c1ccc2c(c1)CCN2,90,2,0.0044,0.0062,True,False,,too_rare,120,
+RING:c1ncnn1,ring_system,c1ncnn1,86,3,0.0042,0.0093,True,False,,too_rare,121,
+RING:c1ncc2cn[nH]c2n1,ring_system,c1ncc2cn[nH]c2n1,86,1,0.0042,0.0031,True,False,,too_rare,122,
+RING:c1ccc2c(c1)Cc1ccccc1-2,ring_system,c1ccc2c(c1)Cc1ccccc1-2,83,0,0.0041,0.0,True,False,,too_rare,123,
+RING:c1cc[nH]cc1,ring_system,c1cc[nH]cc1,83,0,0.0041,0.0,True,False,,too_rare,124,
+RING:c1ncc2ccsc2n1,ring_system,c1ncc2ccsc2n1,81,0,0.004,0.0,True,False,,too_rare,125,
+RING:C1=CNNN1,ring_system,C1=CNNN1,80,0,0.0039,0.0,True,False,,too_rare,126,
+RING:c1cc2ncncc2cn1,ring_system,c1cc2ncncc2cn1,79,1,0.0039,0.0031,True,False,,too_rare,127,
+RING:c1cnc2ccncc2c1,ring_system,c1cnc2ccncc2c1,77,0,0.0038,0.0,True,False,,too_rare,128,
+RING:c1cc2cncnc2cn1,ring_system,c1cc2cncnc2cn1,75,0,0.0037,0.0,True,False,,too_rare,129,
+RING:c1cn2ccnc2cn1,ring_system,c1cn2ccnc2cn1,74,2,0.0036,0.0062,True,False,,too_rare,130,
+RING:c1ccc2c(c1)CCO2,ring_system,c1ccc2c(c1)CCO2,70,0,0.0035,0.0,True,False,,too_rare,131,
+RING:c1ccc2sccc2c1,ring_system,c1ccc2sccc2c1,67,0,0.0033,0.0,True,False,,too_rare,132,
+RING:c1cnsc1,ring_system,c1cnsc1,62,0,0.0031,0.0,True,False,,too_rare,133,
+RING:c1cnc2cnccc2c1,ring_system,c1cnc2cnccc2c1,61,1,0.003,0.0031,True,False,,too_rare,134,
+RING:C1CNCCNC1,ring_system,C1CNCCNC1,60,0,0.003,0.0,True,False,,too_rare,135,
+RING:c1ccc2c(c1)NCCO2,ring_system,c1ccc2c(c1)NCCO2,60,0,0.003,0.0,True,False,,too_rare,136,
+RING:c1nnc[nH]1,ring_system,c1nnc[nH]1,59,1,0.0029,0.0031,True,False,,too_rare,137,
+RING:c1cnc2nccc2c1,ring_system,c1cnc2nccc2c1,59,0,0.0029,0.0,True,False,,too_rare,138,
+RING:C1CSCN1,ring_system,C1CSCN1,58,0,0.0029,0.0,True,False,,too_rare,139,
+RING:c1cc2ncnc2cn1,ring_system,c1cc2ncnc2cn1,57,1,0.0028,0.0031,True,False,,too_rare,140,
+RING:C1CCCNCC1,ring_system,C1CCCNCC1,56,0,0.0028,0.0,True,False,,too_rare,141,
+RING:c1ccn2cnnc2c1,ring_system,c1ccn2cnnc2c1,55,1,0.0027,0.0031,True,False,,too_rare,142,
+RING:c1cnc2cncnc2c1,ring_system,c1cnc2cncnc2c1,53,1,0.0026,0.0031,True,False,,too_rare,143,
+RING:c1cc2nncc2cn1,ring_system,c1cc2nncc2cn1,53,0,0.0026,0.0,True,False,,too_rare,144,
+RING:c1nc[nH]n1,ring_system,c1nc[nH]n1,51,2,0.0025,0.0062,True,False,,too_rare,145,
+RING:c1ncc2c(n1)-c1cnnc1CC2,ring_system,c1ncc2c(n1)-c1cnnc1CC2,51,0,0.0025,0.0,True,False,,too_rare,146,
+RING:c1ncc2[nH]cnc2n1,ring_system,c1ncc2[nH]cnc2n1,50,1,0.0025,0.0031,True,False,,too_rare,147,
+RING:c1cc2nccc2cn1,ring_system,c1cc2nccc2cn1,50,0,0.0025,0.0,True,False,,too_rare,148,
+RING:c1cc2c(cn1)nc1ncncc12,ring_system,c1cc2c(cn1)nc1ncncc12,50,0,0.0025,0.0,True,False,,too_rare,149,
+RING:c1ccc2cnncc2c1,ring_system,c1ccc2cnncc2c1,50,0,0.0025,0.0,True,False,,too_rare,150,
+RING:c1nnnn1,ring_system,c1nnnn1,50,0,0.0025,0.0,True,False,,too_rare,151,
+PROP:mol_weight<=350,property,,3068,27,0.1513,0.0841,True,True,,,152,54
+PROP:mol_weight=350-450,property,,7810,123,0.3852,0.3832,True,True,,,153,55
+PROP:mol_weight=450-550,property,,6879,120,0.3393,0.3738,True,True,,,154,56
+PROP:mol_weight>550,property,,2518,51,0.1242,0.1589,True,True,,,155,57
+PROP:alogp<=2,property,,1976,33,0.0975,0.1028,True,True,,,156,58
+PROP:alogp=2-3.5,property,,6555,109,0.3233,0.3396,True,True,,,157,59
+PROP:alogp=3.5-5,property,,7878,108,0.3886,0.3364,True,True,,,158,60
+PROP:alogp>5,property,,3866,71,0.1907,0.2212,True,True,,,159,61
+PROP:psa<=60,property,,1811,15,0.0893,0.0467,True,True,,,160,62
+PROP:psa=60-90,property,,6594,110,0.3252,0.3427,True,True,,,161,63
+PROP:psa=90-120,property,,8082,144,0.3986,0.4486,True,True,,,162,64
+PROP:psa>120,property,,3788,52,0.1868,0.162,True,True,,,163,65
+PROP:hbd=0-1,property,,6782,82,0.3345,0.2555,True,True,,,164,66
+PROP:hbd=2,property,,7556,136,0.3727,0.4237,True,True,,,165,67
+PROP:hbd>=3,property,,5937,103,0.2928,0.3209,True,True,,,166,68
+PROP:hba<=4,property,,4268,57,0.2105,0.1776,True,True,,,167,69
+PROP:hba=5-6,property,,8051,134,0.3971,0.4174,True,True,,,168,70
+PROP:hba=7-8,property,,6072,93,0.2995,0.2897,True,True,,,169,71
+PROP:hba>=9,property,,1884,37,0.0929,0.1153,True,True,,,170,72
+PROP:rtb<=3,property,,3859,53,0.1903,0.1651,True,True,,,171,73
+PROP:rtb=4-5,property,,7069,104,0.3487,0.324,True,True,,,172,74
+PROP:rtb=6-7,property,,5675,101,0.2799,0.3146,True,True,,,173,75
+PROP:rtb>=8,property,,3672,63,0.1811,0.1963,True,True,,,174,76
+PROP:aromatic_rings<=2,property,,2796,53,0.1379,0.1651,True,True,,,175,77
+PROP:aromatic_rings=3,property,,7870,129,0.3882,0.4019,True,True,,,176,78
+PROP:aromatic_rings=4,property,,7293,95,0.3597,0.296,True,True,,,177,79
+PROP:aromatic_rings>=5,property,,2316,44,0.1142,0.1371,True,True,,,178,80
+TARGET:1-phosphatidylinositol 3-phosphate 5-kinase,target_potent,CHEMBL1938222,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+TARGET:3-phosphoinositide-dependent protein kinase 1,target_potent,CHEMBL2534,10,10,0.0005,0.0312,False,True,not_applicable,,,81
+TARGET:5'-AMP-activated protein kinase catalytic subunit alpha-1,target_potent,CHEMBL4045,18,18,0.0009,0.0561,False,True,not_applicable,,,82
+TARGET:5'-AMP-activated protein kinase catalytic subunit alpha-2,target_potent,CHEMBL2116,7,7,0.0003,0.0218,False,False,not_applicable,too_rare,,
+TARGET:5'-AMP-activated protein kinase subunit gamma-1,target_potent,CHEMBL2393,6,6,0.0003,0.0187,False,False,not_applicable,too_rare,,
+TARGET:5'-AMP-activated protein kinase subunit gamma-2,target_potent,CHEMBL2453,7,7,0.0003,0.0218,False,False,not_applicable,too_rare,,
+TARGET:ALK tyrosine kinase receptor,target_potent,CHEMBL4247,26,26,0.0013,0.081,False,True,not_applicable,,,83
+TARGET:AP2-associated protein kinase 1,target_potent,CHEMBL3830,22,22,0.0011,0.0685,False,True,not_applicable,,,84
+"TARGET:ATP-dependent 6-phosphofructokinase, platelet type",target_potent,CHEMBL2972,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+TARGET:AarF domain-containing protein kinase 1,target_potent,CHEMBL4105885,10,10,0.0005,0.0312,False,True,not_applicable,,,85
+TARGET:Activated CDC42 kinase 1,target_potent,CHEMBL4599,23,23,0.0011,0.0717,False,True,not_applicable,,,86
+TARGET:Adenosine kinase,target_potent,CHEMBL3589,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+TARGET:Ankyrin repeat and protein kinase domain-containing protein 1,target_potent,CHEMBL5547,9,9,0.0004,0.028,False,True,not_applicable,,,87
+"TARGET:Atypical kinase COQ8A, mitochondrial",target_potent,CHEMBL5550,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+"TARGET:Atypical kinase COQ8B, mitochondrial",target_potent,CHEMBL5753,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+TARGET:Aurora kinase A,target_potent,CHEMBL4722,29,29,0.0014,0.0903,False,True,not_applicable,,,88
+TARGET:Aurora kinase B,target_potent,CHEMBL2185,30,30,0.0015,0.0935,False,True,not_applicable,,,89
+TARGET:Aurora kinase C,target_potent,CHEMBL3935,14,14,0.0007,0.0436,False,True,not_applicable,,,90
+TARGET:BMP-2-inducible protein kinase,target_potent,CHEMBL4522,23,23,0.0011,0.0717,False,True,not_applicable,,,91
+TARGET:Beta-adrenergic receptor kinase 1,target_potent,CHEMBL4079,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+TARGET:Calcium/calmodulin-dependent protein kinase kinase 1,target_potent,CHEMBL5256,9,9,0.0004,0.028,False,True,not_applicable,,,92
+TARGET:Calcium/calmodulin-dependent protein kinase kinase 2,target_potent,CHEMBL5284,12,12,0.0006,0.0374,False,True,not_applicable,,,93
+TARGET:Calcium/calmodulin-dependent protein kinase type 1,target_potent,CHEMBL2493,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+TARGET:Calcium/calmodulin-dependent protein kinase type 1D,target_potent,CHEMBL5073,8,8,0.0004,0.0249,False,True,not_applicable,,,94
+TARGET:Calcium/calmodulin-dependent protein kinase type 1G,target_potent,CHEMBL5258,6,6,0.0003,0.0187,False,False,not_applicable,too_rare,,
+TARGET:Calcium/calmodulin-dependent protein kinase type II subunit alpha,target_potent,CHEMBL4147,6,6,0.0003,0.0187,False,False,not_applicable,too_rare,,
+TARGET:Calcium/calmodulin-dependent protein kinase type II subunit beta,target_potent,CHEMBL4121,4,4,0.0002,0.0125,False,False,not_applicable,too_rare,,
+TARGET:Calcium/calmodulin-dependent protein kinase type II subunit delta,target_potent,CHEMBL2801,18,18,0.0009,0.0561,False,True,not_applicable,,,95
+TARGET:Calcium/calmodulin-dependent protein kinase type II subunit gamma,target_potent,CHEMBL3829,17,17,0.0008,0.053,False,True,not_applicable,,,96
+TARGET:Calcium/calmodulin-dependent protein kinase type IV,target_potent,CHEMBL2494,4,4,0.0002,0.0125,False,False,not_applicable,too_rare,,
+TARGET:Casein kinase I isoform alpha,target_potent,CHEMBL2793,7,7,0.0003,0.0218,False,False,not_applicable,too_rare,,
+TARGET:Casein kinase I isoform alpha-like,target_potent,CHEMBL5520,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+TARGET:Casein kinase I isoform delta,target_potent,CHEMBL2828,7,7,0.0003,0.0218,False,False,not_applicable,too_rare,,
+TARGET:Casein kinase I isoform epsilon,target_potent,CHEMBL4937,11,11,0.0005,0.0343,False,True,not_applicable,,,97
+TARGET:Casein kinase I isoform gamma-1,target_potent,CHEMBL2426,5,5,0.0002,0.0156,False,False,not_applicable,too_rare,,
+TARGET:Casein kinase I isoform gamma-2,target_potent,CHEMBL2543,6,6,0.0003,0.0187,False,False,not_applicable,too_rare,,
+TARGET:Casein kinase I isoform gamma-3,target_potent,CHEMBL5084,4,4,0.0002,0.0125,False,False,not_applicable,too_rare,,
+TARGET:Casein kinase II subunit alpha,target_potent,CHEMBL3629,12,12,0.0006,0.0374,False,True,not_applicable,,,98
+TARGET:Casein kinase II subunit alpha',target_potent,CHEMBL4070,18,18,0.0009,0.0561,False,True,not_applicable,,,99
+TARGET:Cell division cycle 7-related protein kinase,target_potent,CHEMBL5443,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+TARGET:Citron Rho-interacting kinase,target_potent,CHEMBL5579,12,12,0.0006,0.0374,False,True,not_applicable,,,100
+TARGET:Cyclin-G-associated kinase,target_potent,CHEMBL4355,34,34,0.0017,0.1059,False,True,not_applicable,,,101
+TARGET:Cyclin-dependent kinase 1,target_potent,CHEMBL308,17,17,0.0008,0.053,False,True,not_applicable,,,102
+TARGET:Cyclin-dependent kinase 10,target_potent,CHEMBL1795191,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+TARGET:Cyclin-dependent kinase 11A,target_potent,CHEMBL5416,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+TARGET:Cyclin-dependent kinase 11B,target_potent,CHEMBL5808,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+TARGET:Cyclin-dependent kinase 12,target_potent,CHEMBL3559692,5,5,0.0002,0.0156,False,False,not_applicable,too_rare,,
+TARGET:Cyclin-dependent kinase 13,target_potent,CHEMBL1795192,9,9,0.0004,0.028,False,True,not_applicable,,,103
+TARGET:Cyclin-dependent kinase 14,target_potent,CHEMBL6162,8,8,0.0004,0.0249,False,True,not_applicable,,,104
+TARGET:Cyclin-dependent kinase 15,target_potent,CHEMBL5856,5,5,0.0002,0.0156,False,False,not_applicable,too_rare,,
+TARGET:Cyclin-dependent kinase 16,target_potent,CHEMBL4597,18,18,0.0009,0.0561,False,True,not_applicable,,,105
+TARGET:Cyclin-dependent kinase 17,target_potent,CHEMBL5790,16,16,0.0008,0.0498,False,True,not_applicable,,,106
+TARGET:Cyclin-dependent kinase 18,target_potent,CHEMBL5316,5,5,0.0002,0.0156,False,False,not_applicable,too_rare,,
+TARGET:Cyclin-dependent kinase 19,target_potent,CHEMBL6002,6,6,0.0003,0.0187,False,False,not_applicable,too_rare,,
+TARGET:Cyclin-dependent kinase 2,target_potent,CHEMBL301,20,20,0.001,0.0623,False,True,not_applicable,,,107
+TARGET:Cyclin-dependent kinase 3,target_potent,CHEMBL4442,8,8,0.0004,0.0249,False,True,not_applicable,,,108
+TARGET:Cyclin-dependent kinase 4,target_potent,CHEMBL331,15,15,0.0007,0.0467,False,True,not_applicable,,,109
+TARGET:Cyclin-dependent kinase 5,target_potent,CHEMBL4036,18,18,0.0009,0.0561,False,True,not_applicable,,,110
+TARGET:Cyclin-dependent kinase 6,target_potent,CHEMBL2508,9,9,0.0004,0.028,False,True,not_applicable,,,111
+TARGET:Cyclin-dependent kinase 7,target_potent,CHEMBL3055,23,23,0.0011,0.0717,False,True,not_applicable,,,112
+TARGET:Cyclin-dependent kinase 8,target_potent,CHEMBL5719,8,8,0.0004,0.0249,False,True,not_applicable,,,113
+TARGET:Cyclin-dependent kinase 9,target_potent,CHEMBL3116,16,16,0.0008,0.0498,False,True,not_applicable,,,114
+TARGET:Cyclin-dependent kinase-like 1,target_potent,CHEMBL5789,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+TARGET:Cyclin-dependent kinase-like 2,target_potent,CHEMBL5728,5,5,0.0002,0.0156,False,False,not_applicable,too_rare,,
+TARGET:Cyclin-dependent kinase-like 3,target_potent,CHEMBL1163117,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+TARGET:Cyclin-dependent kinase-like 5,target_potent,CHEMBL1163112,5,5,0.0002,0.0156,False,False,not_applicable,too_rare,,
+TARGET:Cytoplasmic tyrosine-protein kinase BMX,target_potent,CHEMBL3834,14,14,0.0007,0.0436,False,True,not_applicable,,,115
+TARGET:DNA-dependent protein kinase catalytic subunit,target_potent,CHEMBL3142,5,5,0.0002,0.0156,False,False,not_applicable,too_rare,,
+TARGET:Death-associated protein kinase 1,target_potent,CHEMBL2558,8,8,0.0004,0.0249,False,True,not_applicable,,,116
+TARGET:Death-associated protein kinase 2,target_potent,CHEMBL3123,7,7,0.0003,0.0218,False,False,not_applicable,too_rare,,
+TARGET:Death-associated protein kinase 3,target_potent,CHEMBL2468,9,9,0.0004,0.028,False,True,not_applicable,,,117
+TARGET:Deoxycytidine kinase,target_potent,CHEMBL2447,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+TARGET:Dual serine/threonine and tyrosine protein kinase,target_potent,CHEMBL1908386,8,8,0.0004,0.0249,False,True,not_applicable,,,118
+TARGET:Dual specificity mitogen-activated protein kinase kinase 1,target_potent,CHEMBL3587,21,21,0.001,0.0654,False,True,not_applicable,,,119
+TARGET:Dual specificity mitogen-activated protein kinase kinase 2,target_potent,CHEMBL2964,20,20,0.001,0.0623,False,True,not_applicable,,,120
+TARGET:Dual specificity mitogen-activated protein kinase kinase 3,target_potent,CHEMBL2109,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+TARGET:Dual specificity mitogen-activated protein kinase kinase 4,target_potent,CHEMBL2897,6,6,0.0003,0.0187,False,False,not_applicable,too_rare,,
+TARGET:Dual specificity mitogen-activated protein kinase kinase 5,target_potent,CHEMBL4948,24,24,0.0012,0.0748,False,True,not_applicable,,,121
+TARGET:Dual specificity mitogen-activated protein kinase kinase 6,target_potent,CHEMBL2171,4,4,0.0002,0.0125,False,False,not_applicable,too_rare,,
+TARGET:Dual specificity mitogen-activated protein kinase kinase 7,target_potent,CHEMBL3530,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+TARGET:Dual specificity protein kinase CLK1,target_potent,CHEMBL4224,30,30,0.0015,0.0935,False,True,not_applicable,,,122
+TARGET:Dual specificity protein kinase CLK2,target_potent,CHEMBL4225,21,21,0.001,0.0654,False,True,not_applicable,,,123
+TARGET:Dual specificity protein kinase CLK3,target_potent,CHEMBL4226,5,5,0.0002,0.0156,False,False,not_applicable,too_rare,,
+TARGET:Dual specificity protein kinase CLK4,target_potent,CHEMBL4203,28,28,0.0014,0.0872,False,True,not_applicable,,,124
+TARGET:Dual specificity protein kinase TTK,target_potent,CHEMBL3983,11,11,0.0005,0.0343,False,True,not_applicable,,,125
+TARGET:Dual specificity testis-specific protein kinase 1,target_potent,CHEMBL5604,4,4,0.0002,0.0125,False,False,not_applicable,too_rare,,
+TARGET:Dual specificity testis-specific protein kinase 2,target_potent,CHEMBL2069163,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+TARGET:Dual specificity tyrosine-phosphorylation-regulated kinase 1A,target_potent,CHEMBL2292,18,18,0.0009,0.0561,False,True,not_applicable,,,126
+TARGET:Dual specificity tyrosine-phosphorylation-regulated kinase 1B,target_potent,CHEMBL5543,13,13,0.0006,0.0405,False,True,not_applicable,,,127
+TARGET:Dual specificity tyrosine-phosphorylation-regulated kinase 2,target_potent,CHEMBL4376,9,9,0.0004,0.028,False,True,not_applicable,,,128
+TARGET:Dual specificity tyrosine-phosphorylation-regulated kinase 3,target_potent,CHEMBL4575,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+TARGET:Eukaryotic translation initiation factor 2-alpha kinase 1,target_potent,CHEMBL6029,6,6,0.0003,0.0187,False,False,not_applicable,too_rare,,
+TARGET:Focal adhesion kinase 1,target_potent,CHEMBL2695,31,31,0.0015,0.0966,False,True,not_applicable,,,129
+TARGET:G protein-coupled receptor kinase 4,target_potent,CHEMBL5861,9,9,0.0004,0.028,False,True,not_applicable,,,130
+TARGET:G protein-coupled receptor kinase 5,target_potent,CHEMBL5678,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+TARGET:Glycogen synthase kinase-3 alpha,target_potent,CHEMBL2850,13,13,0.0006,0.0405,False,True,not_applicable,,,131
+TARGET:Glycogen synthase kinase-3 beta,target_potent,CHEMBL262,23,23,0.0011,0.0717,False,True,not_applicable,,,132
+TARGET:Homeodomain-interacting protein kinase 1,target_potent,CHEMBL5427,11,11,0.0005,0.0343,False,True,not_applicable,,,133
+TARGET:Homeodomain-interacting protein kinase 2,target_potent,CHEMBL4576,13,13,0.0006,0.0405,False,True,not_applicable,,,134
+TARGET:Homeodomain-interacting protein kinase 3,target_potent,CHEMBL4577,8,8,0.0004,0.0249,False,True,not_applicable,,,135
+TARGET:Homeodomain-interacting protein kinase 4,target_potent,CHEMBL1075167,17,17,0.0008,0.053,False,True,not_applicable,,,136
+TARGET:Hormonally up-regulated neu tumor-associated kinase,target_potent,CHEMBL1795165,6,6,0.0003,0.0187,False,False,not_applicable,too_rare,,
+TARGET:Inhibitor of nuclear factor kappa-B kinase subunit alpha,target_potent,CHEMBL3476,8,8,0.0004,0.0249,False,True,not_applicable,,,137
+TARGET:Inhibitor of nuclear factor kappa-B kinase subunit beta,target_potent,CHEMBL1991,7,7,0.0003,0.0218,False,False,not_applicable,too_rare,,
+TARGET:Inhibitor of nuclear factor kappa-B kinase subunit epsilon,target_potent,CHEMBL3529,17,17,0.0008,0.053,False,True,not_applicable,,,138
+"TARGET:Interferon-induced, double-stranded RNA-activated protein kinase",target_potent,CHEMBL5785,5,5,0.0002,0.0156,False,False,not_applicable,too_rare,,
+TARGET:Interleukin-1 receptor-associated kinase 1,target_potent,CHEMBL3357,20,20,0.001,0.0623,False,True,not_applicable,,,139
+TARGET:Interleukin-1 receptor-associated kinase 3,target_potent,CHEMBL5081,16,16,0.0008,0.0498,False,True,not_applicable,,,140
+TARGET:Interleukin-1 receptor-associated kinase 4,target_potent,CHEMBL3778,15,15,0.0007,0.0467,False,True,not_applicable,,,141
+TARGET:LIM domain kinase 1,target_potent,CHEMBL3836,12,12,0.0006,0.0374,False,True,not_applicable,,,142
+TARGET:LIM domain kinase 2,target_potent,CHEMBL5932,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+TARGET:Leucine-rich repeat serine/threonine-protein kinase 2,target_potent,CHEMBL1075104,18,18,0.0009,0.0561,False,True,not_applicable,,,143
+TARGET:Leukocyte tyrosine kinase receptor,target_potent,CHEMBL5627,17,17,0.0008,0.053,False,True,not_applicable,,,144
+TARGET:MAP kinase-activated protein kinase 2,target_potent,CHEMBL2208,10,10,0.0005,0.0312,False,True,not_applicable,,,145
+TARGET:MAP kinase-activated protein kinase 3,target_potent,CHEMBL4670,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+TARGET:MAP kinase-activated protein kinase 5,target_potent,CHEMBL3094,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+TARGET:MAP kinase-interacting serine/threonine-protein kinase 1,target_potent,CHEMBL4718,7,7,0.0003,0.0218,False,False,not_applicable,too_rare,,
+TARGET:MAP kinase-interacting serine/threonine-protein kinase 2,target_potent,CHEMBL4204,12,12,0.0006,0.0374,False,True,not_applicable,,,146
+TARGET:MAP/microtubule affinity-regulating kinase 3,target_potent,CHEMBL5600,17,17,0.0008,0.053,False,True,not_applicable,,,147
+TARGET:MAP/microtubule affinity-regulating kinase 4,target_potent,CHEMBL5754,12,12,0.0006,0.0374,False,True,not_applicable,,,148
+TARGET:Maternal embryonic leucine zipper kinase,target_potent,CHEMBL4578,17,17,0.0008,0.053,False,True,not_applicable,,,149
+TARGET:Megakaryocyte-associated tyrosine-protein kinase,target_potent,CHEMBL4175,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+TARGET:Membrane-associated tyrosine- and threonine-specific cdc2-inhibitory kinase,target_potent,CHEMBL3984,5,5,0.0002,0.0156,False,False,not_applicable,too_rare,,
+TARGET:Microtubule-associated serine/threonine-protein kinase 1,target_potent,CHEMBL1163128,6,6,0.0003,0.0187,False,False,not_applicable,too_rare,,
+TARGET:Misshapen-like kinase 1,target_potent,CHEMBL5518,15,15,0.0007,0.0467,False,True,not_applicable,,,150
+TARGET:Mitogen-activated protein kinase 1,target_potent,CHEMBL4040,7,7,0.0003,0.0218,False,False,not_applicable,too_rare,,
+TARGET:Mitogen-activated protein kinase 10,target_potent,CHEMBL2637,22,22,0.0011,0.0685,False,True,not_applicable,,,151
+TARGET:Mitogen-activated protein kinase 11,target_potent,CHEMBL3961,17,17,0.0008,0.053,False,True,not_applicable,,,152
+TARGET:Mitogen-activated protein kinase 12,target_potent,CHEMBL4674,5,5,0.0002,0.0156,False,False,not_applicable,too_rare,,
+TARGET:Mitogen-activated protein kinase 13,target_potent,CHEMBL2939,4,4,0.0002,0.0125,False,False,not_applicable,too_rare,,
+TARGET:Mitogen-activated protein kinase 14,target_potent,CHEMBL260,25,25,0.0012,0.0779,False,True,not_applicable,,,153
+TARGET:Mitogen-activated protein kinase 15,target_potent,CHEMBL5198,13,13,0.0006,0.0405,False,True,not_applicable,,,154
+TARGET:Mitogen-activated protein kinase 3,target_potent,CHEMBL3385,4,4,0.0002,0.0125,False,False,not_applicable,too_rare,,
+TARGET:Mitogen-activated protein kinase 6,target_potent,CHEMBL5121,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+TARGET:Mitogen-activated protein kinase 7,target_potent,CHEMBL5332,6,6,0.0003,0.0187,False,False,not_applicable,too_rare,,
+TARGET:Mitogen-activated protein kinase 8,target_potent,CHEMBL2276,14,14,0.0007,0.0436,False,True,not_applicable,,,155
+TARGET:Mitogen-activated protein kinase 9,target_potent,CHEMBL4179,22,22,0.0011,0.0685,False,True,not_applicable,,,156
+TARGET:Mitogen-activated protein kinase kinase kinase 1,target_potent,CHEMBL3956,4,4,0.0002,0.0125,False,False,not_applicable,too_rare,,
+TARGET:Mitogen-activated protein kinase kinase kinase 10,target_potent,CHEMBL2873,6,6,0.0003,0.0187,False,False,not_applicable,too_rare,,
+TARGET:Mitogen-activated protein kinase kinase kinase 11,target_potent,CHEMBL2708,16,16,0.0008,0.0498,False,True,not_applicable,,,157
+TARGET:Mitogen-activated protein kinase kinase kinase 12,target_potent,CHEMBL1908389,8,8,0.0004,0.0249,False,True,not_applicable,,,158
+TARGET:Mitogen-activated protein kinase kinase kinase 13,target_potent,CHEMBL1163124,11,11,0.0005,0.0343,False,True,not_applicable,,,159
+TARGET:Mitogen-activated protein kinase kinase kinase 15,target_potent,CHEMBL1163127,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+TARGET:Mitogen-activated protein kinase kinase kinase 19,target_potent,CHEMBL6191,19,19,0.0009,0.0592,False,True,not_applicable,,,160
+TARGET:Mitogen-activated protein kinase kinase kinase 2,target_potent,CHEMBL5914,15,15,0.0007,0.0467,False,True,not_applicable,,,161
+TARGET:Mitogen-activated protein kinase kinase kinase 20,target_potent,CHEMBL3886,18,18,0.0009,0.0561,False,True,not_applicable,,,162
+TARGET:Mitogen-activated protein kinase kinase kinase 3,target_potent,CHEMBL5970,13,13,0.0006,0.0405,False,True,not_applicable,,,163
+TARGET:Mitogen-activated protein kinase kinase kinase 4,target_potent,CHEMBL4853,4,4,0.0002,0.0125,False,False,not_applicable,too_rare,,
+TARGET:Mitogen-activated protein kinase kinase kinase 5,target_potent,CHEMBL5285,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+TARGET:Mitogen-activated protein kinase kinase kinase 6,target_potent,CHEMBL1163123,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+TARGET:Mitogen-activated protein kinase kinase kinase 7,target_potent,CHEMBL5776,13,13,0.0006,0.0405,False,True,not_applicable,,,164
+TARGET:Mitogen-activated protein kinase kinase kinase 9,target_potent,CHEMBL2872,12,12,0.0006,0.0374,False,True,not_applicable,,,165
+TARGET:Mitogen-activated protein kinase kinase kinase kinase 1,target_potent,CHEMBL5749,19,19,0.0009,0.0592,False,True,not_applicable,,,166
+TARGET:Mitogen-activated protein kinase kinase kinase kinase 2,target_potent,CHEMBL5330,20,20,0.001,0.0623,False,True,not_applicable,,,167
+TARGET:Mitogen-activated protein kinase kinase kinase kinase 3,target_potent,CHEMBL5432,18,18,0.0009,0.0561,False,True,not_applicable,,,168
+TARGET:Mitogen-activated protein kinase kinase kinase kinase 4,target_potent,CHEMBL6166,23,23,0.0011,0.0717,False,True,not_applicable,,,169
+TARGET:Mitogen-activated protein kinase kinase kinase kinase 5,target_potent,CHEMBL4852,27,27,0.0013,0.0841,False,True,not_applicable,,,170
+TARGET:Mitotic checkpoint serine/threonine-protein kinase BUB1,target_potent,CHEMBL1772932,4,4,0.0002,0.0125,False,False,not_applicable,too_rare,,
+TARGET:Mixed lineage kinase domain-like protein,target_potent,CHEMBL1938217,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+"TARGET:Muscle, skeletal receptor tyrosine-protein kinase",target_potent,CHEMBL5684,11,11,0.0005,0.0343,False,True,not_applicable,,,171
+TARGET:Myosin light chain kinase,target_potent,CHEMBL4627,13,13,0.0006,0.0405,False,True,not_applicable,,,172
+"TARGET:Myosin light chain kinase 2, skeletal/cardiac muscle",target_potent,CHEMBL2777,7,7,0.0003,0.0218,False,False,not_applicable,too_rare,,
+TARGET:Myosin light chain kinase family member 4,target_potent,CHEMBL5426,9,9,0.0004,0.028,False,True,not_applicable,,,173
+"TARGET:Myosin light chain kinase, smooth muscle",target_potent,CHEMBL2428,12,12,0.0006,0.0374,False,True,not_applicable,,,174
+TARGET:Myotonin-protein kinase,target_potent,CHEMBL5320,6,6,0.0003,0.0187,False,False,not_applicable,too_rare,,
+TARGET:NUAK family SNF1-like kinase 1,target_potent,CHEMBL5784,10,10,0.0005,0.0312,False,True,not_applicable,,,175
+TARGET:NUAK family SNF1-like kinase 2,target_potent,CHEMBL5698,16,16,0.0008,0.0498,False,True,not_applicable,,,176
+TARGET:Non-receptor tyrosine-protein kinase TNK1,target_potent,CHEMBL5334,22,22,0.0011,0.0685,False,True,not_applicable,,,177
+TARGET:Non-receptor tyrosine-protein kinase TYK2,target_potent,CHEMBL3553,33,33,0.0016,0.1028,False,True,not_applicable,,,178
+TARGET:Nucleoside diphosphate kinase B,target_potent,CHEMBL2160,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+TARGET:Phosphatidylinositol 3-kinase C2 domain-containing subunit gamma,target_potent,CHEMBL1163120,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+TARGET:Phosphatidylinositol 3-kinase catalytic subunit type 3,target_potent,CHEMBL1075165,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+TARGET:Phosphatidylinositol 3-kinase regulatory subunit alpha,target_potent,CHEMBL2506,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+TARGET:Phosphatidylinositol 3-kinase regulatory subunit beta,target_potent,CHEMBL4437,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+"TARGET:Phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit alpha isoform",target_potent,CHEMBL4005,23,23,0.0011,0.0717,False,True,not_applicable,,,179
+"TARGET:Phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit beta isoform",target_potent,CHEMBL3145,21,21,0.001,0.0654,False,True,not_applicable,,,180
+"TARGET:Phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit delta isoform",target_potent,CHEMBL3130,26,26,0.0013,0.081,False,True,not_applicable,,,181
+"TARGET:Phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit gamma isoform",target_potent,CHEMBL3267,23,23,0.0011,0.0717,False,True,not_applicable,,,182
+TARGET:Phosphatidylinositol 4-kinase beta,target_potent,CHEMBL3268,5,5,0.0002,0.0156,False,False,not_applicable,too_rare,,
+TARGET:Phosphatidylinositol 4-phosphate 3-kinase C2 domain-containing subunit alpha,target_potent,CHEMBL1075102,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+TARGET:Phosphatidylinositol 4-phosphate 3-kinase C2 domain-containing subunit beta,target_potent,CHEMBL5554,5,5,0.0002,0.0156,False,False,not_applicable,too_rare,,
+TARGET:Phosphatidylinositol 4-phosphate 5-kinase type-1 alpha,target_potent,CHEMBL5969,7,7,0.0003,0.0218,False,False,not_applicable,too_rare,,
+TARGET:Phosphatidylinositol 4-phosphate 5-kinase type-1 gamma,target_potent,CHEMBL1908383,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+TARGET:Phosphatidylinositol 5-phosphate 4-kinase type-2 beta,target_potent,CHEMBL5667,8,8,0.0004,0.0249,False,True,not_applicable,,,183
+TARGET:Phosphatidylinositol 5-phosphate 4-kinase type-2 gamma,target_potent,CHEMBL1770034,5,5,0.0002,0.0156,False,False,not_applicable,too_rare,,
+"TARGET:Phosphorylase b kinase gamma catalytic chain, liver/testis isoform",target_potent,CHEMBL2349,11,11,0.0005,0.0343,False,True,not_applicable,,,184
+"TARGET:Phosphorylase b kinase gamma catalytic chain, skeletal muscle/heart isoform",target_potent,CHEMBL4004,8,8,0.0004,0.0249,False,True,not_applicable,,,185
+TARGET:Protein kinase C alpha type,target_potent,CHEMBL299,11,11,0.0005,0.0343,False,True,not_applicable,,,186
+TARGET:Protein kinase C beta type,target_potent,CHEMBL3045,6,6,0.0003,0.0187,False,False,not_applicable,too_rare,,
+TARGET:Protein kinase C delta type,target_potent,CHEMBL2996,12,12,0.0006,0.0374,False,True,not_applicable,,,187
+TARGET:Protein kinase C epsilon type,target_potent,CHEMBL3582,5,5,0.0002,0.0156,False,False,not_applicable,too_rare,,
+TARGET:Protein kinase C eta type,target_potent,CHEMBL3616,5,5,0.0002,0.0156,False,False,not_applicable,too_rare,,
+TARGET:Protein kinase C gamma type,target_potent,CHEMBL2938,5,5,0.0002,0.0156,False,False,not_applicable,too_rare,,
+TARGET:Protein kinase C theta type,target_potent,CHEMBL3920,10,10,0.0005,0.0312,False,True,not_applicable,,,188
+TARGET:Protein-tyrosine kinase 2-beta,target_potent,CHEMBL5469,27,27,0.0013,0.0841,False,True,not_applicable,,,189
+TARGET:Protein-tyrosine kinase 6,target_potent,CHEMBL4601,18,18,0.0009,0.0561,False,True,not_applicable,,,190
+TARGET:Proto-oncogene tyrosine-protein kinase ROS,target_potent,CHEMBL5568,20,20,0.001,0.0623,False,True,not_applicable,,,191
+TARGET:Proto-oncogene tyrosine-protein kinase Src,target_potent,CHEMBL267,33,33,0.0016,0.1028,False,True,not_applicable,,,192
+TARGET:Proto-oncogene tyrosine-protein kinase receptor Ret,target_potent,CHEMBL2041,54,54,0.0027,0.1682,False,True,not_applicable,,,193
+TARGET:Putative nucleoside diphosphate kinase,target_potent,CHEMBL4105936,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+TARGET:Pyridoxal kinase,target_potent,CHEMBL1075181,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+TARGET:RAC-alpha serine/threonine-protein kinase,target_potent,CHEMBL4282,6,6,0.0003,0.0187,False,False,not_applicable,too_rare,,
+TARGET:RAC-beta serine/threonine-protein kinase,target_potent,CHEMBL2431,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+TARGET:RAC-gamma serine/threonine-protein kinase,target_potent,CHEMBL4816,5,5,0.0002,0.0156,False,False,not_applicable,too_rare,,
+TARGET:RAF proto-oncogene serine/threonine-protein kinase,target_potent,CHEMBL1906,11,11,0.0005,0.0343,False,True,not_applicable,,,194
+TARGET:Receptor tyrosine-protein kinase erbB-2,target_potent,CHEMBL1824,24,24,0.0012,0.0748,False,True,not_applicable,,,195
+TARGET:Receptor tyrosine-protein kinase erbB-3,target_potent,CHEMBL5838,5,5,0.0002,0.0156,False,False,not_applicable,too_rare,,
+TARGET:Receptor tyrosine-protein kinase erbB-4,target_potent,CHEMBL3009,20,20,0.001,0.0623,False,True,not_applicable,,,196
+TARGET:Receptor-interacting serine/threonine-protein kinase 1,target_potent,CHEMBL5464,9,9,0.0004,0.028,False,True,not_applicable,,,197
+TARGET:Receptor-interacting serine/threonine-protein kinase 2,target_potent,CHEMBL5014,20,20,0.001,0.0623,False,True,not_applicable,,,198
+TARGET:Receptor-interacting serine/threonine-protein kinase 3,target_potent,CHEMBL1795199,11,11,0.0005,0.0343,False,True,not_applicable,,,199
+TARGET:Receptor-interacting serine/threonine-protein kinase 4,target_potent,CHEMBL6083,7,7,0.0003,0.0218,False,False,not_applicable,too_rare,,
+TARGET:Receptor-type tyrosine-protein kinase FLT3,target_potent,CHEMBL1974,64,64,0.0032,0.1994,False,True,not_applicable,,,200
+TARGET:Rho-associated protein kinase 1,target_potent,CHEMBL3231,11,11,0.0005,0.0343,False,True,not_applicable,,,201
+TARGET:Rho-associated protein kinase 2,target_potent,CHEMBL2973,14,14,0.0007,0.0436,False,True,not_applicable,,,202
+TARGET:Rhodopsin kinase GRK1,target_potent,CHEMBL5607,6,6,0.0003,0.0187,False,False,not_applicable,too_rare,,
+TARGET:Rhodopsin kinase GRK7,target_potent,CHEMBL1075133,7,7,0.0003,0.0218,False,False,not_applicable,too_rare,,
+TARGET:Ribosomal protein S6 kinase alpha-1,target_potent,CHEMBL2553,13,13,0.0006,0.0405,False,True,not_applicable,,,203
+TARGET:Ribosomal protein S6 kinase alpha-2,target_potent,CHEMBL3906,11,11,0.0005,0.0343,False,True,not_applicable,,,204
+TARGET:Ribosomal protein S6 kinase alpha-3,target_potent,CHEMBL2345,15,15,0.0007,0.0467,False,True,not_applicable,,,205
+TARGET:Ribosomal protein S6 kinase alpha-4,target_potent,CHEMBL3125,15,15,0.0007,0.0467,False,True,not_applicable,,,206
+TARGET:Ribosomal protein S6 kinase alpha-5,target_potent,CHEMBL4237,10,10,0.0005,0.0312,False,True,not_applicable,,,207
+TARGET:Ribosomal protein S6 kinase alpha-6,target_potent,CHEMBL4924,15,15,0.0007,0.0467,False,True,not_applicable,,,208
+TARGET:Ribosomal protein S6 kinase beta-1,target_potent,CHEMBL4501,16,16,0.0008,0.0498,False,True,not_applicable,,,209
+TARGET:SNF-related serine/threonine-protein kinase,target_potent,CHEMBL1908384,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+TARGET:SRSF protein kinase 1,target_potent,CHEMBL4375,7,7,0.0003,0.0218,False,False,not_applicable,too_rare,,
+TARGET:SRSF protein kinase 2,target_potent,CHEMBL5668,7,7,0.0003,0.0218,False,False,not_applicable,too_rare,,
+TARGET:SRSF protein kinase 3,target_potent,CHEMBL5415,8,8,0.0004,0.0249,False,True,not_applicable,,,210
+TARGET:STE20-like serine/threonine-protein kinase,target_potent,CHEMBL4202,31,31,0.0015,0.0966,False,True,not_applicable,,,211
+TARGET:STE20-related kinase adapter protein alpha,target_potent,CHEMBL1795198,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+TARGET:STE20/SPS1-related proline-alanine-rich protein kinase,target_potent,CHEMBL1163108,4,4,0.0002,0.0125,False,False,not_applicable,too_rare,,
+TARGET:Serine-protein kinase ATM,target_potent,CHEMBL3797,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+TARGET:Serine/threonine-protein kinase 10,target_potent,CHEMBL3981,31,31,0.0015,0.0966,False,True,not_applicable,,,212
+TARGET:Serine/threonine-protein kinase 16,target_potent,CHEMBL3938,15,15,0.0007,0.0467,False,True,not_applicable,,,213
+TARGET:Serine/threonine-protein kinase 17A,target_potent,CHEMBL4525,14,14,0.0007,0.0436,False,True,not_applicable,,,214
+TARGET:Serine/threonine-protein kinase 17B,target_potent,CHEMBL3980,7,7,0.0003,0.0218,False,False,not_applicable,too_rare,,
+TARGET:Serine/threonine-protein kinase 24,target_potent,CHEMBL5082,11,11,0.0005,0.0343,False,True,not_applicable,,,215
+TARGET:Serine/threonine-protein kinase 25,target_potent,CHEMBL5552,6,6,0.0003,0.0187,False,False,not_applicable,too_rare,,
+TARGET:Serine/threonine-protein kinase 26,target_potent,CHEMBL5941,10,10,0.0005,0.0312,False,True,not_applicable,,,216
+TARGET:Serine/threonine-protein kinase 3,target_potent,CHEMBL4708,19,19,0.0009,0.0592,False,True,not_applicable,,,217
+TARGET:Serine/threonine-protein kinase 32A,target_potent,CHEMBL6150,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+TARGET:Serine/threonine-protein kinase 32B,target_potent,CHEMBL5912,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+TARGET:Serine/threonine-protein kinase 33,target_potent,CHEMBL6005,10,10,0.0005,0.0312,False,True,not_applicable,,,218
+TARGET:Serine/threonine-protein kinase 35,target_potent,CHEMBL5651,9,9,0.0004,0.028,False,True,not_applicable,,,219
+TARGET:Serine/threonine-protein kinase 36,target_potent,CHEMBL4312,5,5,0.0002,0.0156,False,False,not_applicable,too_rare,,
+TARGET:Serine/threonine-protein kinase 38,target_potent,CHEMBL1075155,6,6,0.0003,0.0187,False,False,not_applicable,too_rare,,
+TARGET:Serine/threonine-protein kinase 38-like,target_potent,CHEMBL4851,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+TARGET:Serine/threonine-protein kinase 4,target_potent,CHEMBL4598,17,17,0.0008,0.053,False,True,not_applicable,,,220
+TARGET:Serine/threonine-protein kinase A-Raf,target_potent,CHEMBL1169596,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+TARGET:Serine/threonine-protein kinase ATR,target_potent,CHEMBL5024,5,5,0.0002,0.0156,False,False,not_applicable,too_rare,,
+TARGET:Serine/threonine-protein kinase B-raf,target_potent,CHEMBL5145,15,15,0.0007,0.0467,False,True,not_applicable,,,221
+TARGET:Serine/threonine-protein kinase BRSK1,target_potent,CHEMBL5650,4,4,0.0002,0.0125,False,False,not_applicable,too_rare,,
+TARGET:Serine/threonine-protein kinase BRSK2,target_potent,CHEMBL4574,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+TARGET:Serine/threonine-protein kinase Chk1,target_potent,CHEMBL4630,17,17,0.0008,0.053,False,True,not_applicable,,,222
+TARGET:Serine/threonine-protein kinase Chk2,target_potent,CHEMBL2527,14,14,0.0007,0.0436,False,True,not_applicable,,,223
+TARGET:Serine/threonine-protein kinase D1,target_potent,CHEMBL3863,9,9,0.0004,0.028,False,True,not_applicable,,,224
+TARGET:Serine/threonine-protein kinase D2,target_potent,CHEMBL4900,16,16,0.0008,0.0498,False,True,not_applicable,,,225
+TARGET:Serine/threonine-protein kinase D3,target_potent,CHEMBL2595,19,19,0.0009,0.0592,False,True,not_applicable,,,226
+TARGET:Serine/threonine-protein kinase DCLK1,target_potent,CHEMBL5683,4,4,0.0002,0.0125,False,False,not_applicable,too_rare,,
+TARGET:Serine/threonine-protein kinase DCLK2,target_potent,CHEMBL5519,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+TARGET:Serine/threonine-protein kinase DCLK3,target_potent,CHEMBL6123,6,6,0.0003,0.0187,False,False,not_applicable,too_rare,,
+TARGET:Serine/threonine-protein kinase ICK,target_potent,CHEMBL1163126,15,15,0.0007,0.0467,False,True,not_applicable,,,227
+TARGET:Serine/threonine-protein kinase LATS1,target_potent,CHEMBL6167,10,10,0.0005,0.0312,False,True,not_applicable,,,228
+TARGET:Serine/threonine-protein kinase LATS2,target_potent,CHEMBL5907,5,5,0.0002,0.0156,False,False,not_applicable,too_rare,,
+TARGET:Serine/threonine-protein kinase MAK,target_potent,CHEMBL1163106,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+TARGET:Serine/threonine-protein kinase MARK1,target_potent,CHEMBL5940,8,8,0.0004,0.0249,False,True,not_applicable,,,229
+TARGET:Serine/threonine-protein kinase MARK2,target_potent,CHEMBL3831,18,18,0.0009,0.0561,False,True,not_applicable,,,230
+TARGET:Serine/threonine-protein kinase MRCK alpha,target_potent,CHEMBL4516,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+TARGET:Serine/threonine-protein kinase MRCK beta,target_potent,CHEMBL5052,5,5,0.0002,0.0156,False,False,not_applicable,too_rare,,
+TARGET:Serine/threonine-protein kinase MRCK gamma,target_potent,CHEMBL5615,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+TARGET:Serine/threonine-protein kinase N1,target_potent,CHEMBL3384,13,13,0.0006,0.0405,False,True,not_applicable,,,231
+TARGET:Serine/threonine-protein kinase N2,target_potent,CHEMBL3032,11,11,0.0005,0.0343,False,True,not_applicable,,,232
+TARGET:Serine/threonine-protein kinase NIM1,target_potent,CHEMBL3542,4,4,0.0002,0.0125,False,False,not_applicable,too_rare,,
+TARGET:Serine/threonine-protein kinase NLK,target_potent,CHEMBL5364,9,9,0.0004,0.028,False,True,not_applicable,,,233
+TARGET:Serine/threonine-protein kinase Nek1,target_potent,CHEMBL5855,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+TARGET:Serine/threonine-protein kinase Nek11,target_potent,CHEMBL5638,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+TARGET:Serine/threonine-protein kinase Nek2,target_potent,CHEMBL3835,6,6,0.0003,0.0187,False,False,not_applicable,too_rare,,
+TARGET:Serine/threonine-protein kinase Nek3,target_potent,CHEMBL5679,7,7,0.0003,0.0218,False,False,not_applicable,too_rare,,
+TARGET:Serine/threonine-protein kinase Nek4,target_potent,CHEMBL5819,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+TARGET:Serine/threonine-protein kinase Nek5,target_potent,CHEMBL5044,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+TARGET:Serine/threonine-protein kinase Nek6,target_potent,CHEMBL4309,4,4,0.0002,0.0125,False,False,not_applicable,too_rare,,
+TARGET:Serine/threonine-protein kinase Nek7,target_potent,CHEMBL4849,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+TARGET:Serine/threonine-protein kinase Nek9,target_potent,CHEMBL5257,8,8,0.0004,0.0249,False,True,not_applicable,,,234
+TARGET:Serine/threonine-protein kinase OSR1,target_potent,CHEMBL1163104,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+TARGET:Serine/threonine-protein kinase PAK 1,target_potent,CHEMBL4600,5,5,0.0002,0.0156,False,False,not_applicable,too_rare,,
+TARGET:Serine/threonine-protein kinase PAK 2,target_potent,CHEMBL4487,5,5,0.0002,0.0156,False,False,not_applicable,too_rare,,
+TARGET:Serine/threonine-protein kinase PAK 3,target_potent,CHEMBL2999,9,9,0.0004,0.028,False,True,not_applicable,,,235
+TARGET:Serine/threonine-protein kinase PAK 4,target_potent,CHEMBL4482,11,11,0.0005,0.0343,False,True,not_applicable,,,236
+TARGET:Serine/threonine-protein kinase PAK 5,target_potent,CHEMBL4524,5,5,0.0002,0.0156,False,False,not_applicable,too_rare,,
+TARGET:Serine/threonine-protein kinase PAK 6,target_potent,CHEMBL4311,6,6,0.0003,0.0187,False,False,not_applicable,too_rare,,
+TARGET:Serine/threonine-protein kinase PLK1,target_potent,CHEMBL3024,11,11,0.0005,0.0343,False,True,not_applicable,,,237
+TARGET:Serine/threonine-protein kinase PLK2,target_potent,CHEMBL5938,7,7,0.0003,0.0218,False,False,not_applicable,too_rare,,
+TARGET:Serine/threonine-protein kinase PLK3,target_potent,CHEMBL4897,4,4,0.0002,0.0125,False,False,not_applicable,too_rare,,
+TARGET:Serine/threonine-protein kinase PLK4,target_potent,CHEMBL3788,32,32,0.0016,0.0997,False,True,not_applicable,,,238
+TARGET:Serine/threonine-protein kinase PRP4 homolog,target_potent,CHEMBL1908382,6,6,0.0003,0.0187,False,False,not_applicable,too_rare,,
+TARGET:Serine/threonine-protein kinase RIO1,target_potent,CHEMBL5975,8,8,0.0004,0.0249,False,True,not_applicable,,,239
+TARGET:Serine/threonine-protein kinase RIO2,target_potent,CHEMBL6000,6,6,0.0003,0.0187,False,False,not_applicable,too_rare,,
+TARGET:Serine/threonine-protein kinase RIO3,target_potent,CHEMBL5659,7,7,0.0003,0.0218,False,False,not_applicable,too_rare,,
+TARGET:Serine/threonine-protein kinase SBK1,target_potent,CHEMBL1163129,6,6,0.0003,0.0187,False,False,not_applicable,too_rare,,
+TARGET:Serine/threonine-protein kinase SIK1,target_potent,CHEMBL6082,9,9,0.0004,0.028,False,True,not_applicable,,,240
+TARGET:Serine/threonine-protein kinase SIK2,target_potent,CHEMBL5699,28,28,0.0014,0.0872,False,True,not_applicable,,,241
+TARGET:Serine/threonine-protein kinase SIK3,target_potent,CHEMBL6149,9,9,0.0004,0.028,False,True,not_applicable,,,242
+TARGET:Serine/threonine-protein kinase STK11,target_potent,CHEMBL5606,11,11,0.0005,0.0343,False,True,not_applicable,,,243
+TARGET:Serine/threonine-protein kinase Sgk3,target_potent,CHEMBL6186,7,7,0.0003,0.0218,False,False,not_applicable,too_rare,,
+TARGET:Serine/threonine-protein kinase TAO1,target_potent,CHEMBL5261,16,16,0.0008,0.0498,False,True,not_applicable,,,244
+TARGET:Serine/threonine-protein kinase TAO2,target_potent,CHEMBL1075195,8,8,0.0004,0.0249,False,True,not_applicable,,,245
+TARGET:Serine/threonine-protein kinase TAO3,target_potent,CHEMBL5701,13,13,0.0006,0.0405,False,True,not_applicable,,,246
+TARGET:Serine/threonine-protein kinase TBK1,target_potent,CHEMBL5408,22,22,0.0011,0.0685,False,True,not_applicable,,,247
+TARGET:Serine/threonine-protein kinase TNNI3K,target_potent,CHEMBL5260,7,7,0.0003,0.0218,False,False,not_applicable,too_rare,,
+TARGET:Serine/threonine-protein kinase ULK1,target_potent,CHEMBL6006,12,12,0.0006,0.0374,False,True,not_applicable,,,248
+TARGET:Serine/threonine-protein kinase ULK2,target_potent,CHEMBL5435,11,11,0.0005,0.0343,False,True,not_applicable,,,249
+TARGET:Serine/threonine-protein kinase ULK3,target_potent,CHEMBL5047,19,19,0.0009,0.0592,False,True,not_applicable,,,250
+TARGET:Serine/threonine-protein kinase VRK2,target_potent,CHEMBL1649059,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+TARGET:Serine/threonine-protein kinase mTOR,target_potent,CHEMBL2842,20,20,0.001,0.0623,False,True,not_applicable,,,251
+TARGET:Serine/threonine-protein kinase pim-1,target_potent,CHEMBL2147,9,9,0.0004,0.028,False,True,not_applicable,,,252
+TARGET:Serine/threonine-protein kinase pim-2,target_potent,CHEMBL4523,6,6,0.0003,0.0187,False,False,not_applicable,too_rare,,
+TARGET:Serine/threonine-protein kinase pim-3,target_potent,CHEMBL5407,5,5,0.0002,0.0156,False,False,not_applicable,too_rare,,
+TARGET:Serine/threonine-protein kinase tousled-like 1,target_potent,CHEMBL5388,6,6,0.0003,0.0187,False,False,not_applicable,too_rare,,
+TARGET:Serine/threonine-protein kinase tousled-like 2,target_potent,CHEMBL5404,5,5,0.0002,0.0156,False,False,not_applicable,too_rare,,
+TARGET:Serine/threonine-protein kinase/endoribonuclease IRE1,target_potent,CHEMBL1163101,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+TARGET:Serine/threonine-protein kinase/endoribonuclease IRE2,target_potent,CHEMBL4105932,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+TARGET:TRAF2 and NCK-interacting protein kinase,target_potent,CHEMBL4527,16,16,0.0008,0.0498,False,True,not_applicable,,,253
+TARGET:Testis-specific serine/threonine-protein kinase 1,target_potent,CHEMBL6003,5,5,0.0002,0.0156,False,False,not_applicable,too_rare,,
+TARGET:Testis-specific serine/threonine-protein kinase 2,target_potent,CHEMBL6014,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+TARGET:Tyrosine-protein kinase ABL1,target_potent,CHEMBL1862,42,42,0.0021,0.1308,False,True,not_applicable,,,254
+TARGET:Tyrosine-protein kinase ABL2,target_potent,CHEMBL4014,24,24,0.0012,0.0748,False,True,not_applicable,,,255
+TARGET:Tyrosine-protein kinase BTK,target_potent,CHEMBL5251,36,36,0.0018,0.1121,False,True,not_applicable,,,256
+TARGET:Tyrosine-protein kinase Blk,target_potent,CHEMBL2250,30,30,0.0015,0.0935,False,True,not_applicable,,,257
+TARGET:Tyrosine-protein kinase CSK,target_potent,CHEMBL2634,11,11,0.0005,0.0343,False,True,not_applicable,,,258
+TARGET:Tyrosine-protein kinase FRK,target_potent,CHEMBL4223,30,30,0.0015,0.0935,False,True,not_applicable,,,259
+TARGET:Tyrosine-protein kinase Fer,target_potent,CHEMBL3982,28,28,0.0014,0.0872,False,True,not_applicable,,,260
+TARGET:Tyrosine-protein kinase Fes/Fps,target_potent,CHEMBL5455,15,15,0.0007,0.0467,False,True,not_applicable,,,261
+TARGET:Tyrosine-protein kinase Fgr,target_potent,CHEMBL4454,21,21,0.001,0.0654,False,True,not_applicable,,,262
+TARGET:Tyrosine-protein kinase Fyn,target_potent,CHEMBL1841,24,24,0.0012,0.0748,False,True,not_applicable,,,263
+TARGET:Tyrosine-protein kinase HCK,target_potent,CHEMBL3234,21,21,0.001,0.0654,False,True,not_applicable,,,264
+TARGET:Tyrosine-protein kinase ITK/TSK,target_potent,CHEMBL2959,18,18,0.0009,0.0561,False,True,not_applicable,,,265
+TARGET:Tyrosine-protein kinase JAK1,target_potent,CHEMBL2835,35,35,0.0017,0.109,False,True,not_applicable,,,266
+TARGET:Tyrosine-protein kinase JAK2,target_potent,CHEMBL2971,46,46,0.0023,0.1433,False,True,not_applicable,,,267
+TARGET:Tyrosine-protein kinase JAK3,target_potent,CHEMBL2148,38,38,0.0019,0.1184,False,True,not_applicable,,,268
+TARGET:Tyrosine-protein kinase Lck,target_potent,CHEMBL258,44,44,0.0022,0.1371,False,True,not_applicable,,,269
+TARGET:Tyrosine-protein kinase Lyn,target_potent,CHEMBL3905,32,32,0.0016,0.0997,False,True,not_applicable,,,270
+TARGET:Tyrosine-protein kinase Mer,target_potent,CHEMBL5331,18,18,0.0009,0.0561,False,True,not_applicable,,,271
+TARGET:Tyrosine-protein kinase SYK,target_potent,CHEMBL2599,23,23,0.0011,0.0717,False,True,not_applicable,,,272
+TARGET:Tyrosine-protein kinase Srms,target_potent,CHEMBL5703,7,7,0.0003,0.0218,False,False,not_applicable,too_rare,,
+TARGET:Tyrosine-protein kinase TXK,target_potent,CHEMBL4367,14,14,0.0007,0.0436,False,True,not_applicable,,,273
+TARGET:Tyrosine-protein kinase Tec,target_potent,CHEMBL4246,19,19,0.0009,0.0592,False,True,not_applicable,,,274
+TARGET:Tyrosine-protein kinase Yes,target_potent,CHEMBL2073,31,31,0.0015,0.0966,False,True,not_applicable,,,275
+TARGET:Tyrosine-protein kinase ZAP-70,target_potent,CHEMBL2803,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+TARGET:Tyrosine-protein kinase receptor TYRO3,target_potent,CHEMBL5314,12,12,0.0006,0.0374,False,True,not_applicable,,,276
+TARGET:Tyrosine-protein kinase receptor Tie-1,target_potent,CHEMBL5274,11,11,0.0005,0.0343,False,True,not_applicable,,,277
+TARGET:Tyrosine-protein kinase receptor UFO,target_potent,CHEMBL4895,23,23,0.0011,0.0717,False,True,not_applicable,,,278
+TARGET:UMP-CMP kinase,target_potent,CHEMBL5681,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+TARGET:Uncharacterized aarF domain-containing protein kinase 5,target_potent,CHEMBL4105886,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+TARGET:Uncharacterized serine/threonine-protein kinase SBK3,target_potent,CHEMBL5116,4,4,0.0002,0.0125,False,False,not_applicable,too_rare,,
+TARGET:Wee1-like protein kinase,target_potent,CHEMBL5491,7,7,0.0003,0.0218,False,False,not_applicable,too_rare,,
+TARGET:Wee1-like protein kinase 2,target_potent,CHEMBL5095,4,4,0.0002,0.0125,False,False,not_applicable,too_rare,,
+"TARGET:[Pyruvate dehydrogenase (acetyl-transferring)] kinase isozyme 1, mitochondrial",target_potent,CHEMBL4766,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+TARGET:cAMP-dependent protein kinase catalytic subunit PRKX,target_potent,CHEMBL5818,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+TARGET:cAMP-dependent protein kinase catalytic subunit alpha,target_potent,CHEMBL4101,10,10,0.0005,0.0312,False,True,not_applicable,,,279
+TARGET:cAMP-dependent protein kinase catalytic subunit beta,target_potent,CHEMBL2918,8,8,0.0004,0.0249,False,True,not_applicable,,,280
+TARGET:cAMP-dependent protein kinase catalytic subunit gamma,target_potent,CHEMBL2743,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+TARGET:cGMP-dependent protein kinase 1,target_potent,CHEMBL4273,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+TARGET:cGMP-dependent protein kinase 2,target_potent,CHEMBL2896,4,4,0.0002,0.0125,False,False,not_applicable,too_rare,,
+TARGET:eIF-2-alpha kinase GCN2,target_potent,CHEMBL5358,12,12,0.0006,0.0374,False,True,not_applicable,,,281
+POTENCY:best_pchembl<6,potency,,5,5,0.0002,0.0156,False,False,not_applicable,too_rare,,
+POTENCY:best_pchembl=6-8,potency,,61,61,0.003,0.19,False,True,not_applicable,,,282
+POTENCY:best_pchembl>=8,potency,,192,192,0.0095,0.5981,False,True,not_applicable,,,283
+BREADTH:few(2-4),breadth,,73,73,0.0036,0.2274,False,True,not_applicable,,,284
+BREADTH:multi(>=5),breadth,,135,135,0.0067,0.4206,False,True,not_applicable,,,285
+BREADTH:none_potent,breadth,,5,5,0.0002,0.0156,False,False,not_applicable,too_rare,,
+BREADTH:selective(1),breadth,,45,45,0.0022,0.1402,False,True,not_applicable,,,286
+ASSAY:broad_panel(>=50_kinases_tested),assay,,41,41,0.002,0.1277,False,True,not_applicable,,,287
+MOA:1-phosphatidylinositol 3-phosphate 5-kinase inhibitor,mechanism,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+MOA:3-phosphoinositide dependent protein kinase-1 inhibitor,mechanism,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+MOA:ALK tyrosine kinase receptor inhibitor,mechanism,,10,10,0.0005,0.0312,False,True,not_applicable,,,288
+MOA:Casein kinase I epsilon inhibitor,mechanism,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+MOA:Casein kinase II alpha inhibitor,mechanism,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+MOA:Cell division cycle 7-related protein kinase inhibitor,mechanism,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+MOA:Choline kinase alpha inhibitor,mechanism,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+MOA:Cyclin-dependent kinase 1 inhibitor,mechanism,,9,9,0.0004,0.028,False,True,not_applicable,,,289
+MOA:Cyclin-dependent kinase 2 inhibitor,mechanism,,11,11,0.0005,0.0343,False,True,not_applicable,,,290
+MOA:Cyclin-dependent kinase 4 inhibitor,mechanism,,11,11,0.0005,0.0343,False,True,not_applicable,,,291
+MOA:Cyclin-dependent kinase 5 inhibitor,mechanism,,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+MOA:Cyclin-dependent kinase 6 inhibitor,mechanism,,5,5,0.0002,0.0156,False,False,not_applicable,too_rare,,
+MOA:Cyclin-dependent kinase 7 inhibitor,mechanism,,5,5,0.0002,0.0156,False,False,not_applicable,too_rare,,
+MOA:Cyclin-dependent kinase 9 inhibitor,mechanism,,7,7,0.0003,0.0218,False,False,not_applicable,too_rare,,
+MOA:DNA-dependent protein kinase inhibitor,mechanism,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+MOA:Dual specificity mitogen-activated protein kinase kinase 1 inhibitor,mechanism,,14,14,0.0007,0.0436,False,True,not_applicable,,,292
+MOA:Dual specificity mitogen-activated protein kinase kinase 2 inhibitor,mechanism,,13,13,0.0006,0.0405,False,True,not_applicable,,,293
+MOA:Dual specificity protein kinase CLK2 inhibitor,mechanism,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+MOA:Dual specificity protein kinase TTK inhibitor,mechanism,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+MOA:Dual specificity tyrosine-phosphorylation-regulated kinase 1A inhibitor,mechanism,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+MOA:Focal adhesion kinase 1 inhibitor,mechanism,,7,7,0.0003,0.0218,False,False,not_applicable,too_rare,,
+MOA:Glycogen synthase kinase-3 alpha inhibitor,mechanism,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+MOA:Glycogen synthase kinase-3 beta inhibitor,mechanism,,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+MOA:Inhibitor of nuclear factor kappa B kinase beta subunit inhibitor,mechanism,,4,4,0.0002,0.0125,False,False,not_applicable,too_rare,,
+MOA:Interleukin-1 receptor-associated kinase 1 inhibitor,mechanism,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+MOA:Interleukin-1 receptor-associated kinase 4 inhibitor,mechanism,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+MOA:MAP kinase ERK1 inhibitor,mechanism,,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+MOA:MAP kinase ERK2 inhibitor,mechanism,,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+MOA:MAP kinase p38 alpha inhibitor,mechanism,,25,25,0.0012,0.0779,False,True,not_applicable,,,294
+MOA:MAP kinase p38 beta inhibitor,mechanism,,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+MOA:MAP kinase-activated protein kinase 2 inhibitor,mechanism,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+MOA:MAP kinase-activated protein kinase 5 inhibitor,mechanism,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+MOA:Mitogen-activated protein kinase kinase kinase 1 inhibitor,mechanism,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+MOA:Mitogen-activated protein kinase kinase kinase 10 inhibitor,mechanism,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+MOA:Mitogen-activated protein kinase kinase kinase 11 inhibitor,mechanism,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+MOA:Mitogen-activated protein kinase kinase kinase 12 inhibitor,mechanism,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+MOA:Mitogen-activated protein kinase kinase kinase 13 inhibitor,mechanism,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+MOA:Mitogen-activated protein kinase kinase kinase 5 inhibitor,mechanism,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+MOA:Mitogen-activated protein kinase kinase kinase 8 inhibitor,mechanism,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+MOA:Mitogen-activated protein kinase kinase kinase 9 inhibitor,mechanism,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+MOA:PI3-kinase p110-alpha subunit inhibitor,mechanism,,7,7,0.0003,0.0218,False,False,not_applicable,too_rare,,
+MOA:PI3-kinase p110-beta subunit inhibitor,mechanism,,5,5,0.0002,0.0156,False,False,not_applicable,too_rare,,
+MOA:PI3-kinase p110-delta subunit inhibitor,mechanism,,15,15,0.0007,0.0467,False,True,not_applicable,,,295
+MOA:PI3-kinase p110-gamma subunit inhibitor,mechanism,,4,4,0.0002,0.0125,False,False,not_applicable,too_rare,,
+MOA:Protein kinase C beta inhibitor,mechanism,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+MOA:Protein tyrosine kinase 2 beta inhibitor,mechanism,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+MOA:Proto-oncogene tyrosine-protein kinase MER inhibitor,mechanism,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+MOA:Proto-oncogene tyrosine-protein kinase ROS inhibitor,mechanism,,4,4,0.0002,0.0125,False,False,not_applicable,too_rare,,
+MOA:Receptor protein-tyrosine kinase erbB-2 inhibitor,mechanism,,21,21,0.001,0.0654,False,True,not_applicable,,,296
+MOA:Receptor protein-tyrosine kinase erbB-2 negative allosteric modulator,mechanism,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+MOA:Receptor protein-tyrosine kinase erbB-4 inhibitor,mechanism,,7,7,0.0003,0.0218,False,False,not_applicable,too_rare,,
+MOA:Receptor tyrosine-protein kinase erbB-3 inhibitor,mechanism,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+MOA:Receptor-interacting serine/threonine-protein kinase 1 inhibitor,mechanism,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+MOA:Rho-associated protein kinase 2 inhibitor,mechanism,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+MOA:Ribosomal protein S6 kinase 1 inhibitor,mechanism,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+MOA:Serine-protein kinase ATR inhibitor,mechanism,,4,4,0.0002,0.0125,False,False,not_applicable,too_rare,,
+MOA:Serine/threonine-protein kinase A-Raf inhibitor,mechanism,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+MOA:Serine/threonine-protein kinase AKT inhibitor,mechanism,,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+MOA:Serine/threonine-protein kinase AKT2 inhibitor,mechanism,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+MOA:Serine/threonine-protein kinase AKT3 inhibitor,mechanism,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+MOA:Serine/threonine-protein kinase Aurora-A inhibitor,mechanism,,10,10,0.0005,0.0312,False,True,not_applicable,,,297
+MOA:Serine/threonine-protein kinase Aurora-B inhibitor,mechanism,,8,8,0.0004,0.0249,False,True,not_applicable,,,298
+MOA:Serine/threonine-protein kinase Aurora-C inhibitor,mechanism,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+MOA:Serine/threonine-protein kinase B-raf inhibitor,mechanism,,12,12,0.0006,0.0374,False,True,not_applicable,,,299
+MOA:Serine/threonine-protein kinase Chk1 inhibitor,mechanism,,7,7,0.0003,0.0218,False,False,not_applicable,too_rare,,
+MOA:Serine/threonine-protein kinase Chk2 inhibitor,mechanism,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+MOA:Serine/threonine-protein kinase PAK 4 inhibitor,mechanism,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+MOA:Serine/threonine-protein kinase PLK1 inhibitor,mechanism,,7,7,0.0003,0.0218,False,False,not_applicable,too_rare,,
+MOA:Serine/threonine-protein kinase PLK4 inhibitor,mechanism,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+MOA:Serine/threonine-protein kinase RAF inhibitor,mechanism,,5,5,0.0002,0.0156,False,False,not_applicable,too_rare,,
+MOA:Serine/threonine-protein kinase WEE1 inhibitor,mechanism,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+MOA:Serine/threonine-protein kinase mTOR inhibitor,mechanism,,22,22,0.0011,0.0685,False,True,not_applicable,,,300
+MOA:Sphingosine kinase 2 inhibitor,mechanism,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+MOA:Tyrosine-protein kinase ABL inhibitor,mechanism,,18,18,0.0009,0.0561,False,True,not_applicable,,,301
+MOA:Tyrosine-protein kinase BRK inhibitor,mechanism,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+MOA:Tyrosine-protein kinase BTK inhibitor,mechanism,,18,18,0.0009,0.0561,False,True,not_applicable,,,302
+MOA:Tyrosine-protein kinase FRK inhibitor,mechanism,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+MOA:Tyrosine-protein kinase FYN inhibitor,mechanism,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+MOA:Tyrosine-protein kinase HCK inhibitor,mechanism,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+MOA:Tyrosine-protein kinase ITK/TSK inhibitor,mechanism,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+MOA:Tyrosine-protein kinase JAK1 inhibitor,mechanism,,12,12,0.0006,0.0374,False,True,not_applicable,,,303
+MOA:Tyrosine-protein kinase JAK2 inhibitor,mechanism,,18,18,0.0009,0.0561,False,True,not_applicable,,,304
+MOA:Tyrosine-protein kinase JAK3 inhibitor,mechanism,,10,10,0.0005,0.0312,False,True,not_applicable,,,305
+MOA:Tyrosine-protein kinase LCK inhibitor,mechanism,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+MOA:Tyrosine-protein kinase Lyn inhibitor,mechanism,,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+MOA:Tyrosine-protein kinase SRC inhibitor,mechanism,,8,8,0.0004,0.0249,False,True,not_applicable,,,306
+MOA:Tyrosine-protein kinase SYK inhibitor,mechanism,,11,11,0.0005,0.0343,False,True,not_applicable,,,307
+MOA:Tyrosine-protein kinase TYK2 inhibitor,mechanism,,6,6,0.0003,0.0187,False,False,not_applicable,too_rare,,
+MOA:Tyrosine-protein kinase TYK2 negative allosteric modulator,mechanism,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+MOA:Tyrosine-protein kinase YES inhibitor,mechanism,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+MOA:Tyrosine-protein kinase receptor FLT3 inhibitor,mechanism,,34,34,0.0017,0.1059,False,True,not_applicable,,,308
+MOA:Tyrosine-protein kinase receptor RET inhibitor,mechanism,,13,13,0.0006,0.0405,False,True,not_applicable,,,309
+MOA:Tyrosine-protein kinase receptor UFO inhibitor,mechanism,,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+MOA:c-Jun N-terminal kinase 1 inhibitor,mechanism,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+MOA:c-Jun N-terminal kinase 2 inhibitor,mechanism,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+MOA:c-Jun N-terminal kinase 3 inhibitor,mechanism,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+ACTION:INHIBITOR,action_type,,319,319,0.0157,0.9938,False,False,not_applicable,too_common,,
+ACTION:NEGATIVE ALLOSTERIC MODULATOR,action_type,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:actinic keratosis,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:acute coronary syndrome,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:acute erythroblastic leukemia,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:acute erythroleukemia,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:acute graft vs. host disease,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:acute leukemia of ambiguous lineage,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:acute lung injury,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:acute lymphoblastic leukemia,disease,,18,18,0.0009,0.0561,False,True,not_applicable,,,310
+DIS:acute megakaryoblastic leukaemia,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:acute monocytic leukemia,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:acute myeloblastic leukemia with maturation,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:acute myeloblastic leukemia without maturation,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:acute myeloid leukemia,disease,,48,48,0.0024,0.1495,False,True,not_applicable,,,311
+DIS:acute myelomonocytic leukemia,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:acute promyelocytic leukemia,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:acute respiratory distress syndrome,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:adenocarcinoma,disease,,5,5,0.0002,0.0156,False,False,not_applicable,too_rare,,
+DIS:adenoid cystic carcinoma,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:adrenal cortex carcinoma,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:adrenal gland pheochromocytoma,disease,,4,4,0.0002,0.0125,False,False,not_applicable,too_rare,,
+DIS:adult fibrosarcoma,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:adult glioblastoma,disease,,8,8,0.0004,0.0249,False,True,not_applicable,,,312
+DIS:adult hepatocellular carcinoma,disease,,4,4,0.0002,0.0125,False,False,not_applicable,too_rare,,
+DIS:adult oligodendroglioma,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:adult t-cell leukemia/lymphoma,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:age-related macular degeneration,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:aging,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:alcohol dependence,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:alcohol drinking,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:allergic contact dermatitis,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:allergic rhinitis,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:alopecia areata,disease,,5,5,0.0002,0.0156,False,False,not_applicable,too_rare,,
+DIS:alport syndrome,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:alveolar soft part sarcoma,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:alzheimer disease,disease,,4,4,0.0002,0.0125,False,False,not_applicable,too_rare,,
+DIS:amyloidosis,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:amyotrophic lateral sclerosis,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:anaphylaxis,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:anaplastic astrocytoma,disease,,6,6,0.0003,0.0187,False,False,not_applicable,too_rare,,
+DIS:anaplastic large cell lymphoma,disease,,6,6,0.0003,0.0187,False,False,not_applicable,too_rare,,
+DIS:anaplastic oligodendroglioma,disease,,4,4,0.0002,0.0125,False,False,not_applicable,too_rare,,
+"DIS:anemia, hemolytic, autoimmune",disease,,6,6,0.0003,0.0187,False,False,not_applicable,too_rare,,
+DIS:angioimmunoblastic t-cell lymphoma,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:angiosarcoma,disease,,7,7,0.0003,0.0218,False,False,not_applicable,too_rare,,
+DIS:ankylosing spondylitis,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:anus cancer,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:appendix carcinoma,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:ascites,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:asthma,disease,,6,6,0.0003,0.0187,False,False,not_applicable,too_rare,,
+DIS:astrocytoma,disease,,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+DIS:atherosclerosis,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:atopic eczema,disease,,6,6,0.0003,0.0187,False,False,not_applicable,too_rare,,
+DIS:autism spectrum disorder,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:autoimmune thrombocytopenic purpura,disease,,6,6,0.0003,0.0187,False,False,not_applicable,too_rare,,
+DIS:autosomal dominant polycystic kidney disease,disease,,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+DIS:autosomal recessive polycystic kidney disease,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:b-cell acute lymphoblastic leukemia,disease,,4,4,0.0002,0.0125,False,False,not_applicable,too_rare,,
+DIS:basal cell carcinoma,disease,,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+DIS:bile duct cancer,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:bile duct carcinoma,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:biliary tract cancer,disease,,6,6,0.0003,0.0187,False,False,not_applicable,too_rare,,
+DIS:biliary tract neoplasm,disease,,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+DIS:bladder tumor,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+"DIS:blast phase chronic myelogenous leukemia, bcr-abl1 positive",disease,,5,5,0.0002,0.0156,False,False,not_applicable,too_rare,,
+DIS:bone neoplasm,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:bone sarcoma,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:brain cancer,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:brain disease,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:brain injury,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:brain neoplasm,disease,,8,8,0.0004,0.0249,False,True,not_applicable,,,313
+DIS:breast cancer,disease,,67,67,0.0033,0.2087,False,True,not_applicable,,,314
+DIS:breast carcinoma,disease,,16,16,0.0008,0.0498,False,True,not_applicable,,,315
+DIS:breast neoplasm,disease,,28,28,0.0014,0.0872,False,True,not_applicable,,,316
+DIS:bronchiolitis obliterans,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:burkitts lymphoma,disease,,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+DIS:cancer,disease,,96,96,0.0047,0.2991,False,True,not_applicable,,,317
+DIS:carcinoid tumor,disease,,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+DIS:carcinoma,disease,,10,10,0.0005,0.0312,False,True,not_applicable,,,318
+DIS:carcinoma of liver and intrahepatic biliary tract,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:cardiac hypertrophy,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:cardiovascular disease,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:castleman disease,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:celiac disease,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:central nervous system cancer,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:central nervous system neoplasm,disease,,8,8,0.0004,0.0249,False,True,not_applicable,,,319
+DIS:cerebral arteriovenous malformation,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:cervical adenocarcinoma,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:cervical cancer,disease,,4,4,0.0002,0.0125,False,False,not_applicable,too_rare,,
+DIS:childhood acute lymphoblastic leukemia,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:childhood cancer,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:cholangiocarcinoma,disease,,10,10,0.0005,0.0312,False,True,not_applicable,,,320
+DIS:chondrosarcoma,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:choroidal neovascularization,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:chromophobe renal cell carcinoma,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:chronic graft versus host disease,disease,,8,8,0.0004,0.0249,False,True,not_applicable,,,321
+DIS:chronic idiopathic urticaria,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:chronic kidney disease,disease,,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+DIS:chronic lymphocytic leukemia,disease,,32,32,0.0016,0.0997,False,True,not_applicable,,,322
+DIS:chronic myelogenous leukemia,disease,,14,14,0.0007,0.0436,False,True,not_applicable,,,323
+DIS:chronic myelomonocytic leukemia,disease,,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+DIS:chronic myeloproliferative disorder,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:chronic neutrophilic leukemia,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:chronic obstructive pulmonary disease,disease,,7,7,0.0003,0.0218,False,False,not_applicable,too_rare,,
+DIS:chronic progressive multiple sclerosis,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:cicatricial alopecia,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:classic hodgkin lymphoma,disease,,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+DIS:clear cell adenocarcinoma,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:clear cell renal carcinoma,disease,,9,9,0.0004,0.028,False,True,not_applicable,,,324
+DIS:cognitive impairment,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:collecting duct carcinoma,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:colon adenocarcinoma,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:colon carcinoma,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:colonic neoplasm,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:colorectal adenocarcinoma,disease,,11,11,0.0005,0.0343,False,True,not_applicable,,,325
+DIS:colorectal cancer,disease,,31,31,0.0015,0.0966,False,True,not_applicable,,,326
+DIS:colorectal carcinoma,disease,,7,7,0.0003,0.0218,False,False,not_applicable,too_rare,,
+DIS:colorectal neoplasm,disease,,9,9,0.0004,0.028,False,True,not_applicable,,,327
+DIS:common variable immunodeficiency,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:coronary artery disease,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:coronavirus infectious disease,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:covid-19,disease,,16,16,0.0008,0.0498,False,True,not_applicable,,,328
+DIS:cowden disease,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:craniopharyngioma,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:crohn's disease,disease,,6,6,0.0003,0.0187,False,False,not_applicable,too_rare,,
+DIS:cutaneous lupus erythematosus,disease,,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+DIS:cutaneous melanoma,disease,,17,17,0.0008,0.053,False,True,not_applicable,,,329
+DIS:cutaneous t-cell lymphoma,disease,,4,4,0.0002,0.0125,False,False,not_applicable,too_rare,,
+DIS:cystic fibrosis,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:decreased liver function,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:dedifferentiated liposarcoma,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:dementia,disease,,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+DIS:dermatitis,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:dermatofibrosarcoma protuberans,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:dermatomyositis,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:desmoid-type fibromatosis,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:diabetes mellitus,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:diabetic nephropathy,disease,,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+DIS:diabetic neuropathy,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:diabetic retinopathy,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:diffuse intrinsic pontine glioma,disease,,6,6,0.0003,0.0187,False,False,not_applicable,too_rare,,
+DIS:diffuse large b-cell lymphoma,disease,,26,26,0.0013,0.081,False,True,not_applicable,,,330
+DIS:diffuse scleroderma,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:digestive system cancer,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:digestive system neoplasm,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:digestive system neuroendocrine neoplasm,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:dilated cardiomyopathy,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:disorder of lipid metabolism,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:dry eye syndrome,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:ebola hemorrhagic fever,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:eczematoid dermatitis,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:ehlers-danlos syndrome,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:endometrial cancer,disease,,15,15,0.0007,0.0467,False,True,not_applicable,,,331
+DIS:endometrial carcinoma,disease,,4,4,0.0002,0.0125,False,False,not_applicable,too_rare,,
+DIS:endometrial neoplasm,disease,,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+DIS:endometrioid carcinoma,disease,,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+DIS:endometriosis,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:enteropathy-associated t-cell lymphoma,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:eosinophilia,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:erdheim-chester disease,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:esophageal cancer,disease,,6,6,0.0003,0.0187,False,False,not_applicable,too_rare,,
+DIS:esophageal carcinoma,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:esophageal squamous cell carcinoma,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:essential thrombocythemia,disease,,4,4,0.0002,0.0125,False,False,not_applicable,too_rare,,
+DIS:ewing sarcoma,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:extra-adrenal sympathetic paraganglioma,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:extranodal nasal nk/t cell lymphoma,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:facioscapulohumeral dystrophy,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:fallopian tube cancer,disease,,15,15,0.0007,0.0467,False,True,not_applicable,,,332
+DIS:fallopian tube carcinoma,disease,,6,6,0.0003,0.0187,False,False,not_applicable,too_rare,,
+DIS:familial adenomatous polyposis,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:female reproductive system neoplasm,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:fibrodysplasia ossificans progressiva,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:focal segmental glomerulosclerosis,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:follicular lymphoma,disease,,17,17,0.0008,0.053,False,True,not_applicable,,,333
+DIS:follicular thyroid carcinoma,disease,,5,5,0.0002,0.0156,False,False,not_applicable,too_rare,,
+DIS:food allergy,disease,,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+DIS:gallbladder cancer,disease,,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+DIS:gallbladder carcinoma,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:gallbladder neoplasm,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:ganglioneuroblastoma,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:gastric adenocarcinoma,disease,,7,7,0.0003,0.0218,False,False,not_applicable,too_rare,,
+DIS:gastric cancer,disease,,17,17,0.0008,0.053,False,True,not_applicable,,,334
+DIS:gastroesophageal junction adenocarcinoma,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:gastrointestinal stromal tumor,disease,,14,14,0.0007,0.0436,False,True,not_applicable,,,335
+"DIS:genital neoplasm, female",disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:germ cell tumor,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:glioblastoma multiforme,disease,,32,32,0.0016,0.0997,False,True,not_applicable,,,336
+DIS:glioma,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:gliosarcoma,disease,,13,13,0.0006,0.0405,False,True,not_applicable,,,337
+DIS:grade iii meningioma,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:graft versus host disease,disease,,7,7,0.0003,0.0218,False,False,not_applicable,too_rare,,
+DIS:granuloma annulare,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:hairy cell leukemia,disease,,4,4,0.0002,0.0125,False,False,not_applicable,too_rare,,
+DIS:head and neck carcinoma,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:head and neck malignant neoplasia,disease,,7,7,0.0003,0.0218,False,False,not_applicable,too_rare,,
+DIS:head and neck neoplasia,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:head and neck squamous cell carcinoma,disease,,16,16,0.0008,0.0498,False,True,not_applicable,,,338
+DIS:heart failure,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:hematologic disease,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:hematologic disorder,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:hematopoietic and lymphoid cell neoplasm,disease,,4,4,0.0002,0.0125,False,False,not_applicable,too_rare,,
+DIS:hematopoietic and lymphoid system neoplasm,disease,,4,4,0.0002,0.0125,False,False,not_applicable,too_rare,,
+DIS:hemophagocytic syndrome,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:hemorrhage,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:hepatitis c virus infection,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+"DIS:hepatitis, alcoholic",disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:hepatocellular carcinoma,disease,,25,25,0.0012,0.0779,False,True,not_applicable,,,339
+DIS:her2 positive breast carcinoma,disease,,4,4,0.0002,0.0125,False,False,not_applicable,too_rare,,
+DIS:hereditary breast and ovarian cancer syndrome,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:hidradenitis suppurativa,disease,,5,5,0.0002,0.0156,False,False,not_applicable,too_rare,,
+DIS:hilar cholangiocarcinoma,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:histiocytosis,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:hiv infection,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:hiv-1 infection,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:hodgkins lymphoma,disease,,10,10,0.0005,0.0312,False,True,not_applicable,,,340
+DIS:huntington disease,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:hypereosinophilic syndrome,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:hypopharyngeal carcinoma,disease,,4,4,0.0002,0.0125,False,False,not_applicable,too_rare,,
+DIS:hypopharyngeal squamous cell carcinoma,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:idiopathic pulmonary fibrosis,disease,,5,5,0.0002,0.0156,False,False,not_applicable,too_rare,,
+DIS:iga glomerulonephritis,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:igg4-related disease,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:immune system disease,disease,,4,4,0.0002,0.0125,False,False,not_applicable,too_rare,,
+DIS:inborn error of immunity,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:infection,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:infectious disease,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:inflammation,disease,,6,6,0.0003,0.0187,False,False,not_applicable,too_rare,,
+DIS:inflammatory abnormality of the skin,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:inflammatory bowel disease,disease,,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+DIS:inflammatory breast carcinoma,disease,,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+DIS:inflammatory myofibroblastic tumor,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:influenza,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:intervertebral disk degeneration,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:intracranial meningioma,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:intrahepatic cholangiocarcinoma,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:invasive lobular carcinoma,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:inverted papilloma,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:iris melanoma,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:islet cell tumor,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:juvenile dermatomyositis,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:juvenile idiopathic arthritis,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:kaposi's sarcoma,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:keloid,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:kidney cancer,disease,,8,8,0.0004,0.0249,False,True,not_applicable,,,341
+DIS:kidney disease,disease,,16,16,0.0008,0.0498,False,True,not_applicable,,,342
+DIS:kidney neoplasm,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:langerhans cell histiocytosis,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:laryngeal squamous cell carcinoma,disease,,6,6,0.0003,0.0187,False,False,not_applicable,too_rare,,
+DIS:leiomyosarcoma,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:lethal midline granuloma,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:leukemia,disease,,21,21,0.001,0.0654,False,True,not_applicable,,,343
+DIS:lewy body dementia,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:lichen planopilaris,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:lichen planus,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:liposarcoma,disease,,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+DIS:liver cancer,disease,,6,6,0.0003,0.0187,False,False,not_applicable,too_rare,,
+DIS:liver disease,disease,,21,21,0.001,0.0654,False,True,not_applicable,,,344
+DIS:localised scleroderma,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:loiasis,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:low grade glioma,disease,,4,4,0.0002,0.0125,False,False,not_applicable,too_rare,,
+DIS:lung adenocarcinoma,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:lung cancer,disease,,26,26,0.0013,0.081,False,True,not_applicable,,,345
+DIS:lung carcinoma,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:lung neoplasm,disease,,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+DIS:lupus nephritis,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:lymphangioleiomyomatosis,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:lymphatic malformation,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:lymphoblastic lymphoma,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:lymphoid leukemia,disease,,8,8,0.0004,0.0249,False,True,not_applicable,,,346
+DIS:lymphoid neoplasm,disease,,10,10,0.0005,0.0312,False,True,not_applicable,,,347
+DIS:lymphoma,disease,,43,43,0.0021,0.134,False,True,not_applicable,,,348
+DIS:lymphoplasmacytic lymphoma,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:macroglobulinemia,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:macular degeneration,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:major depressive disorder,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:malaria,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:male breast carcinoma,disease,,9,9,0.0004,0.028,False,True,not_applicable,,,349
+DIS:malignant bone neoplasm,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:malignant colon neoplasm,disease,,9,9,0.0004,0.028,False,True,not_applicable,,,350
+DIS:malignant epithelial tumor of ovary,disease,,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+DIS:malignant glioma,disease,,7,7,0.0003,0.0218,False,False,not_applicable,too_rare,,
+DIS:malignant pancreatic neoplasm,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:malignant peripheral nerve sheath tumor,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:malignant pleural mesothelioma,disease,,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+DIS:malignant rhabdoid tumour,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:malignant tumor of neck,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:malt lymphoma,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:mantle cell lymphoma,disease,,22,22,0.0011,0.0685,False,True,not_applicable,,,351
+DIS:marginal zone b-cell lymphoma,disease,,7,7,0.0003,0.0218,False,False,not_applicable,too_rare,,
+DIS:mast-cell leukemia,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:mastitis,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:mastocytosis,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:mature t-cell and nk-cell non-hodgkin lymphoma,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:medullary thyroid gland carcinoma,disease,,5,5,0.0002,0.0156,False,False,not_applicable,too_rare,,
+DIS:medulloblastoma,disease,,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+DIS:melanoma,disease,,36,36,0.0018,0.1121,False,True,not_applicable,,,352
+DIS:meningioma,disease,,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+DIS:merkel cell skin cancer,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:mesothelioma,disease,,11,11,0.0005,0.0343,False,True,not_applicable,,,353
+DIS:metastasis,disease,,11,11,0.0005,0.0343,False,True,not_applicable,,,354
+DIS:metastatic melanoma,disease,,15,15,0.0007,0.0467,False,True,not_applicable,,,355
+DIS:metastatic prostate cancer,disease,,6,6,0.0003,0.0187,False,False,not_applicable,too_rare,,
+DIS:mixed glioma,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:monoclonal gammopathy,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:multiple myeloma,disease,,39,39,0.0019,0.1215,False,True,not_applicable,,,356
+DIS:multiple sclerosis,disease,,5,5,0.0002,0.0156,False,False,not_applicable,too_rare,,
+DIS:myalgia,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:mycosis fungoides,disease,,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+DIS:myelodysplastic syndrome,disease,,20,20,0.001,0.0623,False,True,not_applicable,,,357
+DIS:myelodysplastic/myeloproliferative disease,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:myelofibrosis,disease,,14,14,0.0007,0.0436,False,True,not_applicable,,,358
+DIS:myeloid leukemia,disease,,8,8,0.0004,0.0249,False,True,not_applicable,,,359
+DIS:myeloid sarcoma,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:myeloproliferative disorder,disease,,7,7,0.0003,0.0218,False,False,not_applicable,too_rare,,
+DIS:myocardial infarction,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:myositis,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:myotonic dystrophy,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:nasopharyngeal carcinoma,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:nasopharyngeal neoplasm,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:neoplasm,disease,,154,154,0.0076,0.4798,False,True,not_applicable,,,360
+DIS:neoplasm of mature b-cells,disease,,13,13,0.0006,0.0405,False,True,not_applicable,,,361
+DIS:neoplasm of oropharynx,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:nephrogenic fibrosing dermopathy,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:neuroblastoma,disease,,10,10,0.0005,0.0312,False,True,not_applicable,,,362
+DIS:neurodegenerative disease,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:neuroendocrine neoplasm,disease,,4,4,0.0002,0.0125,False,False,not_applicable,too_rare,,
+DIS:neurofibromatosis,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:neurofibromatosis type 1,disease,,4,4,0.0002,0.0125,False,False,not_applicable,too_rare,,
+DIS:neuromyelitis optica,disease,,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+DIS:neuropathic pain,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:nf2-related schwannomatosis,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:non-alcoholic fatty liver disease,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:non-alcoholic steatohepatitis,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:non-hodgkins lymphoma,disease,,29,29,0.0014,0.0903,False,True,not_applicable,,,363
+DIS:non-small cell lung carcinoma,disease,,84,84,0.0041,0.2617,False,True,not_applicable,,,364
+DIS:obesity,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:ocular melanoma,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:olfactory neuroblastoma,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:oligoastrocytoma,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:oligodendroglioma,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:oral cavity cancer,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:oral squamous cell carcinoma,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:oropharyngeal carcinoma,disease,,4,4,0.0002,0.0125,False,False,not_applicable,too_rare,,
+DIS:oropharynx cancer,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:oropharynx squamous cell carcinoma,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:osteoarthritis,disease,,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+"DIS:osteoarthritis, knee",disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:osteosarcoma,disease,,10,10,0.0005,0.0312,False,True,not_applicable,,,365
+DIS:ovarian cancer,disease,,33,33,0.0016,0.1028,False,True,not_applicable,,,366
+DIS:ovarian carcinoma,disease,,12,12,0.0006,0.0374,False,True,not_applicable,,,367
+DIS:ovarian neoplasm,disease,,4,4,0.0002,0.0125,False,False,not_applicable,too_rare,,
+DIS:ovarian serous cystadenocarcinoma,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:pain,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:pancreatic carcinoma,disease,,40,40,0.002,0.1246,False,True,not_applicable,,,368
+DIS:pancreatic ductal adenocarcinoma,disease,,9,9,0.0004,0.028,False,True,not_applicable,,,369
+DIS:pancreatic endocrine carcinoma,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:pancreatic neoplasm,disease,,7,7,0.0003,0.0218,False,False,not_applicable,too_rare,,
+DIS:pancreatic neuroendocrine tumor,disease,,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+DIS:papillary renal cell carcinoma,disease,,4,4,0.0002,0.0125,False,False,not_applicable,too_rare,,
+DIS:papillary thyroid carcinoma,disease,,7,7,0.0003,0.0218,False,False,not_applicable,too_rare,,
+DIS:paraganglioma,disease,,10,10,0.0005,0.0312,False,True,not_applicable,,,370
+DIS:parkinson disease,disease,,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+DIS:pemphigus,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:pemphigus vulgaris,disease,,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+DIS:penile neoplasm,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:peritoneal neoplasm,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:peritoneum cancer,disease,,12,12,0.0006,0.0374,False,True,not_applicable,,,371
+DIS:pilocytic astrocytoma,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:pineoblastoma,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:pituitary-dependent cushing's disease,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:pityriasis rubra pilaris,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:plasma cell neoplasm,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:plexiform neurofibroma,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:pneumonia,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:polycythemia vera,disease,,8,8,0.0004,0.0249,False,True,not_applicable,,,372
+DIS:postherpetic neuralgia,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:primary biliary cirrhosis,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:primary myelofibrosis,disease,,9,9,0.0004,0.028,False,True,not_applicable,,,373
+DIS:primary progressive multiple sclerosis,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:prolymphocytic leukemia,disease,,5,5,0.0002,0.0156,False,False,not_applicable,too_rare,,
+DIS:prostate adenocarcinoma,disease,,10,10,0.0005,0.0312,False,True,not_applicable,,,374
+DIS:prostate cancer,disease,,37,37,0.0018,0.1153,False,True,not_applicable,,,375
+DIS:prostate carcinoma,disease,,5,5,0.0002,0.0156,False,False,not_applicable,too_rare,,
+DIS:pruritus,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:psoriasis,disease,,15,15,0.0007,0.0467,False,True,not_applicable,,,376
+DIS:psoriasis vulgaris,disease,,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+DIS:psoriatic arthritis,disease,,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+DIS:pulmonary arterial hypertension,disease,,4,4,0.0002,0.0125,False,False,not_applicable,too_rare,,
+DIS:pulmonary hypertension,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:pulmonary neuroendocrine tumor,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:pulmonary venoocclusive disease,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:pyoderma,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:rectal carcinoma,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:rectum cancer,disease,,12,12,0.0006,0.0374,False,True,not_applicable,,,377
+DIS:relapsing-remitting multiple sclerosis,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:renal cell adenocarcinoma,disease,,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+DIS:renal cell carcinoma,disease,,16,16,0.0008,0.0498,False,True,not_applicable,,,378
+DIS:renal insufficiency,disease,,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+DIS:rhabdomyosarcoma,disease,,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+DIS:rheumatoid arthritis,disease,,33,33,0.0016,0.1028,False,True,not_applicable,,,379
+DIS:salivary gland adenoid cystic carcinoma,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:salivary gland cancer,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:sarcoidosis,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:sarcoma,disease,,9,9,0.0004,0.028,False,True,not_applicable,,,380
+DIS:scleroderma,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:secondary progressive multiple sclerosis,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:sepsis,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:serous adenocarcinoma,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:severe acute respiratory syndrome,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:sezary's disease,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:sickle cell anemia,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:sjogren syndrome,disease,,8,8,0.0004,0.0249,False,True,not_applicable,,,381
+DIS:skin cancer,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:skin carcinoma,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:skin neoplasm,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:small cell lung carcinoma,disease,,20,20,0.001,0.0623,False,True,not_applicable,,,382
+DIS:soft tissue sarcoma,disease,,10,10,0.0005,0.0312,False,True,not_applicable,,,383
+DIS:splenomegaly,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:spondyloarthropathy,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:squamous cell carcinoma,disease,,10,10,0.0005,0.0312,False,True,not_applicable,,,384
+DIS:squamous cell lung carcinoma,disease,,4,4,0.0002,0.0125,False,False,not_applicable,too_rare,,
+DIS:steinert myotonic dystrophy,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:stomach neoplasm,disease,,4,4,0.0002,0.0125,False,False,not_applicable,too_rare,,
+DIS:subarachnoid hemorrhage,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:synovial sarcoma,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:systemic inflammatory response syndrome,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:systemic lupus erythematosus,disease,,12,12,0.0006,0.0374,False,True,not_applicable,,,385
+DIS:systemic mastocytosis,disease,,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+DIS:systemic scleroderma,disease,,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+DIS:t-cell acute lymphoblastic leukemia,disease,,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+DIS:t-cell large granular lymphocyte leukemia,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:t-cell prolymphocytic leukemia,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:t-lymphoblastic lymphoma,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:temporal arteritis,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:tenosynovial giant cell tumor,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+"DIS:tenosynovial giant cell tumor, diffuse type",disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:teratoma,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:thrombocytopenia,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:thymic carcinoma,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:thymoma,disease,,4,4,0.0002,0.0125,False,False,not_applicable,too_rare,,
+DIS:thymus cancer,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:thymus neoplasm,disease,,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+DIS:thyroid cancer,disease,,14,14,0.0007,0.0436,False,True,not_applicable,,,386
+DIS:thyroid carcinoma,disease,,13,13,0.0006,0.0405,False,True,not_applicable,,,387
+DIS:thyroid neoplasm,disease,,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+DIS:tongue cancer,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:toothache,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:toxic epidermal necrolysis,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:transitional cell carcinoma,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:triple-negative breast cancer,disease,,15,15,0.0007,0.0467,False,True,not_applicable,,,388
+DIS:type 1 diabetes mellitus,disease,,5,5,0.0002,0.0156,False,False,not_applicable,too_rare,,
+DIS:type 2 diabetes mellitus,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:type ii hypersensitivity reaction disease,disease,,9,9,0.0004,0.028,False,True,not_applicable,,,389
+DIS:ulcerative colitis,disease,,9,9,0.0004,0.028,False,True,not_applicable,,,390
+DIS:unspecified peripheral t-cell lymphoma,disease,,5,5,0.0002,0.0156,False,False,not_applicable,too_rare,,
+DIS:upper aerodigestive tract neoplasm,disease,,4,4,0.0002,0.0125,False,False,not_applicable,too_rare,,
+DIS:ureter cancer,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:urethra cancer,disease,,4,4,0.0002,0.0125,False,False,not_applicable,too_rare,,
+DIS:urinary bladder cancer,disease,,13,13,0.0006,0.0405,False,True,not_applicable,,,391
+DIS:urinary bladder carcinoma,disease,,5,5,0.0002,0.0156,False,False,not_applicable,too_rare,,
+DIS:urogenital neoplasm,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:urothelial carcinoma,disease,,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+DIS:urticaria,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:uterine cancer,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:uterine carcinosarcoma,disease,,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+DIS:uterine corpus cancer,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:uterine neoplasm,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:uveal melanoma,disease,,7,7,0.0003,0.0218,False,False,not_applicable,too_rare,,
+DIS:uveitis,disease,,2,2,0.0001,0.0062,False,False,not_applicable,too_rare,,
+DIS:vascular disease,disease,,1,1,0.0,0.0031,False,False,not_applicable,too_rare,,
+DIS:verrucous carcinoma,disease,,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+DIS:vitiligo,disease,,5,5,0.0002,0.0156,False,False,not_applicable,too_rare,,
+DIS:von hippel-lindau disease,disease,,3,3,0.0001,0.0093,False,False,not_applicable,too_rare,,
+DIS:waldenstrom macroglobulinemia,disease,,10,10,0.0005,0.0312,False,True,not_applicable,,,392
+STATUS:approved,status,,66,66,0.0033,0.2056,False,True,not_applicable,,,393
+PHASE:1,phase,,76,76,0.0037,0.2368,False,True,not_applicable,,,394
+PHASE:2,phase,,135,135,0.0067,0.4206,False,True,not_applicable,,,395
+PHASE:3,phase,,44,44,0.0022,0.1371,False,True,not_applicable,,,396
+PHASE:4,phase,,66,66,0.0033,0.2056,False,False,not_applicable,identical_to:STATUS:approved,,

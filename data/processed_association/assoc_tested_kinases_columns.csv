@@ -1,299 +1,383 @@
 col,target_chembl_id,target_name,n_tested,n_potent
-0,CHEMBL1075104,Leucine-rich repeat serine/threonine-protein kinase 2,22,18
-1,CHEMBL1075133,Rhodopsin kinase GRK7,14,7
-2,CHEMBL1075155,Serine/threonine-protein kinase 38,9,6
-3,CHEMBL1075165,Phosphatidylinositol 3-kinase catalytic subunit type 3,10,3
-4,CHEMBL1075167,Homeodomain-interacting protein kinase 4,23,17
-5,CHEMBL1075195,Serine/threonine-protein kinase TAO2,18,8
-6,CHEMBL1163101,Serine/threonine-protein kinase/endoribonuclease IRE1,13,2
-7,CHEMBL1163108,STE20/SPS1-related proline-alanine-rich protein kinase,8,4
-8,CHEMBL1163112,Cyclin-dependent kinase-like 5,10,5
-9,CHEMBL1163124,Mitogen-activated protein kinase kinase kinase 13,12,11
-10,CHEMBL1163126,Serine/threonine-protein kinase ICK,20,15
-11,CHEMBL1163128,Microtubule-associated serine/threonine-protein kinase 1,8,6
-12,CHEMBL1163129,Serine/threonine-protein kinase SBK1,8,6
-13,CHEMBL1770034,Phosphatidylinositol 5-phosphate 4-kinase type-2 gamma,16,5
-14,CHEMBL1795165,Hormonally up-regulated neu tumor-associated kinase,10,6
-15,CHEMBL1795192,Cyclin-dependent kinase 13,13,9
-16,CHEMBL1795199,Receptor-interacting serine/threonine-protein kinase 3,21,11
-17,CHEMBL1824,Receptor tyrosine-protein kinase erbB-2,28,24
-18,CHEMBL1841,Tyrosine-protein kinase Fyn,41,24
-19,CHEMBL1862,Tyrosine-protein kinase ABL1,61,42
-20,CHEMBL1906,RAF proto-oncogene serine/threonine-protein kinase,13,11
-21,CHEMBL1908382,Serine/threonine-protein kinase PRP4 homolog,8,6
-22,CHEMBL1908386,Dual serine/threonine and tyrosine protein kinase,13,8
-23,CHEMBL1908389,Mitogen-activated protein kinase kinase kinase 12,11,8
-24,CHEMBL1974,Receptor-type tyrosine-protein kinase FLT3,79,64
-25,CHEMBL1991,Inhibitor of nuclear factor kappa-B kinase subunit beta,11,7
-26,CHEMBL2041,Proto-oncogene tyrosine-protein kinase receptor Ret,68,54
-27,CHEMBL2073,Tyrosine-protein kinase Yes,38,31
-28,CHEMBL2109,Dual specificity mitogen-activated protein kinase kinase 3,12,3
-29,CHEMBL2116,5'-AMP-activated protein kinase catalytic subunit alpha-2,10,7
-30,CHEMBL2147,Serine/threonine-protein kinase pim-1,10,9
-31,CHEMBL2148,Tyrosine-protein kinase JAK3,53,38
-32,CHEMBL2171,Dual specificity mitogen-activated protein kinase kinase 6,13,4
-33,CHEMBL2185,Aurora kinase B,43,30
-34,CHEMBL2208,MAP kinase-activated protein kinase 2,15,10
-35,CHEMBL2250,Tyrosine-protein kinase Blk,37,30
-36,CHEMBL2276,Mitogen-activated protein kinase 8,29,14
-37,CHEMBL2292,Dual specificity tyrosine-phosphorylation-regulated kinase 1A,29,18
-38,CHEMBL2345,Ribosomal protein S6 kinase alpha-3,27,15
-39,CHEMBL2349,"Phosphorylase b kinase gamma catalytic chain, liver/testis isoform",23,11
-40,CHEMBL2393,5'-AMP-activated protein kinase subunit gamma-1,14,6
-41,CHEMBL2426,Casein kinase I isoform gamma-1,14,5
-42,CHEMBL2428,"Myosin light chain kinase, smooth muscle",20,12
-43,CHEMBL2453,5'-AMP-activated protein kinase subunit gamma-2,13,7
-44,CHEMBL2468,Death-associated protein kinase 3,16,9
-45,CHEMBL2493,Calcium/calmodulin-dependent protein kinase type 1,10,3
-46,CHEMBL2494,Calcium/calmodulin-dependent protein kinase type IV,8,4
-47,CHEMBL2508,Cyclin-dependent kinase 6,16,9
-48,CHEMBL2527,Serine/threonine-protein kinase Chk2,19,14
-49,CHEMBL2534,3-phosphoinositide-dependent protein kinase 1,14,10
-50,CHEMBL2543,Casein kinase I isoform gamma-2,13,6
-51,CHEMBL2553,Ribosomal protein S6 kinase alpha-1,26,13
-52,CHEMBL2558,Death-associated protein kinase 1,10,8
-53,CHEMBL258,Tyrosine-protein kinase Lck,60,44
-54,CHEMBL2595,Serine/threonine-protein kinase D3,38,19
-55,CHEMBL2599,Tyrosine-protein kinase SYK,32,23
-56,CHEMBL260,Mitogen-activated protein kinase 14,30,25
-57,CHEMBL262,Glycogen synthase kinase-3 beta,29,23
-58,CHEMBL2634,Tyrosine-protein kinase CSK,21,11
-59,CHEMBL2637,Mitogen-activated protein kinase 10,38,22
-60,CHEMBL267,Proto-oncogene tyrosine-protein kinase Src,51,33
-61,CHEMBL2695,Focal adhesion kinase 1,40,31
-62,CHEMBL2708,Mitogen-activated protein kinase kinase kinase 11,34,16
-63,CHEMBL2777,"Myosin light chain kinase 2, skeletal/cardiac muscle",10,7
-64,CHEMBL2793,Casein kinase I isoform alpha,17,7
-65,CHEMBL2801,Calcium/calmodulin-dependent protein kinase type II subunit delta,28,18
-66,CHEMBL2803,Tyrosine-protein kinase ZAP-70,9,3
-67,CHEMBL2828,Casein kinase I isoform delta,17,7
-68,CHEMBL2835,Tyrosine-protein kinase JAK1,44,35
-69,CHEMBL2842,Serine/threonine-protein kinase mTOR,24,20
-70,CHEMBL2850,Glycogen synthase kinase-3 alpha,25,13
-71,CHEMBL2872,Mitogen-activated protein kinase kinase kinase 9,21,12
-72,CHEMBL2873,Mitogen-activated protein kinase kinase kinase 10,11,6
-73,CHEMBL2897,Dual specificity mitogen-activated protein kinase kinase 4,12,6
-74,CHEMBL2918,cAMP-dependent protein kinase catalytic subunit beta,10,8
-75,CHEMBL2938,Protein kinase C gamma type,8,5
-76,CHEMBL2959,Tyrosine-protein kinase ITK/TSK,24,18
-77,CHEMBL2964,Dual specificity mitogen-activated protein kinase kinase 2,30,20
-78,CHEMBL2971,Tyrosine-protein kinase JAK2,57,46
-79,CHEMBL2973,Rho-associated protein kinase 2,28,14
-80,CHEMBL299,Protein kinase C alpha type,19,11
-81,CHEMBL2996,Protein kinase C delta type,24,12
-82,CHEMBL2999,Serine/threonine-protein kinase PAK 3,15,9
-83,CHEMBL3009,Receptor tyrosine-protein kinase erbB-4,30,20
-84,CHEMBL301,Cyclin-dependent kinase 2,30,20
-85,CHEMBL3024,Serine/threonine-protein kinase PLK1,14,11
-86,CHEMBL3032,Serine/threonine-protein kinase N2,22,11
-87,CHEMBL3045,Protein kinase C beta type,12,6
-88,CHEMBL3055,Cyclin-dependent kinase 7,39,23
-89,CHEMBL308,Cyclin-dependent kinase 1,20,17
-90,CHEMBL3116,Cyclin-dependent kinase 9,26,16
-91,CHEMBL3123,Death-associated protein kinase 2,11,7
-92,CHEMBL3125,Ribosomal protein S6 kinase alpha-4,23,15
-93,CHEMBL3130,"Phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit delta isoform",35,26
-94,CHEMBL3142,DNA-dependent protein kinase catalytic subunit,13,5
-95,CHEMBL3145,"Phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit beta isoform",30,21
-96,CHEMBL3231,Rho-associated protein kinase 1,26,11
-97,CHEMBL3234,Tyrosine-protein kinase HCK,37,21
-98,CHEMBL3267,"Phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit gamma isoform",33,23
-99,CHEMBL3268,Phosphatidylinositol 4-kinase beta,8,5
-100,CHEMBL331,Cyclin-dependent kinase 4,26,15
-101,CHEMBL3357,Interleukin-1 receptor-associated kinase 1,32,20
-102,CHEMBL3384,Serine/threonine-protein kinase N1,27,13
-103,CHEMBL3385,Mitogen-activated protein kinase 3,8,4
-104,CHEMBL3476,Inhibitor of nuclear factor kappa-B kinase subunit alpha,12,8
-105,CHEMBL3529,Inhibitor of nuclear factor kappa-B kinase subunit epsilon,26,17
-106,CHEMBL3542,Serine/threonine-protein kinase NIM1,11,4
-107,CHEMBL3553,Non-receptor tyrosine-protein kinase TYK2,43,33
-108,CHEMBL3587,Dual specificity mitogen-activated protein kinase kinase 1,28,21
-109,CHEMBL3629,Casein kinase II subunit alpha,21,12
-110,CHEMBL3778,Interleukin-1 receptor-associated kinase 4,28,15
-111,CHEMBL3788,Serine/threonine-protein kinase PLK4,39,32
-112,CHEMBL3829,Calcium/calmodulin-dependent protein kinase type II subunit gamma,28,17
-113,CHEMBL3830,AP2-associated protein kinase 1,37,22
-114,CHEMBL3831,Serine/threonine-protein kinase MARK2,30,18
-115,CHEMBL3834,Cytoplasmic tyrosine-protein kinase BMX,19,14
-116,CHEMBL3835,Serine/threonine-protein kinase Nek2,15,6
-117,CHEMBL3836,LIM domain kinase 1,22,12
-118,CHEMBL3863,Serine/threonine-protein kinase D1,13,9
-119,CHEMBL3886,Mitogen-activated protein kinase kinase kinase 20,31,18
-120,CHEMBL3905,Tyrosine-protein kinase Lyn,47,32
-121,CHEMBL3906,Ribosomal protein S6 kinase alpha-2,21,11
-122,CHEMBL3920,Protein kinase C theta type,17,10
-123,CHEMBL3935,Aurora kinase C,23,14
-124,CHEMBL3938,Serine/threonine-protein kinase 16,25,15
-125,CHEMBL3956,Mitogen-activated protein kinase kinase kinase 1,17,4
-126,CHEMBL3961,Mitogen-activated protein kinase 11,21,17
-127,CHEMBL3980,Serine/threonine-protein kinase 17B,11,7
-128,CHEMBL3981,Serine/threonine-protein kinase 10,53,31
-129,CHEMBL3982,Tyrosine-protein kinase Fer,41,28
-130,CHEMBL3983,Dual specificity protein kinase TTK,18,11
-131,CHEMBL4004,"Phosphorylase b kinase gamma catalytic chain, skeletal muscle/heart isoform",13,8
-132,CHEMBL4005,"Phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit alpha isoform",35,23
-133,CHEMBL4014,Tyrosine-protein kinase ABL2,35,24
-134,CHEMBL4036,Cyclin-dependent kinase 5,27,18
-135,CHEMBL4040,Mitogen-activated protein kinase 1,12,7
-136,CHEMBL4045,5'-AMP-activated protein kinase catalytic subunit alpha-1,29,18
-137,CHEMBL4070,Casein kinase II subunit alpha',40,18
-138,CHEMBL4101,cAMP-dependent protein kinase catalytic subunit alpha,14,10
-139,CHEMBL4105885,AarF domain-containing protein kinase 1,14,10
-140,CHEMBL4121,Calcium/calmodulin-dependent protein kinase type II subunit beta,13,4
-141,CHEMBL4147,Calcium/calmodulin-dependent protein kinase type II subunit alpha,14,6
-142,CHEMBL4175,Megakaryocyte-associated tyrosine-protein kinase,8,2
-143,CHEMBL4179,Mitogen-activated protein kinase 9,33,22
-144,CHEMBL4202,STE20-like serine/threonine-protein kinase,53,31
-145,CHEMBL4203,Dual specificity protein kinase CLK4,36,28
-146,CHEMBL4204,MAP kinase-interacting serine/threonine-protein kinase 2,22,12
-147,CHEMBL4223,Tyrosine-protein kinase FRK,41,30
-148,CHEMBL4224,Dual specificity protein kinase CLK1,40,30
-149,CHEMBL4225,Dual specificity protein kinase CLK2,31,21
-150,CHEMBL4226,Dual specificity protein kinase CLK3,14,5
-151,CHEMBL4237,Ribosomal protein S6 kinase alpha-5,17,10
-152,CHEMBL4246,Tyrosine-protein kinase Tec,25,19
-153,CHEMBL4247,ALK tyrosine kinase receptor,33,26
-154,CHEMBL4273,cGMP-dependent protein kinase 1,8,3
-155,CHEMBL4282,RAC-alpha serine/threonine-protein kinase,8,6
-156,CHEMBL4309,Serine/threonine-protein kinase Nek6,8,4
-157,CHEMBL4311,Serine/threonine-protein kinase PAK 6,9,6
-158,CHEMBL4312,Serine/threonine-protein kinase 36,9,5
-159,CHEMBL4355,Cyclin-G-associated kinase,51,34
-160,CHEMBL4367,Tyrosine-protein kinase TXK,17,14
-161,CHEMBL4375,SRSF protein kinase 1,17,7
-162,CHEMBL4376,Dual specificity tyrosine-phosphorylation-regulated kinase 2,18,9
-163,CHEMBL4442,Cyclin-dependent kinase 3,16,8
-164,CHEMBL4454,Tyrosine-protein kinase Fgr,27,21
-165,CHEMBL4482,Serine/threonine-protein kinase PAK 4,22,11
-166,CHEMBL4487,Serine/threonine-protein kinase PAK 2,8,5
-167,CHEMBL4501,Ribosomal protein S6 kinase beta-1,23,16
-168,CHEMBL4516,Serine/threonine-protein kinase MRCK alpha,9,3
-169,CHEMBL4522,BMP-2-inducible protein kinase,38,23
-170,CHEMBL4523,Serine/threonine-protein kinase pim-2,10,6
-171,CHEMBL4525,Serine/threonine-protein kinase 17A,20,14
-172,CHEMBL4527,TRAF2 and NCK-interacting protein kinase,27,16
-173,CHEMBL4574,Serine/threonine-protein kinase BRSK2,10,3
-174,CHEMBL4576,Homeodomain-interacting protein kinase 2,20,13
-175,CHEMBL4577,Homeodomain-interacting protein kinase 3,18,8
-176,CHEMBL4578,Maternal embryonic leucine zipper kinase,28,17
-177,CHEMBL4597,Cyclin-dependent kinase 16,34,18
-178,CHEMBL4598,Serine/threonine-protein kinase 4,27,17
-179,CHEMBL4599,Activated CDC42 kinase 1,33,23
-180,CHEMBL4600,Serine/threonine-protein kinase PAK 1,11,5
-181,CHEMBL4601,Protein-tyrosine kinase 6,27,18
-182,CHEMBL4627,Myosin light chain kinase,19,13
-183,CHEMBL4630,Serine/threonine-protein kinase Chk1,27,17
-184,CHEMBL4674,Mitogen-activated protein kinase 12,9,5
-185,CHEMBL4708,Serine/threonine-protein kinase 3,32,19
-186,CHEMBL4718,MAP kinase-interacting serine/threonine-protein kinase 1,14,7
-187,CHEMBL4722,Aurora kinase A,35,29
-188,CHEMBL4816,RAC-gamma serine/threonine-protein kinase,9,5
-189,CHEMBL4849,Serine/threonine-protein kinase Nek7,9,3
-190,CHEMBL4852,Mitogen-activated protein kinase kinase kinase kinase 5,43,27
-191,CHEMBL4853,Mitogen-activated protein kinase kinase kinase 4,16,4
-192,CHEMBL4895,Tyrosine-protein kinase receptor UFO,27,23
-193,CHEMBL4897,Serine/threonine-protein kinase PLK3,11,4
-194,CHEMBL4900,Serine/threonine-protein kinase D2,38,16
-195,CHEMBL4924,Ribosomal protein S6 kinase alpha-6,28,15
-196,CHEMBL4937,Casein kinase I isoform epsilon,18,11
-197,CHEMBL4948,Dual specificity mitogen-activated protein kinase kinase 5,44,24
-198,CHEMBL5014,Receptor-interacting serine/threonine-protein kinase 2,33,20
-199,CHEMBL5044,Serine/threonine-protein kinase Nek5,8,2
-200,CHEMBL5047,Serine/threonine-protein kinase ULK3,23,19
-201,CHEMBL5052,Serine/threonine-protein kinase MRCK beta,9,5
-202,CHEMBL5073,Calcium/calmodulin-dependent protein kinase type 1D,15,8
-203,CHEMBL5081,Interleukin-1 receptor-associated kinase 3,23,16
-204,CHEMBL5082,Serine/threonine-protein kinase 24,14,11
-205,CHEMBL5084,Casein kinase I isoform gamma-3,11,4
-206,CHEMBL5095,Wee1-like protein kinase 2,9,4
-207,CHEMBL5145,Serine/threonine-protein kinase B-raf,24,15
-208,CHEMBL5198,Mitogen-activated protein kinase 15,18,13
-209,CHEMBL5251,Tyrosine-protein kinase BTK,50,36
-210,CHEMBL5256,Calcium/calmodulin-dependent protein kinase kinase 1,13,9
-211,CHEMBL5257,Serine/threonine-protein kinase Nek9,17,8
-212,CHEMBL5258,Calcium/calmodulin-dependent protein kinase type 1G,9,6
-213,CHEMBL5260,Serine/threonine-protein kinase TNNI3K,13,7
-214,CHEMBL5261,Serine/threonine-protein kinase TAO1,35,16
-215,CHEMBL5274,Tyrosine-protein kinase receptor Tie-1,20,11
-216,CHEMBL5284,Calcium/calmodulin-dependent protein kinase kinase 2,32,12
-217,CHEMBL5314,Tyrosine-protein kinase receptor TYRO3,17,12
-218,CHEMBL5316,Cyclin-dependent kinase 18,11,5
-219,CHEMBL5320,Myotonin-protein kinase,11,6
-220,CHEMBL5330,Mitogen-activated protein kinase kinase kinase kinase 2,37,20
-221,CHEMBL5331,Tyrosine-protein kinase Mer,29,18
-222,CHEMBL5332,Mitogen-activated protein kinase 7,15,6
-223,CHEMBL5334,Non-receptor tyrosine-protein kinase TNK1,32,22
-224,CHEMBL5358,eIF-2-alpha kinase GCN2,14,12
-225,CHEMBL5364,Serine/threonine-protein kinase NLK,11,9
-226,CHEMBL5388,Serine/threonine-protein kinase tousled-like 1,9,6
-227,CHEMBL5404,Serine/threonine-protein kinase tousled-like 2,10,5
-228,CHEMBL5407,Serine/threonine-protein kinase pim-3,11,5
-229,CHEMBL5408,Serine/threonine-protein kinase TBK1,30,22
-230,CHEMBL5415,SRSF protein kinase 3,13,8
-231,CHEMBL5426,Myosin light chain kinase family member 4,10,9
-232,CHEMBL5427,Homeodomain-interacting protein kinase 1,15,11
-233,CHEMBL5432,Mitogen-activated protein kinase kinase kinase kinase 3,29,18
-234,CHEMBL5435,Serine/threonine-protein kinase ULK2,13,11
-235,CHEMBL5455,Tyrosine-protein kinase Fes/Fps,20,15
-236,CHEMBL5464,Receptor-interacting serine/threonine-protein kinase 1,13,9
-237,CHEMBL5469,Protein-tyrosine kinase 2-beta,34,27
-238,CHEMBL5491,Wee1-like protein kinase,19,7
-239,CHEMBL5518,Misshapen-like kinase 1,27,15
-240,CHEMBL5543,Dual specificity tyrosine-phosphorylation-regulated kinase 1B,19,13
-241,CHEMBL5547,Ankyrin repeat and protein kinase domain-containing protein 1,13,9
-242,CHEMBL5552,Serine/threonine-protein kinase 25,14,6
-243,CHEMBL5554,Phosphatidylinositol 4-phosphate 3-kinase C2 domain-containing subunit beta,8,5
-244,CHEMBL5568,Proto-oncogene tyrosine-protein kinase ROS,22,20
-245,CHEMBL5579,Citron Rho-interacting kinase,26,12
-246,CHEMBL5600,MAP/microtubule affinity-regulating kinase 3,27,17
-247,CHEMBL5606,Serine/threonine-protein kinase STK11,15,11
-248,CHEMBL5607,Rhodopsin kinase GRK1,9,6
-249,CHEMBL5627,Leukocyte tyrosine kinase receptor,26,17
-250,CHEMBL5650,Serine/threonine-protein kinase BRSK1,12,4
-251,CHEMBL5651,Serine/threonine-protein kinase 35,13,9
-252,CHEMBL5659,Serine/threonine-protein kinase RIO3,13,7
-253,CHEMBL5667,Phosphatidylinositol 5-phosphate 4-kinase type-2 beta,11,8
-254,CHEMBL5668,SRSF protein kinase 2,8,7
-255,CHEMBL5679,Serine/threonine-protein kinase Nek3,13,7
-256,CHEMBL5683,Serine/threonine-protein kinase DCLK1,8,4
-257,CHEMBL5684,"Muscle, skeletal receptor tyrosine-protein kinase",13,11
-258,CHEMBL5698,NUAK family SNF1-like kinase 2,19,16
-259,CHEMBL5699,Serine/threonine-protein kinase SIK2,34,28
-260,CHEMBL5701,Serine/threonine-protein kinase TAO3,30,13
-261,CHEMBL5703,Tyrosine-protein kinase Srms,12,7
-262,CHEMBL5719,Cyclin-dependent kinase 8,12,8
-263,CHEMBL5728,Cyclin-dependent kinase-like 2,14,5
-264,CHEMBL5749,Mitogen-activated protein kinase kinase kinase kinase 1,30,19
-265,CHEMBL5754,MAP/microtubule affinity-regulating kinase 4,15,12
-266,CHEMBL5776,Mitogen-activated protein kinase kinase kinase 7,20,13
-267,CHEMBL5784,NUAK family SNF1-like kinase 1,13,10
-268,CHEMBL5785,"Interferon-induced, double-stranded RNA-activated protein kinase",14,5
-269,CHEMBL5790,Cyclin-dependent kinase 17,23,16
-270,CHEMBL5838,Receptor tyrosine-protein kinase erbB-3,8,5
-271,CHEMBL5856,Cyclin-dependent kinase 15,10,5
-272,CHEMBL5861,G protein-coupled receptor kinase 4,13,9
-273,CHEMBL5907,Serine/threonine-protein kinase LATS2,12,5
-274,CHEMBL5914,Mitogen-activated protein kinase kinase kinase 2,21,15
-275,CHEMBL5932,LIM domain kinase 2,14,1
-276,CHEMBL5938,Serine/threonine-protein kinase PLK2,10,7
-277,CHEMBL5940,Serine/threonine-protein kinase MARK1,11,8
-278,CHEMBL5941,Serine/threonine-protein kinase 26,19,10
-279,CHEMBL5969,Phosphatidylinositol 4-phosphate 5-kinase type-1 alpha,13,7
-280,CHEMBL5970,Mitogen-activated protein kinase kinase kinase 3,17,13
-281,CHEMBL5975,Serine/threonine-protein kinase RIO1,14,8
-282,CHEMBL6000,Serine/threonine-protein kinase RIO2,12,6
-283,CHEMBL6002,Cyclin-dependent kinase 19,10,6
-284,CHEMBL6003,Testis-specific serine/threonine-protein kinase 1,11,5
-285,CHEMBL6005,Serine/threonine-protein kinase 33,17,10
-286,CHEMBL6006,Serine/threonine-protein kinase ULK1,17,12
-287,CHEMBL6029,Eukaryotic translation initiation factor 2-alpha kinase 1,12,6
-288,CHEMBL6082,Serine/threonine-protein kinase SIK1,14,9
-289,CHEMBL6083,Receptor-interacting serine/threonine-protein kinase 4,10,7
-290,CHEMBL6123,Serine/threonine-protein kinase DCLK3,11,6
-291,CHEMBL6149,Serine/threonine-protein kinase SIK3,17,9
-292,CHEMBL6150,Serine/threonine-protein kinase 32A,8,1
-293,CHEMBL6162,Cyclin-dependent kinase 14,12,8
-294,CHEMBL6166,Mitogen-activated protein kinase kinase kinase kinase 4,35,23
-295,CHEMBL6167,Serine/threonine-protein kinase LATS1,22,10
-296,CHEMBL6186,Serine/threonine-protein kinase Sgk3,11,7
-297,CHEMBL6191,Mitogen-activated protein kinase kinase kinase 19,24,19
+0,CHEMBL1075102,Phosphatidylinositol 4-phosphate 3-kinase C2 domain-containing subunit alpha,19,9
+1,CHEMBL1075104,Leucine-rich repeat serine/threonine-protein kinase 2,1672,1479
+2,CHEMBL1075115,Dual specificity tyrosine-phosphorylation-regulated kinase 4,91,34
+3,CHEMBL1075133,Rhodopsin kinase GRK7,30,15
+4,CHEMBL1075152,Glucokinase regulatory protein,86,63
+5,CHEMBL1075155,Serine/threonine-protein kinase 38,12,9
+6,CHEMBL1075163,Serine/threonine-protein kinase haspin,31,25
+7,CHEMBL1075165,Phosphatidylinositol 3-kinase catalytic subunit type 3,63,42
+8,CHEMBL1075166,G protein-coupled receptor kinase 3,32,32
+9,CHEMBL1075167,Homeodomain-interacting protein kinase 4,293,167
+10,CHEMBL1075173,Serine/threonine-protein kinase WNK1,12,10
+11,CHEMBL1075181,Pyridoxal kinase,9,2
+12,CHEMBL1075189,Pyruvate kinase PKM,33,1
+13,CHEMBL1075195,Serine/threonine-protein kinase TAO2,42,19
+14,CHEMBL1163101,Serine/threonine-protein kinase/endoribonuclease IRE1,307,205
+15,CHEMBL1163104,Serine/threonine-protein kinase OSR1,13,5
+16,CHEMBL1163106,Serine/threonine-protein kinase MAK,9,6
+17,CHEMBL1163108,STE20/SPS1-related proline-alanine-rich protein kinase,13,8
+18,CHEMBL1163112,Cyclin-dependent kinase-like 5,18,10
+19,CHEMBL1163117,Cyclin-dependent kinase-like 3,9,4
+20,CHEMBL1163120,Phosphatidylinositol 3-kinase C2 domain-containing subunit gamma,35,28
+21,CHEMBL1163123,Mitogen-activated protein kinase kinase kinase 6,14,5
+22,CHEMBL1163124,Mitogen-activated protein kinase kinase kinase 13,25,22
+23,CHEMBL1163126,Serine/threonine-protein kinase ICK,32,23
+24,CHEMBL1163127,Mitogen-activated protein kinase kinase kinase 15,9,3
+25,CHEMBL1163128,Microtubule-associated serine/threonine-protein kinase 1,14,10
+26,CHEMBL1163129,Serine/threonine-protein kinase SBK1,18,11
+27,CHEMBL1169596,Serine/threonine-protein kinase A-Raf,25,23
+28,CHEMBL1275212,Ketohexokinase,218,123
+29,CHEMBL1293257,Galactokinase,98,5
+30,CHEMBL1649059,Serine/threonine-protein kinase VRK2,9,5
+31,CHEMBL1741200,Hexokinase HKDC1,216,0
+32,CHEMBL1770034,Phosphatidylinositol 5-phosphate 4-kinase type-2 gamma,106,20
+33,CHEMBL1772932,Mitotic checkpoint serine/threonine-protein kinase BUB1,19,15
+34,CHEMBL1795165,Hormonally up-regulated neu tumor-associated kinase,18,10
+35,CHEMBL1795192,Cyclin-dependent kinase 13,27,18
+36,CHEMBL1795194,Phosphatidylinositol 5-phosphate 4-kinase type-2 alpha,10,3
+37,CHEMBL1795195,Serine/threonine-protein kinase SMG1,19,16
+38,CHEMBL1795198,STE20-related kinase adapter protein alpha,8,5
+39,CHEMBL1795199,Receptor-interacting serine/threonine-protein kinase 3,59,27
+40,CHEMBL1824,Receptor tyrosine-protein kinase erbB-2,1003,703
+41,CHEMBL1841,Tyrosine-protein kinase Fyn,140,80
+42,CHEMBL1862,Tyrosine-protein kinase ABL1,657,437
+43,CHEMBL1906,RAF proto-oncogene serine/threonine-protein kinase,231,159
+44,CHEMBL1908382,Serine/threonine-protein kinase PRP4 homolog,8,6
+45,CHEMBL1908386,Dual serine/threonine and tyrosine protein kinase,13,8
+46,CHEMBL1908389,Mitogen-activated protein kinase kinase kinase 12,11,8
+47,CHEMBL1974,Receptor-type tyrosine-protein kinase FLT3,439,335
+48,CHEMBL1991,Inhibitor of nuclear factor kappa-B kinase subunit beta,485,324
+49,CHEMBL2041,Proto-oncogene tyrosine-protein kinase receptor Ret,172,108
+50,CHEMBL2073,Tyrosine-protein kinase Yes,81,66
+51,CHEMBL2109,Dual specificity mitogen-activated protein kinase kinase 3,14,4
+52,CHEMBL2116,5'-AMP-activated protein kinase catalytic subunit alpha-2,13,9
+53,CHEMBL2147,Serine/threonine-protein kinase pim-1,220,160
+54,CHEMBL2148,Tyrosine-protein kinase JAK3,368,285
+55,CHEMBL2171,Dual specificity mitogen-activated protein kinase kinase 6,20,6
+56,CHEMBL2185,Aurora kinase B,1132,748
+57,CHEMBL2208,MAP kinase-activated protein kinase 2,622,283
+58,CHEMBL2250,Tyrosine-protein kinase Blk,253,220
+59,CHEMBL2276,Mitogen-activated protein kinase 8,830,498
+60,CHEMBL2292,Dual specificity tyrosine-phosphorylation-regulated kinase 1A,596,339
+61,CHEMBL2343,Serine/threonine-protein kinase Sgk1,22,12
+62,CHEMBL2345,Ribosomal protein S6 kinase alpha-3,557,245
+63,CHEMBL2349,"Phosphorylase b kinase gamma catalytic chain, liver/testis isoform",145,59
+64,CHEMBL2393,5'-AMP-activated protein kinase subunit gamma-1,14,6
+65,CHEMBL2426,Casein kinase I isoform gamma-1,24,9
+66,CHEMBL2428,"Myosin light chain kinase, smooth muscle",53,28
+67,CHEMBL2431,RAC-beta serine/threonine-protein kinase,283,232
+68,CHEMBL2453,5'-AMP-activated protein kinase subunit gamma-2,13,7
+69,CHEMBL2468,Death-associated protein kinase 3,26,16
+70,CHEMBL2493,Calcium/calmodulin-dependent protein kinase type 1,12,4
+71,CHEMBL2494,Calcium/calmodulin-dependent protein kinase type IV,9,5
+72,CHEMBL2508,Cyclin-dependent kinase 6,24,12
+73,CHEMBL2527,Serine/threonine-protein kinase Chk2,171,114
+74,CHEMBL2534,3-phosphoinositide-dependent protein kinase 1,119,90
+75,CHEMBL2543,Casein kinase I isoform gamma-2,16,8
+76,CHEMBL2553,Ribosomal protein S6 kinase alpha-1,65,33
+77,CHEMBL2558,Death-associated protein kinase 1,12,9
+78,CHEMBL258,Tyrosine-protein kinase Lck,1094,781
+79,CHEMBL2595,Serine/threonine-protein kinase D3,40,20
+80,CHEMBL2598,Protein kinase C iota type,8,1
+81,CHEMBL2599,Tyrosine-protein kinase SYK,279,183
+82,CHEMBL260,Mitogen-activated protein kinase 14,1658,1398
+83,CHEMBL262,Glycogen synthase kinase-3 beta,923,618
+84,CHEMBL2634,Tyrosine-protein kinase CSK,72,22
+85,CHEMBL2637,Mitogen-activated protein kinase 10,233,152
+86,CHEMBL267,Proto-oncogene tyrosine-protein kinase Src,1644,975
+87,CHEMBL2695,Focal adhesion kinase 1,172,114
+88,CHEMBL2708,Mitogen-activated protein kinase kinase kinase 11,68,48
+89,CHEMBL2777,"Myosin light chain kinase 2, skeletal/cardiac muscle",15,10
+90,CHEMBL2793,Casein kinase I isoform alpha,26,8
+91,CHEMBL2801,Calcium/calmodulin-dependent protein kinase type II subunit delta,99,62
+92,CHEMBL2803,Tyrosine-protein kinase ZAP-70,186,78
+93,CHEMBL2828,Casein kinase I isoform delta,47,28
+94,CHEMBL2835,Tyrosine-protein kinase JAK1,52,38
+95,CHEMBL2842,Serine/threonine-protein kinase mTOR,271,223
+96,CHEMBL2850,Glycogen synthase kinase-3 alpha,142,104
+97,CHEMBL2872,Mitogen-activated protein kinase kinase kinase 9,58,41
+98,CHEMBL2873,Mitogen-activated protein kinase kinase kinase 10,27,16
+99,CHEMBL2883,"Thymidine kinase, cytosolic",60,10
+100,CHEMBL2897,Dual specificity mitogen-activated protein kinase kinase 4,12,6
+101,CHEMBL2911,"Phosphoenolpyruvate carboxykinase, cytosolic [GTP]",21,11
+102,CHEMBL2918,cAMP-dependent protein kinase catalytic subunit beta,11,8
+103,CHEMBL2938,Protein kinase C gamma type,165,103
+104,CHEMBL2959,Tyrosine-protein kinase ITK/TSK,213,160
+105,CHEMBL2964,Dual specificity mitogen-activated protein kinase kinase 2,32,22
+106,CHEMBL2971,Tyrosine-protein kinase JAK2,129,99
+107,CHEMBL2973,Rho-associated protein kinase 2,57,34
+108,CHEMBL299,Protein kinase C alpha type,593,368
+109,CHEMBL2996,Protein kinase C delta type,232,162
+110,CHEMBL2999,Serine/threonine-protein kinase PAK 3,16,10
+111,CHEMBL3009,Receptor tyrosine-protein kinase erbB-4,58,46
+112,CHEMBL301,Cyclin-dependent kinase 2,646,441
+113,CHEMBL3024,Serine/threonine-protein kinase PLK1,87,59
+114,CHEMBL3032,Serine/threonine-protein kinase N2,23,12
+115,CHEMBL3045,Protein kinase C beta type,256,170
+116,CHEMBL3055,Cyclin-dependent kinase 7,59,35
+117,CHEMBL308,Cyclin-dependent kinase 1,528,342
+118,CHEMBL3094,MAP kinase-activated protein kinase 5,13,6
+119,CHEMBL3116,Cyclin-dependent kinase 9,26,16
+120,CHEMBL3123,Death-associated protein kinase 2,11,7
+121,CHEMBL3125,Ribosomal protein S6 kinase alpha-4,23,15
+122,CHEMBL3130,"Phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit delta isoform",35,26
+123,CHEMBL3142,DNA-dependent protein kinase catalytic subunit,13,5
+124,CHEMBL3145,"Phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit beta isoform",30,21
+125,CHEMBL3231,Rho-associated protein kinase 1,26,11
+126,CHEMBL3234,Tyrosine-protein kinase HCK,37,21
+127,CHEMBL3267,"Phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit gamma isoform",33,23
+128,CHEMBL3268,Phosphatidylinositol 4-kinase beta,8,5
+129,CHEMBL331,Cyclin-dependent kinase 4,26,15
+130,CHEMBL3357,Interleukin-1 receptor-associated kinase 1,32,20
+131,CHEMBL3384,Serine/threonine-protein kinase N1,27,13
+132,CHEMBL3385,Mitogen-activated protein kinase 3,8,4
+133,CHEMBL3407328,Pantothenate kinase 3,17,6
+134,CHEMBL3421524,"6-phosphofructo-2-kinase/fructose-2,6-bisphosphatase 1",33,4
+135,CHEMBL3421525,"6-phosphofructo-2-kinase/fructose-2,6-bisphosphatase 2",30,11
+136,CHEMBL3438,Protein kinase C zeta type,196,44
+137,CHEMBL3476,Inhibitor of nuclear factor kappa-B kinase subunit alpha,355,149
+138,CHEMBL3529,Inhibitor of nuclear factor kappa-B kinase subunit epsilon,363,245
+139,CHEMBL3530,Dual specificity mitogen-activated protein kinase kinase 7,24,22
+140,CHEMBL3542,Serine/threonine-protein kinase NIM1,14,5
+141,CHEMBL3553,Non-receptor tyrosine-protein kinase TYK2,1095,927
+142,CHEMBL3559692,Cyclin-dependent kinase 12,13,8
+143,CHEMBL3582,Protein kinase C epsilon type,384,285
+144,CHEMBL3587,Dual specificity mitogen-activated protein kinase kinase 1,812,619
+145,CHEMBL3589,Adenosine kinase,410,301
+146,CHEMBL3616,Protein kinase C eta type,206,189
+147,CHEMBL3629,Casein kinase II subunit alpha,344,188
+148,CHEMBL3667,Phosphatidylinositol 4-kinase alpha,26,24
+149,CHEMBL3778,Interleukin-1 receptor-associated kinase 4,488,271
+150,CHEMBL3788,Serine/threonine-protein kinase PLK4,430,293
+151,CHEMBL3797,Serine-protein kinase ATM,31,12
+152,CHEMBL3820,Hexokinase-4,94,88
+153,CHEMBL3829,Calcium/calmodulin-dependent protein kinase type II subunit gamma,224,77
+154,CHEMBL3830,AP2-associated protein kinase 1,56,33
+155,CHEMBL3831,Serine/threonine-protein kinase MARK2,280,114
+156,CHEMBL3834,Cytoplasmic tyrosine-protein kinase BMX,46,30
+157,CHEMBL3835,Serine/threonine-protein kinase Nek2,296,123
+158,CHEMBL3836,LIM domain kinase 1,503,235
+159,CHEMBL3847,5'-AMP-activated protein kinase subunit beta-1,10,5
+160,CHEMBL3863,Serine/threonine-protein kinase D1,116,96
+161,CHEMBL3886,Mitogen-activated protein kinase kinase kinase 20,209,64
+162,CHEMBL3905,Tyrosine-protein kinase Lyn,423,319
+163,CHEMBL3906,Ribosomal protein S6 kinase alpha-2,56,35
+164,CHEMBL3920,Protein kinase C theta type,631,515
+165,CHEMBL3935,Aurora kinase C,71,52
+166,CHEMBL3938,Serine/threonine-protein kinase 16,39,25
+167,CHEMBL3956,Mitogen-activated protein kinase kinase kinase 1,23,7
+168,CHEMBL3961,Mitogen-activated protein kinase 11,120,80
+169,CHEMBL3980,Serine/threonine-protein kinase 17B,23,10
+170,CHEMBL3981,Serine/threonine-protein kinase 10,75,44
+171,CHEMBL3982,Tyrosine-protein kinase Fer,167,135
+172,CHEMBL3983,Dual specificity protein kinase TTK,93,71
+173,CHEMBL3984,Membrane-associated tyrosine- and threonine-specific cdc2-inhibitory kinase,9,6
+174,CHEMBL4004,"Phosphorylase b kinase gamma catalytic chain, skeletal muscle/heart isoform",24,12
+175,CHEMBL4005,"Phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit alpha isoform",1730,1214
+176,CHEMBL4014,Tyrosine-protein kinase ABL2,64,45
+177,CHEMBL4036,Cyclin-dependent kinase 5,519,279
+178,CHEMBL4040,Mitogen-activated protein kinase 1,314,144
+179,CHEMBL4045,5'-AMP-activated protein kinase catalytic subunit alpha-1,311,166
+180,CHEMBL4070,Casein kinase II subunit alpha',90,41
+181,CHEMBL4101,cAMP-dependent protein kinase catalytic subunit alpha,461,286
+182,CHEMBL4105885,AarF domain-containing protein kinase 1,14,10
+183,CHEMBL4121,Calcium/calmodulin-dependent protein kinase type II subunit beta,19,8
+184,CHEMBL4147,Calcium/calmodulin-dependent protein kinase type II subunit alpha,110,35
+185,CHEMBL4175,Megakaryocyte-associated tyrosine-protein kinase,52,30
+186,CHEMBL4179,Mitogen-activated protein kinase 9,667,398
+187,CHEMBL4202,STE20-like serine/threonine-protein kinase,78,48
+188,CHEMBL4203,Dual specificity protein kinase CLK4,113,90
+189,CHEMBL4204,MAP kinase-interacting serine/threonine-protein kinase 2,156,83
+190,CHEMBL4223,Tyrosine-protein kinase FRK,235,179
+191,CHEMBL4224,Dual specificity protein kinase CLK1,121,88
+192,CHEMBL4225,Dual specificity protein kinase CLK2,504,267
+193,CHEMBL4226,Dual specificity protein kinase CLK3,39,12
+194,CHEMBL4237,Ribosomal protein S6 kinase alpha-5,201,143
+195,CHEMBL4246,Tyrosine-protein kinase Tec,34,22
+196,CHEMBL4247,ALK tyrosine kinase receptor,499,296
+197,CHEMBL4273,cGMP-dependent protein kinase 1,131,103
+198,CHEMBL4282,RAC-alpha serine/threonine-protein kinase,1013,777
+199,CHEMBL4296242,Connector enhancer of kinase suppressor of ras 1,10,0
+200,CHEMBL4309,Serine/threonine-protein kinase Nek6,22,8
+201,CHEMBL4311,Serine/threonine-protein kinase PAK 6,23,14
+202,CHEMBL4312,Serine/threonine-protein kinase 36,23,7
+203,CHEMBL4355,Cyclin-G-associated kinase,163,126
+204,CHEMBL4367,Tyrosine-protein kinase TXK,98,83
+205,CHEMBL4375,SRSF protein kinase 1,215,58
+206,CHEMBL4376,Dual specificity tyrosine-phosphorylation-regulated kinase 2,192,108
+207,CHEMBL4388,Thymidylate kinase,10,0
+208,CHEMBL4394,Sphingosine kinase 1,308,147
+209,CHEMBL4442,Cyclin-dependent kinase 3,36,22
+210,CHEMBL4454,Tyrosine-protein kinase Fgr,91,62
+211,CHEMBL4482,Serine/threonine-protein kinase PAK 4,494,318
+212,CHEMBL4487,Serine/threonine-protein kinase PAK 2,35,22
+213,CHEMBL4501,Ribosomal protein S6 kinase beta-1,1661,1357
+214,CHEMBL4516,Serine/threonine-protein kinase MRCK alpha,234,86
+215,CHEMBL4522,BMP-2-inducible protein kinase,54,32
+216,CHEMBL4523,Serine/threonine-protein kinase pim-2,1601,1415
+217,CHEMBL4524,Serine/threonine-protein kinase PAK 5,21,15
+218,CHEMBL4525,Serine/threonine-protein kinase 17A,298,214
+219,CHEMBL4527,TRAF2 and NCK-interacting protein kinase,152,126
+220,CHEMBL4574,Serine/threonine-protein kinase BRSK2,19,8
+221,CHEMBL4575,Dual specificity tyrosine-phosphorylation-regulated kinase 3,224,113
+222,CHEMBL4576,Homeodomain-interacting protein kinase 2,302,223
+223,CHEMBL4577,Homeodomain-interacting protein kinase 3,34,19
+224,CHEMBL4578,Maternal embryonic leucine zipper kinase,907,839
+225,CHEMBL4580,"Thymidine kinase 2, mitochondrial",43,15
+226,CHEMBL4597,Cyclin-dependent kinase 16,49,26
+227,CHEMBL4598,Serine/threonine-protein kinase 4,40,25
+228,CHEMBL4599,Activated CDC42 kinase 1,530,326
+229,CHEMBL4600,Serine/threonine-protein kinase PAK 1,113,26
+230,CHEMBL4601,Protein-tyrosine kinase 6,143,115
+231,CHEMBL4627,Myosin light chain kinase,27,19
+232,CHEMBL4630,Serine/threonine-protein kinase Chk1,1421,1065
+233,CHEMBL4670,MAP kinase-activated protein kinase 3,33,12
+234,CHEMBL4674,Mitogen-activated protein kinase 12,19,7
+235,CHEMBL4708,Serine/threonine-protein kinase 3,367,206
+236,CHEMBL4718,MAP kinase-interacting serine/threonine-protein kinase 1,52,25
+237,CHEMBL4722,Aurora kinase A,1323,946
+238,CHEMBL4766,"[Pyruvate dehydrogenase (acetyl-transferring)] kinase isozyme 1, mitochondrial",17,5
+239,CHEMBL4816,RAC-gamma serine/threonine-protein kinase,258,118
+240,CHEMBL4849,Serine/threonine-protein kinase Nek7,13,3
+241,CHEMBL4851,Serine/threonine-protein kinase 38-like,10,5
+242,CHEMBL4852,Mitogen-activated protein kinase kinase kinase kinase 5,61,39
+243,CHEMBL4853,Mitogen-activated protein kinase kinase kinase 4,25,6
+244,CHEMBL4895,Tyrosine-protein kinase receptor UFO,213,172
+245,CHEMBL4896,Lymphokine-activated killer T-cell-originated protein kinase,111,24
+246,CHEMBL4897,Serine/threonine-protein kinase PLK3,314,163
+247,CHEMBL4899,Mitogen-activated protein kinase kinase kinase 8,203,135
+248,CHEMBL4900,Serine/threonine-protein kinase D2,413,173
+249,CHEMBL4924,Ribosomal protein S6 kinase alpha-6,53,27
+250,CHEMBL4937,Casein kinase I isoform epsilon,410,364
+251,CHEMBL4948,Dual specificity mitogen-activated protein kinase kinase 5,91,50
+252,CHEMBL5014,Receptor-interacting serine/threonine-protein kinase 2,149,117
+253,CHEMBL5021,Cyclin-dependent kinase inhibitor 1,11,2
+254,CHEMBL5024,Serine/threonine-protein kinase ATR,201,138
+255,CHEMBL5026,Eukaryotic elongation factor 2 kinase,83,27
+256,CHEMBL5044,Serine/threonine-protein kinase Nek5,15,6
+257,CHEMBL5047,Serine/threonine-protein kinase ULK3,47,33
+258,CHEMBL5052,Serine/threonine-protein kinase MRCK beta,20,10
+259,CHEMBL5073,Calcium/calmodulin-dependent protein kinase type 1D,119,49
+260,CHEMBL5081,Interleukin-1 receptor-associated kinase 3,48,32
+261,CHEMBL5082,Serine/threonine-protein kinase 24,26,19
+262,CHEMBL5084,Casein kinase I isoform gamma-3,166,65
+263,CHEMBL5095,Wee1-like protein kinase 2,16,10
+264,CHEMBL5116,Uncharacterized serine/threonine-protein kinase SBK3,13,7
+265,CHEMBL5121,Mitogen-activated protein kinase 6,12,3
+266,CHEMBL5145,Serine/threonine-protein kinase B-raf,1476,1118
+267,CHEMBL5198,Mitogen-activated protein kinase 15,30,23
+268,CHEMBL5251,Tyrosine-protein kinase BTK,280,190
+269,CHEMBL5256,Calcium/calmodulin-dependent protein kinase kinase 1,26,16
+270,CHEMBL5257,Serine/threonine-protein kinase Nek9,19,9
+271,CHEMBL5258,Calcium/calmodulin-dependent protein kinase type 1G,17,8
+272,CHEMBL5260,Serine/threonine-protein kinase TNNI3K,25,13
+273,CHEMBL5261,Serine/threonine-protein kinase TAO1,386,133
+274,CHEMBL5274,Tyrosine-protein kinase receptor Tie-1,35,22
+275,CHEMBL5284,Calcium/calmodulin-dependent protein kinase kinase 2,57,29
+276,CHEMBL5285,Mitogen-activated protein kinase kinase kinase 5,62,37
+277,CHEMBL5314,Tyrosine-protein kinase receptor TYRO3,390,220
+278,CHEMBL5316,Cyclin-dependent kinase 18,19,9
+279,CHEMBL5320,Myotonin-protein kinase,24,11
+280,CHEMBL5330,Mitogen-activated protein kinase kinase kinase kinase 2,489,261
+281,CHEMBL5331,Tyrosine-protein kinase Mer,177,132
+282,CHEMBL5332,Mitogen-activated protein kinase 7,45,26
+283,CHEMBL5334,Non-receptor tyrosine-protein kinase TNK1,44,31
+284,CHEMBL5358,eIF-2-alpha kinase GCN2,28,16
+285,CHEMBL5364,Serine/threonine-protein kinase NLK,36,32
+286,CHEMBL5388,Serine/threonine-protein kinase tousled-like 1,13,7
+287,CHEMBL5404,Serine/threonine-protein kinase tousled-like 2,12,7
+288,CHEMBL5407,Serine/threonine-protein kinase pim-3,1212,1028
+289,CHEMBL5408,Serine/threonine-protein kinase TBK1,394,294
+290,CHEMBL5415,SRSF protein kinase 3,24,11
+291,CHEMBL5416,Cyclin-dependent kinase 11A,12,8
+292,CHEMBL5426,Myosin light chain kinase family member 4,19,15
+293,CHEMBL5427,Homeodomain-interacting protein kinase 1,42,19
+294,CHEMBL5432,Mitogen-activated protein kinase kinase kinase kinase 3,42,29
+295,CHEMBL5435,Serine/threonine-protein kinase ULK2,28,21
+296,CHEMBL5443,Cell division cycle 7-related protein kinase,572,534
+297,CHEMBL5455,Tyrosine-protein kinase Fes/Fps,96,69
+298,CHEMBL5464,Receptor-interacting serine/threonine-protein kinase 1,67,55
+299,CHEMBL5469,Protein-tyrosine kinase 2-beta,295,144
+300,CHEMBL5491,Wee1-like protein kinase,287,226
+301,CHEMBL5518,Misshapen-like kinase 1,361,179
+302,CHEMBL5519,Serine/threonine-protein kinase DCLK2,13,8
+303,CHEMBL5520,Casein kinase I isoform alpha-like,13,3
+304,CHEMBL5543,Dual specificity tyrosine-phosphorylation-regulated kinase 1B,420,263
+305,CHEMBL5547,Ankyrin repeat and protein kinase domain-containing protein 1,22,12
+306,CHEMBL5550,"Atypical kinase COQ8A, mitochondrial",14,5
+307,CHEMBL5552,Serine/threonine-protein kinase 25,23,9
+308,CHEMBL5554,Phosphatidylinositol 4-phosphate 3-kinase C2 domain-containing subunit beta,68,44
+309,CHEMBL5568,Proto-oncogene tyrosine-protein kinase ROS,274,204
+310,CHEMBL5578,Cyclin-dependent kinase 2-associated protein 1,21,0
+311,CHEMBL5579,Citron Rho-interacting kinase,57,30
+312,CHEMBL5600,MAP/microtubule affinity-regulating kinase 3,359,170
+313,CHEMBL5604,Dual specificity testis-specific protein kinase 1,24,11
+314,CHEMBL5605,TGF-beta-activated kinase 1 and MAP3K7-binding protein 1,37,33
+315,CHEMBL5606,Serine/threonine-protein kinase STK11,22,14
+316,CHEMBL5607,Rhodopsin kinase GRK1,38,18
+317,CHEMBL5615,Serine/threonine-protein kinase MRCK gamma,16,7
+318,CHEMBL5627,Leukocyte tyrosine kinase receptor,233,128
+319,CHEMBL5638,Serine/threonine-protein kinase Nek11,10,8
+320,CHEMBL5650,Serine/threonine-protein kinase BRSK1,212,59
+321,CHEMBL5651,Serine/threonine-protein kinase 35,22,16
+322,CHEMBL5659,Serine/threonine-protein kinase RIO3,24,13
+323,CHEMBL5667,Phosphatidylinositol 5-phosphate 4-kinase type-2 beta,21,11
+324,CHEMBL5668,SRSF protein kinase 2,24,20
+325,CHEMBL5678,G protein-coupled receptor kinase 5,235,74
+326,CHEMBL5679,Serine/threonine-protein kinase Nek3,22,10
+327,CHEMBL5683,Serine/threonine-protein kinase DCLK1,76,31
+328,CHEMBL5684,"Muscle, skeletal receptor tyrosine-protein kinase",26,21
+329,CHEMBL5698,NUAK family SNF1-like kinase 2,48,38
+330,CHEMBL5699,Serine/threonine-protein kinase SIK2,79,61
+331,CHEMBL5701,Serine/threonine-protein kinase TAO3,95,64
+332,CHEMBL5703,Tyrosine-protein kinase Srms,81,66
+333,CHEMBL5719,Cyclin-dependent kinase 8,454,306
+334,CHEMBL5728,Cyclin-dependent kinase-like 2,25,12
+335,CHEMBL5749,Mitogen-activated protein kinase kinase kinase kinase 1,57,42
+336,CHEMBL5753,"Atypical kinase COQ8B, mitochondrial",15,4
+337,CHEMBL5754,MAP/microtubule affinity-regulating kinase 4,51,36
+338,CHEMBL5776,Mitogen-activated protein kinase kinase kinase 7,172,111
+339,CHEMBL5784,NUAK family SNF1-like kinase 1,58,37
+340,CHEMBL5785,"Interferon-induced, double-stranded RNA-activated protein kinase",89,22
+341,CHEMBL5790,Cyclin-dependent kinase 17,40,28
+342,CHEMBL5794,Serine/threonine-protein kinase Sgk2,239,91
+343,CHEMBL5808,Cyclin-dependent kinase 11B,15,9
+344,CHEMBL5818,cAMP-dependent protein kinase catalytic subunit PRKX,265,190
+345,CHEMBL5819,Serine/threonine-protein kinase Nek4,172,61
+346,CHEMBL5838,Receptor tyrosine-protein kinase erbB-3,53,37
+347,CHEMBL5855,Serine/threonine-protein kinase Nek1,224,207
+348,CHEMBL5856,Cyclin-dependent kinase 15,16,8
+349,CHEMBL5861,G protein-coupled receptor kinase 4,28,16
+350,CHEMBL5888,Mitogen-activated protein kinase kinase kinase 14,619,572
+351,CHEMBL5907,Serine/threonine-protein kinase LATS2,24,12
+352,CHEMBL5912,Serine/threonine-protein kinase 32B,13,5
+353,CHEMBL5914,Mitogen-activated protein kinase kinase kinase 2,44,32
+354,CHEMBL5932,LIM domain kinase 2,197,159
+355,CHEMBL5938,Serine/threonine-protein kinase PLK2,137,98
+356,CHEMBL5940,Serine/threonine-protein kinase MARK1,32,18
+357,CHEMBL5941,Serine/threonine-protein kinase 26,50,22
+358,CHEMBL5969,Phosphatidylinositol 4-phosphate 5-kinase type-1 alpha,26,14
+359,CHEMBL5970,Mitogen-activated protein kinase kinase kinase 3,36,22
+360,CHEMBL5975,Serine/threonine-protein kinase RIO1,25,13
+361,CHEMBL6000,Serine/threonine-protein kinase RIO2,28,16
+362,CHEMBL6002,Cyclin-dependent kinase 19,67,31
+363,CHEMBL6003,Testis-specific serine/threonine-protein kinase 1,71,49
+364,CHEMBL6005,Serine/threonine-protein kinase 33,57,36
+365,CHEMBL6006,Serine/threonine-protein kinase ULK1,70,49
+366,CHEMBL6014,Testis-specific serine/threonine-protein kinase 2,42,29
+367,CHEMBL6029,Eukaryotic translation initiation factor 2-alpha kinase 1,47,30
+368,CHEMBL6030,Eukaryotic translation initiation factor 2-alpha kinase 3,93,81
+369,CHEMBL6054,PAS domain-containing serine/threonine-protein kinase,24,17
+370,CHEMBL6082,Serine/threonine-protein kinase SIK1,32,23
+371,CHEMBL6083,Receptor-interacting serine/threonine-protein kinase 4,20,13
+372,CHEMBL6123,Serine/threonine-protein kinase DCLK3,29,16
+373,CHEMBL6144,G protein-coupled receptor kinase 6,111,10
+374,CHEMBL6149,Serine/threonine-protein kinase SIK3,40,21
+375,CHEMBL6150,Serine/threonine-protein kinase 32A,14,6
+376,CHEMBL6162,Cyclin-dependent kinase 14,22,14
+377,CHEMBL6166,Mitogen-activated protein kinase kinase kinase kinase 4,775,421
+378,CHEMBL6167,Serine/threonine-protein kinase LATS1,44,22
+379,CHEMBL6177,NAD kinase,11,1
+380,CHEMBL6186,Serine/threonine-protein kinase Sgk3,21,12
+381,CHEMBL6191,Mitogen-activated protein kinase kinase kinase 19,57,46

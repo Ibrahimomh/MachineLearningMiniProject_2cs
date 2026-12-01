@@ -1,0 +1,54 @@
+{
+  "POPULATION": "all",
+  "MAX_PER_SCAFFOLD": null,
+  "MIN_COUNT_STRUCT": 50,
+  "MIN_COUNT_BIO": 8,
+  "MAX_SUPPORT": 0.95,
+  "POTENT_PCHEMBL": 6.0,
+  "HIGH_POTENCY": 8.0,
+  "BROAD_PANEL_N": 50,
+  "TAUTOMER_KEY": true,
+  "PROPERTY_BINS": {
+    "mol_weight": [
+      "<=350",
+      "350-450",
+      "450-550",
+      ">550"
+    ],
+    "alogp": [
+      "<=2",
+      "2-3.5",
+      "3.5-5",
+      ">5"
+    ],
+    "psa": [
+      "<=60",
+      "60-90",
+      "90-120",
+      ">120"
+    ],
+    "hbd": [
+      "0-1",
+      "2",
+      ">=3"
+    ],
+    "hba": [
+      "<=4",
+      "5-6",
+      "7-8",
+      ">=9"
+    ],
+    "rtb": [
+      "<=3",
+      "4-5",
+      "6-7",
+      ">=8"
+    ],
+    "aromatic_rings": [
+      "<=2",
+      "3",
+      "4",
+      ">=5"
+    ]
+  }
+}

@@ -1,14 +1,22 @@
 stage,operation,n_records,reason,action
-0,Cleaned tables loaded,20316,molecules_cleaned.csv is the input,none
-1,"SMILES standardized (cleanup, largest organic fragment, neutralize, isotope parent)",62,"Salts, solvents, counter-ions and isotope labels do not change the core molecule",std_smiles column added
-1,Records flagged for review (unrecognised removed fragment),4,A removed fragment that is not a known counter-ion may be a second compound,flag
-2,Records held out of the clustering population,6,Not a small molecule / failed standardization / unresolved second compound / metal,moved to excluded_records.csv
-3,Records merged into a parent compound,35,Same standardized parent (salt/hydrate/isotope/tautomer variants of one compound),merged; mapped in molecule_to_parent_map.csv
-3,Parents sharing connectivity with another parent (stereo variants),2,Stereoisomers can differ in activity; not merged,flag
-4,Population = all,20275,Chosen by the POPULATION setting,selection
+0,Cleaned tables loaded,55460,molecules_cleaned.csv is the input,none
+1,Parent connectivity differs from teammate's parent_inchikey,2,"Different standardization steps (neutralization, isotopes) or a real disagreement","reported, ours kept"
+1,"SMILES standardized (cleanup, largest organic fragment, neutralize, isotope parent)",432,"Salts, solvents, counter-ions and isotope labels do not change the core molecule",std_smiles column added
+1,Records flagged for review (unrecognised removed fragment),9,A removed fragment that is not a known counter-ion may be a second compound,flag
+2,Records held out of the population,11,Not a small molecule / invalid structure / failed standardization / unresolved second compound / metal,moved to assoc_excluded_records.csv
+3,Teammate parent groups that we split,0,Different dedup keys (stereo-aware here),"reported, ours kept"
+3,Records merged into a parent compound,500,Same standardized parent (salt/hydrate/isotope/tautomer variants of one compound),merged; mapped in assoc_molecule_to_parent_map.csv
+3,Parents sharing connectivity with another parent (stereo variants),3526,Stereoisomers can differ in activity; not merged,flag
+4,Activity rows without pChEMBL dropped,0,Cannot be aggregated into potency,dropped
+4,Activity rows on targets not in targets_cleaned dropped,0,TARGET items only for curated human single-protein kinases,dropped
+4,activities rows not linked to a parent,5,Molecule held out (invalid / not small / review) or absent from molecules_cleaned,not used
+4,indications rows not linked to a parent,223,Molecule held out (invalid / not small / review) or absent from molecules_cleaned,not used
+4,mechanisms rows not linked to a parent,72,Molecule held out (invalid / not small / review) or absent from molecules_cleaned,not used
+4,Population = all,54949,Chosen by the POPULATION setting,selection
 4,Scaffold-series cap,0,MAX_PER_SCAFFOLD = None,none
-5,False structural items prevented by using the parent structure,40,"Counter-ions and solvents create items such as carboxylic acid, chlorine, phosphorus",30 records protected
-8,Biological items generated,949,"Targets, potency, breadth, mechanisms, diseases, status",items (before pruning)
-9,Structure database built,20275,179 items after pruning,sparse matrix
-9,Biology database built,321,397 items after pruning,sparse matrix
-9,Trivial item implications listed,569,A always implies B: rules restating them carry no information,assoc_item_implications.csv
+4,Biology population = any,35263,Chosen by the BIO_POPULATION setting,selection
+5,False structural items prevented by using the parent structure,330,"Counter-ions and solvents create items such as carboxylic acid, chlorine, phosphorus",297 records protected
+8,Biological items generated,1385,"Targets, potency, breadth, mechanisms, diseases, status",items (before pruning)
+9,Structure database built,54949,276 items after pruning,sparse matrix
+9,Biology database built,35263,981 items after pruning,sparse matrix
+9,Trivial item implications listed,1767,A always implies B: rules restating them carry no information,assoc_item_implications.csv

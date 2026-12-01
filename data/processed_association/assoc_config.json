@@ -1,5 +1,8 @@
 {
   "POPULATION": "all",
+  "BIO_POPULATION": "any",
+  "RESTRICT_TO_TARGET_TABLE": true,
+  "EXCLUDE_INVALID_STRUCTURE": true,
   "MAX_PER_SCAFFOLD": null,
   "MIN_COUNT_STRUCT": 50,
   "MIN_COUNT_BIO": 8,
@@ -8,6 +11,7 @@
   "HIGH_POTENCY": 8.0,
   "BROAD_PANEL_N": 50,
   "TAUTOMER_KEY": true,
+  "STD_VERSION": "v3",
   "PROPERTY_BINS": {
     "mol_weight": [
       "<=350",

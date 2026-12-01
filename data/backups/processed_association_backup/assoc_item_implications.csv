@@ -1,0 +1,570 @@
+database,antecedent,consequent,n_antecedent
+structure,FG:tertiary_amide,FG:amide,3192
+structure,FG:diaryl_urea,FG:urea,684
+structure,FG:trifluoromethyl,FG:fluorine,2105
+structure,FG:aryl_fluoride,FG:fluorine,4234
+structure,FG:aryl_chloride,FG:chlorine,3579
+structure,FG:aryl_methyl_ether,FG:aryl_ether,3343
+structure,FG:N_methylpiperazine,FG:piperazine,770
+structure,FG:anilino_heteroaryl,FG:diarylamine_NH,3916
+structure,FG:anilino_heteroaryl,FG:aminopyridine_like,3916
+structure,FG:aminopyrimidine,FG:pyridine_N,3087
+structure,FG:acrylamide_warhead,FG:amide,608
+structure,FG:acrylamide_warhead,FG:michael_acceptor,608
+structure,RING:C1CCNCC1,FG:piperidine,2747
+structure,RING:C1CNCCN1,FG:piperazine,2049
+structure,RING:C1COCCN1,FG:morpholine,1795
+structure,RING:C1CCNC1,FG:pyrrolidine,1198
+structure,RING:c1cn[nH]c1,FG:NH_heteroaromatic,707
+structure,RING:c1ncc2cc[nH]c2n1,FG:pyridine_N,509
+structure,RING:c1ncc2cc[nH]c2n1,FG:NH_heteroaromatic,509
+structure,RING:c1ccc2[nH]ccc2c1,FG:NH_heteroaromatic,502
+structure,RING:c1ccc2[nH]ncc2c1,FG:NH_heteroaromatic,444
+structure,RING:c1cnccn1,FG:pyridine_N,441
+structure,RING:c1ccc2[nH]cnc2c1,FG:imidazole_like,399
+structure,RING:c1ccc2[nH]cnc2c1,FG:NH_heteroaromatic,399
+structure,RING:c1cc2cncnn2c1,FG:pyridine_N,380
+structure,RING:c1ccc2ncnc2c1,FG:imidazole_like,360
+structure,RING:c1ncc2cnnc2n1,FG:pyridine_N,351
+structure,RING:c1cnc2[nH]ccc2c1,FG:pyridine_N,335
+structure,RING:c1cnc2[nH]ccc2c1,FG:NH_heteroaromatic,335
+structure,RING:c1ccn2ccnc2c1,FG:imidazole_like,320
+structure,RING:c1cnn2ccnc2c1,FG:pyridine_N,306
+structure,RING:c1cnn2ccnc2c1,FG:imidazole_like,306
+structure,RING:c1ncc2ccnc2n1,FG:pyridine_N,254
+structure,RING:c1c[nH]cn1,FG:imidazole_like,246
+structure,RING:c1c[nH]cn1,FG:NH_heteroaromatic,246
+structure,RING:C1NCc2ccccc21,FG:amide,226
+structure,RING:C1NCc2ccccc21,FG:lactam,226
+structure,RING:c1ncc2ncnc2n1,FG:pyridine_N,220
+structure,RING:c1cc2[nH]ncc2cn1,FG:NH_heteroaromatic,209
+structure,RING:c1ccn2ncnc2c1,FG:imidazole_like,204
+structure,RING:c1ccc2nccnc2c1,FG:pyridine_N,200
+structure,RING:c1ccnnc1,FG:pyridine_N,181
+structure,RING:c1cnc2ncncc2c1,FG:pyridine_N,180
+structure,RING:c1ncc2sccc2n1,FG:pyridine_N,168
+structure,RING:C1CCCN1,FG:amide,164
+structure,RING:C1CCCN1,FG:lactam,164
+structure,RING:C1CCCN1,FG:pyrrolidine,164
+structure,RING:c1cn2cncc2cn1,FG:pyridine_N,160
+structure,RING:c1cn2cncc2cn1,FG:imidazole_like,160
+structure,RING:c1cn2cncc2cn1,RING:c1ccccc1,160
+structure,RING:c1ncncn1,FG:aminopyridine_like,147
+structure,RING:c1ncncn1,FG:pyridine_N,147
+structure,RING:c1cc[nH]c1,FG:NH_heteroaromatic,145
+structure,RING:c1ccc2c(c1)OCO2,FG:aryl_ether,120
+structure,RING:c1cnc2[nH]ncc2c1,FG:pyridine_N,114
+structure,RING:c1cnc2[nH]ncc2c1,FG:NH_heteroaromatic,114
+structure,RING:C1Nc2ccnc3scc(c23)N1,FG:amide,113
+structure,RING:C1Nc2ccnc3scc(c23)N1,FG:lactam,113
+structure,RING:C1Nc2ccnc3scc(c23)N1,FG:urea,113
+structure,RING:C1Nc2ccnc3scc(c23)N1,FG:pyridine_N,113
+structure,RING:c1nncn1,FG:imidazole_like,110
+structure,RING:c1cc2nncc2c[nH]1,FG:aminopyridine_like,110
+structure,RING:c1cc2nncc2c[nH]1,FG:NH_heteroaromatic,110
+structure,RING:C1C=CCN1,FG:amide,108
+structure,RING:C1C=CCN1,FG:lactam,108
+structure,RING:C1C=CCN1,FG:michael_acceptor,108
+structure,RING:c1ncc2nc[nH]c2n1,FG:pyridine_N,100
+structure,RING:c1ncc2nc[nH]c2n1,FG:imidazole_like,100
+structure,RING:c1ncc2nc[nH]c2n1,FG:NH_heteroaromatic,100
+structure,RING:c1cnc[nH]c1,FG:NH_heteroaromatic,99
+structure,RING:c1cnn2cccc2c1,FG:pyridine_N,98
+structure,RING:C1CCCc2[nH]ccc21,FG:NH_heteroaromatic,94
+structure,RING:c1ncnn1,FG:imidazole_like,86
+structure,RING:c1ncc2cn[nH]c2n1,FG:pyridine_N,86
+structure,RING:c1ncc2cn[nH]c2n1,FG:NH_heteroaromatic,86
+structure,RING:c1cc[nH]cc1,FG:NH_heteroaromatic,83
+structure,RING:c1ncc2ccsc2n1,FG:pyridine_N,81
+structure,RING:C1=CNNN1,FG:nitrile,80
+structure,RING:C1=CNNN1,FG:pyridine_N,80
+structure,RING:C1=CNNN1,RING:c1ccc2ncccc2c1,80
+structure,RING:C1=CNNN1,PROP:hbd>=3,80
+structure,RING:c1cc2ncncc2cn1,FG:aminopyridine_like,79
+structure,RING:c1cnc2ccncc2c1,FG:pyridine_N,77
+structure,RING:c1cc2cncnc2cn1,FG:aminopyridine_like,75
+structure,RING:c1cc2cncnc2cn1,FG:pyridine_N,75
+structure,RING:c1cn2ccnc2cn1,FG:pyridine_N,74
+structure,RING:c1cn2ccnc2cn1,FG:imidazole_like,74
+structure,RING:c1ccc2c(c1)CCO2,FG:aryl_ether,70
+structure,RING:c1cnc2cnccc2c1,FG:pyridine_N,61
+structure,RING:c1ccc2c(c1)NCCO2,FG:aryl_ether,60
+structure,RING:c1nnc[nH]1,FG:imidazole_like,59
+structure,RING:c1nnc[nH]1,FG:NH_heteroaromatic,59
+structure,RING:c1cnc2nccc2c1,FG:pyridine_N,59
+structure,RING:c1cc2ncnc2cn1,FG:pyridine_N,57
+structure,RING:c1ccn2cnnc2c1,FG:imidazole_like,55
+structure,RING:c1cnc2cncnc2c1,FG:pyridine_N,53
+structure,RING:c1cc2nncc2cn1,FG:pyridine_N,53
+structure,RING:c1nc[nH]n1,FG:imidazole_like,51
+structure,RING:c1nc[nH]n1,FG:NH_heteroaromatic,51
+structure,RING:c1ncc2c(n1)-c1cnnc1CC2,FG:diarylamine_NH,51
+structure,RING:c1ncc2c(n1)-c1cnnc1CC2,FG:aminopyrimidine,51
+structure,RING:c1ncc2c(n1)-c1cnnc1CC2,FG:aminopyridine_like,51
+structure,RING:c1ncc2c(n1)-c1cnnc1CC2,FG:pyridine_N,51
+structure,RING:c1ncc2[nH]cnc2n1,FG:pyridine_N,50
+structure,RING:c1ncc2[nH]cnc2n1,FG:NH_heteroaromatic,50
+structure,RING:c1cc2nccc2cn1,FG:pyridine_N,50
+structure,RING:c1cc2c(cn1)nc1ncncc12,FG:diarylamine_NH,50
+structure,RING:c1cc2c(cn1)nc1ncncc12,FG:aminopyrimidine,50
+structure,RING:c1cc2c(cn1)nc1ncncc12,FG:aminopyridine_like,50
+structure,RING:c1cc2c(cn1)nc1ncncc12,FG:pyridine_N,50
+structure,RING:c1cc2c(cn1)nc1ncncc12,PROP:aromatic_rings=4,50
+structure,RING:c1ccc2cnncc2c1,FG:pyridine_N,50
+structure,RING:c1nnnn1,FG:imidazole_like,50
+bio,FG:tertiary_amide,FG:amide,51
+bio,FG:lactam,FG:amide,42
+bio,FG:diaryl_urea,FG:urea,12
+bio,FG:diaryl_urea,RING:c1ccccc1,12
+bio,FG:sulfone,RING:c1ccccc1,8
+bio,FG:iodine,FG:fluorine,9
+bio,FG:iodine,FG:aryl_fluoride,9
+bio,FG:iodine,FG:diarylamine_NH,9
+bio,FG:iodine,RING:c1ccccc1,9
+bio,FG:iodine,MOA:Dual specificity mitogen-activated protein kinase kinase 1 inhibitor,9
+bio,FG:iodine,MOA:Dual specificity mitogen-activated protein kinase kinase 2 inhibitor,9
+bio,FG:trifluoromethyl,FG:fluorine,36
+bio,FG:aryl_fluoride,FG:fluorine,107
+bio,FG:aryl_chloride,FG:chlorine,64
+bio,FG:aryl_methyl_ether,FG:aryl_ether,59
+bio,FG:N_methylpiperazine,FG:basic_aliphatic_amine,25
+bio,FG:N_methylpiperazine,FG:piperazine,25
+bio,FG:N_methylpiperazine,RING:C1CNCCN1,25
+bio,FG:anilino_heteroaryl,FG:diarylamine_NH,82
+bio,FG:anilino_heteroaryl,FG:aminopyridine_like,82
+bio,FG:aminopyrimidine,FG:aminopyridine_like,68
+bio,FG:aminopyrimidine,FG:pyridine_N,68
+bio,FG:acrylamide_warhead,FG:amide,14
+bio,FG:acrylamide_warhead,FG:michael_acceptor,14
+bio,RING:c1cncnc1,FG:pyridine_N,50
+bio,RING:C1CCNCC1,FG:piperidine,53
+bio,RING:C1CNCCN1,FG:piperazine,47
+bio,RING:C1CCNC1,FG:pyrrolidine,20
+bio,RING:c1ccc2ncccc2c1,FG:pyridine_N,16
+bio,RING:c1cn[nH]c1,FG:NH_heteroaromatic,16
+bio,RING:c1ccc2[nH]ncc2c1,FG:NH_heteroaromatic,10
+bio,RING:c1cnccn1,FG:pyridine_N,8
+bio,RING:c1ccc2ncnc2c1,FG:imidazole_like,8
+bio,RING:c1ccc2ncnc2c1,PROP:psa=60-90,8
+bio,RING:c1cnc2ncncc2c1,FG:pyridine_N,10
+bio,TARGET:3-phosphoinositide-dependent protein kinase 1,POTENCY:best_pchembl>=8,10
+bio,TARGET:3-phosphoinositide-dependent protein kinase 1,BREADTH:multi(>=5),10
+bio,TARGET:5'-AMP-activated protein kinase catalytic subunit alpha-1,POTENCY:best_pchembl>=8,18
+bio,TARGET:5'-AMP-activated protein kinase catalytic subunit alpha-1,BREADTH:multi(>=5),18
+bio,TARGET:ALK tyrosine kinase receptor,POTENCY:best_pchembl>=8,26
+bio,TARGET:AP2-associated protein kinase 1,POTENCY:best_pchembl>=8,22
+bio,TARGET:AP2-associated protein kinase 1,BREADTH:multi(>=5),22
+bio,TARGET:AarF domain-containing protein kinase 1,BREADTH:multi(>=5),10
+bio,TARGET:Activated CDC42 kinase 1,BREADTH:multi(>=5),23
+bio,TARGET:Ankyrin repeat and protein kinase domain-containing protein 1,TARGET:STE20-like serine/threonine-protein kinase,9
+bio,TARGET:Ankyrin repeat and protein kinase domain-containing protein 1,TARGET:Serine/threonine-protein kinase 10,9
+bio,TARGET:Ankyrin repeat and protein kinase domain-containing protein 1,POTENCY:best_pchembl>=8,9
+bio,TARGET:Ankyrin repeat and protein kinase domain-containing protein 1,BREADTH:multi(>=5),9
+bio,TARGET:Ankyrin repeat and protein kinase domain-containing protein 1,ASSAY:broad_panel(>=50_kinases_tested),9
+bio,TARGET:Aurora kinase C,POTENCY:best_pchembl>=8,14
+bio,TARGET:Aurora kinase C,BREADTH:multi(>=5),14
+bio,TARGET:BMP-2-inducible protein kinase,BREADTH:multi(>=5),23
+bio,TARGET:Calcium/calmodulin-dependent protein kinase kinase 1,POTENCY:best_pchembl>=8,9
+bio,TARGET:Calcium/calmodulin-dependent protein kinase kinase 1,BREADTH:multi(>=5),9
+bio,TARGET:Calcium/calmodulin-dependent protein kinase kinase 1,ASSAY:broad_panel(>=50_kinases_tested),9
+bio,TARGET:Calcium/calmodulin-dependent protein kinase kinase 2,POTENCY:best_pchembl>=8,12
+bio,TARGET:Calcium/calmodulin-dependent protein kinase kinase 2,BREADTH:multi(>=5),12
+bio,TARGET:Calcium/calmodulin-dependent protein kinase type 1D,TARGET:ALK tyrosine kinase receptor,8
+bio,TARGET:Calcium/calmodulin-dependent protein kinase type 1D,TARGET:Cyclin-G-associated kinase,8
+bio,TARGET:Calcium/calmodulin-dependent protein kinase type 1D,TARGET:Inhibitor of nuclear factor kappa-B kinase subunit epsilon,8
+bio,TARGET:Calcium/calmodulin-dependent protein kinase type 1D,TARGET:Leucine-rich repeat serine/threonine-protein kinase 2,8
+bio,TARGET:Calcium/calmodulin-dependent protein kinase type 1D,TARGET:Mitogen-activated protein kinase kinase kinase 19,8
+bio,TARGET:Calcium/calmodulin-dependent protein kinase type 1D,TARGET:Mitogen-activated protein kinase kinase kinase 2,8
+bio,TARGET:Calcium/calmodulin-dependent protein kinase type 1D,TARGET:NUAK family SNF1-like kinase 2,8
+bio,TARGET:Calcium/calmodulin-dependent protein kinase type 1D,TARGET:Protein-tyrosine kinase 2-beta,8
+bio,TARGET:Calcium/calmodulin-dependent protein kinase type 1D,TARGET:STE20-like serine/threonine-protein kinase,8
+bio,TARGET:Calcium/calmodulin-dependent protein kinase type 1D,TARGET:Serine/threonine-protein kinase 33,8
+bio,TARGET:Calcium/calmodulin-dependent protein kinase type 1D,TARGET:Serine/threonine-protein kinase SIK2,8
+bio,TARGET:Calcium/calmodulin-dependent protein kinase type 1D,TARGET:Serine/threonine-protein kinase TBK1,8
+bio,TARGET:Calcium/calmodulin-dependent protein kinase type 1D,TARGET:Tyrosine-protein kinase Fgr,8
+bio,TARGET:Calcium/calmodulin-dependent protein kinase type 1D,TARGET:Tyrosine-protein kinase Yes,8
+bio,TARGET:Calcium/calmodulin-dependent protein kinase type 1D,TARGET:Tyrosine-protein kinase receptor UFO,8
+bio,TARGET:Calcium/calmodulin-dependent protein kinase type 1D,TARGET:eIF-2-alpha kinase GCN2,8
+bio,TARGET:Calcium/calmodulin-dependent protein kinase type 1D,POTENCY:best_pchembl>=8,8
+bio,TARGET:Calcium/calmodulin-dependent protein kinase type 1D,BREADTH:multi(>=5),8
+bio,TARGET:Calcium/calmodulin-dependent protein kinase type 1D,ASSAY:broad_panel(>=50_kinases_tested),8
+bio,TARGET:Calcium/calmodulin-dependent protein kinase type II subunit delta,POTENCY:best_pchembl>=8,18
+bio,TARGET:Calcium/calmodulin-dependent protein kinase type II subunit delta,BREADTH:multi(>=5),18
+bio,TARGET:Calcium/calmodulin-dependent protein kinase type II subunit gamma,POTENCY:best_pchembl>=8,17
+bio,TARGET:Calcium/calmodulin-dependent protein kinase type II subunit gamma,BREADTH:multi(>=5),17
+bio,TARGET:Casein kinase I isoform epsilon,BREADTH:multi(>=5),11
+bio,TARGET:Casein kinase II subunit alpha',POTENCY:best_pchembl>=8,18
+bio,TARGET:Casein kinase II subunit alpha',BREADTH:multi(>=5),18
+bio,TARGET:Citron Rho-interacting kinase,BREADTH:multi(>=5),12
+bio,TARGET:Cyclin-dependent kinase 1,BREADTH:multi(>=5),17
+bio,TARGET:Cyclin-dependent kinase 13,POTENCY:best_pchembl>=8,9
+bio,TARGET:Cyclin-dependent kinase 13,BREADTH:multi(>=5),9
+bio,TARGET:Cyclin-dependent kinase 14,TARGET:Cyclin-dependent kinase 16,8
+bio,TARGET:Cyclin-dependent kinase 14,TARGET:Cyclin-dependent kinase 7,8
+bio,TARGET:Cyclin-dependent kinase 14,POTENCY:best_pchembl>=8,8
+bio,TARGET:Cyclin-dependent kinase 14,BREADTH:multi(>=5),8
+bio,TARGET:Cyclin-dependent kinase 14,ASSAY:broad_panel(>=50_kinases_tested),8
+bio,TARGET:Cyclin-dependent kinase 16,BREADTH:multi(>=5),18
+bio,TARGET:Cyclin-dependent kinase 17,POTENCY:best_pchembl>=8,16
+bio,TARGET:Cyclin-dependent kinase 17,BREADTH:multi(>=5),16
+bio,TARGET:Cyclin-dependent kinase 3,POTENCY:best_pchembl>=8,8
+bio,TARGET:Cyclin-dependent kinase 3,BREADTH:multi(>=5),8
+bio,TARGET:Cyclin-dependent kinase 4,BREADTH:multi(>=5),15
+bio,TARGET:Cyclin-dependent kinase 5,BREADTH:multi(>=5),18
+bio,TARGET:Cyclin-dependent kinase 7,BREADTH:multi(>=5),23
+bio,TARGET:Cyclin-dependent kinase 8,BREADTH:multi(>=5),8
+bio,TARGET:Cytoplasmic tyrosine-protein kinase BMX,TARGET:Tyrosine-protein kinase BTK,14
+bio,TARGET:Death-associated protein kinase 1,TARGET:Mitogen-activated protein kinase kinase kinase 19,8
+bio,TARGET:Death-associated protein kinase 1,POTENCY:best_pchembl>=8,8
+bio,TARGET:Death-associated protein kinase 1,BREADTH:multi(>=5),8
+bio,TARGET:Death-associated protein kinase 1,ASSAY:broad_panel(>=50_kinases_tested),8
+bio,TARGET:Death-associated protein kinase 3,POTENCY:best_pchembl>=8,9
+bio,TARGET:Death-associated protein kinase 3,BREADTH:multi(>=5),9
+bio,TARGET:Dual serine/threonine and tyrosine protein kinase,TARGET:STE20-like serine/threonine-protein kinase,8
+bio,TARGET:Dual serine/threonine and tyrosine protein kinase,TARGET:Serine/threonine-protein kinase 10,8
+bio,TARGET:Dual serine/threonine and tyrosine protein kinase,POTENCY:best_pchembl>=8,8
+bio,TARGET:Dual serine/threonine and tyrosine protein kinase,BREADTH:multi(>=5),8
+bio,TARGET:Dual serine/threonine and tyrosine protein kinase,ASSAY:broad_panel(>=50_kinases_tested),8
+bio,TARGET:Dual specificity mitogen-activated protein kinase kinase 5,BREADTH:multi(>=5),24
+bio,TARGET:Dual specificity protein kinase CLK1,BREADTH:multi(>=5),30
+bio,TARGET:Dual specificity protein kinase CLK2,BREADTH:multi(>=5),21
+bio,TARGET:Dual specificity protein kinase CLK4,BREADTH:multi(>=5),28
+bio,TARGET:Dual specificity protein kinase TTK,POTENCY:best_pchembl>=8,11
+bio,TARGET:Dual specificity tyrosine-phosphorylation-regulated kinase 1A,POTENCY:best_pchembl>=8,18
+bio,TARGET:Dual specificity tyrosine-phosphorylation-regulated kinase 1A,BREADTH:multi(>=5),18
+bio,TARGET:Dual specificity tyrosine-phosphorylation-regulated kinase 1B,POTENCY:best_pchembl>=8,13
+bio,TARGET:Dual specificity tyrosine-phosphorylation-regulated kinase 1B,BREADTH:multi(>=5),13
+bio,TARGET:Dual specificity tyrosine-phosphorylation-regulated kinase 2,POTENCY:best_pchembl>=8,9
+bio,TARGET:Dual specificity tyrosine-phosphorylation-regulated kinase 2,BREADTH:multi(>=5),9
+bio,TARGET:G protein-coupled receptor kinase 4,TARGET:AP2-associated protein kinase 1,9
+bio,TARGET:G protein-coupled receptor kinase 4,TARGET:Mitogen-activated protein kinase kinase kinase 19,9
+bio,TARGET:G protein-coupled receptor kinase 4,TARGET:Mitogen-activated protein kinase kinase kinase 2,9
+bio,TARGET:G protein-coupled receptor kinase 4,TARGET:NUAK family SNF1-like kinase 2,9
+bio,TARGET:G protein-coupled receptor kinase 4,TARGET:Receptor-type tyrosine-protein kinase FLT3,9
+bio,TARGET:G protein-coupled receptor kinase 4,TARGET:STE20-like serine/threonine-protein kinase,9
+bio,TARGET:G protein-coupled receptor kinase 4,TARGET:Serine/threonine-protein kinase TBK1,9
+bio,TARGET:G protein-coupled receptor kinase 4,POTENCY:best_pchembl>=8,9
+bio,TARGET:G protein-coupled receptor kinase 4,BREADTH:multi(>=5),9
+bio,TARGET:G protein-coupled receptor kinase 4,ASSAY:broad_panel(>=50_kinases_tested),9
+bio,TARGET:Glycogen synthase kinase-3 alpha,TARGET:Glycogen synthase kinase-3 beta,13
+bio,TARGET:Glycogen synthase kinase-3 alpha,POTENCY:best_pchembl>=8,13
+bio,TARGET:Glycogen synthase kinase-3 alpha,BREADTH:multi(>=5),13
+bio,TARGET:Homeodomain-interacting protein kinase 1,POTENCY:best_pchembl>=8,11
+bio,TARGET:Homeodomain-interacting protein kinase 1,BREADTH:multi(>=5),11
+bio,TARGET:Homeodomain-interacting protein kinase 1,ASSAY:broad_panel(>=50_kinases_tested),11
+bio,TARGET:Homeodomain-interacting protein kinase 2,POTENCY:best_pchembl>=8,13
+bio,TARGET:Homeodomain-interacting protein kinase 2,BREADTH:multi(>=5),13
+bio,TARGET:Homeodomain-interacting protein kinase 2,ASSAY:broad_panel(>=50_kinases_tested),13
+bio,TARGET:Homeodomain-interacting protein kinase 3,TARGET:Dual specificity protein kinase CLK1,8
+bio,TARGET:Homeodomain-interacting protein kinase 3,TARGET:Receptor-type tyrosine-protein kinase FLT3,8
+bio,TARGET:Homeodomain-interacting protein kinase 3,TARGET:STE20-like serine/threonine-protein kinase,8
+bio,TARGET:Homeodomain-interacting protein kinase 3,TARGET:Serine/threonine-protein kinase 10,8
+bio,TARGET:Homeodomain-interacting protein kinase 3,POTENCY:best_pchembl>=8,8
+bio,TARGET:Homeodomain-interacting protein kinase 3,BREADTH:multi(>=5),8
+bio,TARGET:Homeodomain-interacting protein kinase 4,BREADTH:multi(>=5),17
+bio,TARGET:Inhibitor of nuclear factor kappa-B kinase subunit alpha,TARGET:Receptor-type tyrosine-protein kinase FLT3,8
+bio,TARGET:Inhibitor of nuclear factor kappa-B kinase subunit epsilon,POTENCY:best_pchembl>=8,17
+bio,TARGET:Inhibitor of nuclear factor kappa-B kinase subunit epsilon,BREADTH:multi(>=5),17
+bio,TARGET:Interleukin-1 receptor-associated kinase 1,POTENCY:best_pchembl>=8,20
+bio,TARGET:Interleukin-1 receptor-associated kinase 1,BREADTH:multi(>=5),20
+bio,TARGET:Interleukin-1 receptor-associated kinase 3,BREADTH:multi(>=5),16
+bio,TARGET:LIM domain kinase 1,RING:c1ccccc1,12
+bio,TARGET:LIM domain kinase 1,POTENCY:best_pchembl>=8,12
+bio,TARGET:LIM domain kinase 1,BREADTH:multi(>=5),12
+bio,TARGET:Leucine-rich repeat serine/threonine-protein kinase 2,POTENCY:best_pchembl>=8,18
+bio,TARGET:Leukocyte tyrosine kinase receptor,BREADTH:multi(>=5),17
+bio,TARGET:MAP kinase-activated protein kinase 2,POTENCY:best_pchembl>=8,10
+bio,TARGET:MAP/microtubule affinity-regulating kinase 3,POTENCY:best_pchembl>=8,17
+bio,TARGET:MAP/microtubule affinity-regulating kinase 3,BREADTH:multi(>=5),17
+bio,TARGET:MAP/microtubule affinity-regulating kinase 4,TARGET:Proto-oncogene tyrosine-protein kinase receptor Ret,12
+bio,TARGET:MAP/microtubule affinity-regulating kinase 4,POTENCY:best_pchembl>=8,12
+bio,TARGET:MAP/microtubule affinity-regulating kinase 4,BREADTH:multi(>=5),12
+bio,TARGET:MAP/microtubule affinity-regulating kinase 4,ASSAY:broad_panel(>=50_kinases_tested),12
+bio,TARGET:Maternal embryonic leucine zipper kinase,POTENCY:best_pchembl>=8,17
+bio,TARGET:Misshapen-like kinase 1,POTENCY:best_pchembl>=8,15
+bio,TARGET:Mitogen-activated protein kinase 11,RING:c1ccccc1,17
+bio,TARGET:Mitogen-activated protein kinase 14,RING:c1ccccc1,25
+bio,TARGET:Mitogen-activated protein kinase 15,POTENCY:best_pchembl>=8,13
+bio,TARGET:Mitogen-activated protein kinase 15,BREADTH:multi(>=5),13
+bio,TARGET:Mitogen-activated protein kinase 15,ASSAY:broad_panel(>=50_kinases_tested),13
+bio,TARGET:Mitogen-activated protein kinase 8,POTENCY:best_pchembl>=8,14
+bio,TARGET:Mitogen-activated protein kinase 8,BREADTH:multi(>=5),14
+bio,TARGET:Mitogen-activated protein kinase kinase kinase 12,TARGET:Mitogen-activated protein kinase kinase kinase 13,8
+bio,TARGET:Mitogen-activated protein kinase kinase kinase 12,TARGET:Mitogen-activated protein kinase kinase kinase 19,8
+bio,TARGET:Mitogen-activated protein kinase kinase kinase 12,TARGET:Mitogen-activated protein kinase kinase kinase kinase 1,8
+bio,TARGET:Mitogen-activated protein kinase kinase kinase 12,TARGET:Mitogen-activated protein kinase kinase kinase kinase 3,8
+bio,TARGET:Mitogen-activated protein kinase kinase kinase 12,TARGET:Mitogen-activated protein kinase kinase kinase kinase 5,8
+bio,TARGET:Mitogen-activated protein kinase kinase kinase 12,TARGET:STE20-like serine/threonine-protein kinase,8
+bio,TARGET:Mitogen-activated protein kinase kinase kinase 12,TARGET:Serine/threonine-protein kinase 10,8
+bio,TARGET:Mitogen-activated protein kinase kinase kinase 12,TARGET:Tyrosine-protein kinase Mer,8
+bio,TARGET:Mitogen-activated protein kinase kinase kinase 12,TARGET:Tyrosine-protein kinase Yes,8
+bio,TARGET:Mitogen-activated protein kinase kinase kinase 12,TARGET:Tyrosine-protein kinase receptor UFO,8
+bio,TARGET:Mitogen-activated protein kinase kinase kinase 12,POTENCY:best_pchembl>=8,8
+bio,TARGET:Mitogen-activated protein kinase kinase kinase 12,BREADTH:multi(>=5),8
+bio,TARGET:Mitogen-activated protein kinase kinase kinase 12,ASSAY:broad_panel(>=50_kinases_tested),8
+bio,TARGET:Mitogen-activated protein kinase kinase kinase 13,TARGET:Mitogen-activated protein kinase kinase kinase 19,11
+bio,TARGET:Mitogen-activated protein kinase kinase kinase 13,TARGET:STE20-like serine/threonine-protein kinase,11
+bio,TARGET:Mitogen-activated protein kinase kinase kinase 13,TARGET:Tyrosine-protein kinase Yes,11
+bio,TARGET:Mitogen-activated protein kinase kinase kinase 13,TARGET:Tyrosine-protein kinase receptor UFO,11
+bio,TARGET:Mitogen-activated protein kinase kinase kinase 13,POTENCY:best_pchembl>=8,11
+bio,TARGET:Mitogen-activated protein kinase kinase kinase 13,BREADTH:multi(>=5),11
+bio,TARGET:Mitogen-activated protein kinase kinase kinase 13,ASSAY:broad_panel(>=50_kinases_tested),11
+bio,TARGET:Mitogen-activated protein kinase kinase kinase 19,BREADTH:multi(>=5),19
+bio,TARGET:Mitogen-activated protein kinase kinase kinase 2,TARGET:STE20-like serine/threonine-protein kinase,15
+bio,TARGET:Mitogen-activated protein kinase kinase kinase 2,POTENCY:best_pchembl>=8,15
+bio,TARGET:Mitogen-activated protein kinase kinase kinase 2,BREADTH:multi(>=5),15
+bio,TARGET:Mitogen-activated protein kinase kinase kinase 2,ASSAY:broad_panel(>=50_kinases_tested),15
+bio,TARGET:Mitogen-activated protein kinase kinase kinase 20,BREADTH:multi(>=5),18
+bio,TARGET:Mitogen-activated protein kinase kinase kinase 3,POTENCY:best_pchembl>=8,13
+bio,TARGET:Mitogen-activated protein kinase kinase kinase 3,BREADTH:multi(>=5),13
+bio,TARGET:Mitogen-activated protein kinase kinase kinase 7,TARGET:STE20-like serine/threonine-protein kinase,13
+bio,TARGET:Mitogen-activated protein kinase kinase kinase 7,TARGET:Serine/threonine-protein kinase 10,13
+bio,TARGET:Mitogen-activated protein kinase kinase kinase 7,BREADTH:multi(>=5),13
+bio,TARGET:Mitogen-activated protein kinase kinase kinase kinase 1,POTENCY:best_pchembl>=8,19
+bio,TARGET:Mitogen-activated protein kinase kinase kinase kinase 1,BREADTH:multi(>=5),19
+bio,TARGET:Mitogen-activated protein kinase kinase kinase kinase 2,POTENCY:best_pchembl>=8,20
+bio,TARGET:Mitogen-activated protein kinase kinase kinase kinase 2,BREADTH:multi(>=5),20
+bio,TARGET:Mitogen-activated protein kinase kinase kinase kinase 3,POTENCY:best_pchembl>=8,18
+bio,TARGET:Mitogen-activated protein kinase kinase kinase kinase 3,BREADTH:multi(>=5),18
+bio,TARGET:Mitogen-activated protein kinase kinase kinase kinase 4,BREADTH:multi(>=5),23
+bio,TARGET:Mitogen-activated protein kinase kinase kinase kinase 5,BREADTH:multi(>=5),27
+bio,"TARGET:Muscle, skeletal receptor tyrosine-protein kinase",TARGET:Receptor-type tyrosine-protein kinase FLT3,11
+bio,"TARGET:Muscle, skeletal receptor tyrosine-protein kinase",POTENCY:best_pchembl>=8,11
+bio,"TARGET:Muscle, skeletal receptor tyrosine-protein kinase",BREADTH:multi(>=5),11
+bio,"TARGET:Muscle, skeletal receptor tyrosine-protein kinase",ASSAY:broad_panel(>=50_kinases_tested),11
+bio,TARGET:Myosin light chain kinase,POTENCY:best_pchembl>=8,13
+bio,TARGET:Myosin light chain kinase,BREADTH:multi(>=5),13
+bio,TARGET:Myosin light chain kinase family member 4,TARGET:Receptor-type tyrosine-protein kinase FLT3,9
+bio,TARGET:Myosin light chain kinase family member 4,POTENCY:best_pchembl>=8,9
+bio,TARGET:Myosin light chain kinase family member 4,BREADTH:multi(>=5),9
+bio,TARGET:Myosin light chain kinase family member 4,ASSAY:broad_panel(>=50_kinases_tested),9
+bio,"TARGET:Myosin light chain kinase, smooth muscle",POTENCY:best_pchembl>=8,12
+bio,"TARGET:Myosin light chain kinase, smooth muscle",BREADTH:multi(>=5),12
+bio,TARGET:NUAK family SNF1-like kinase 1,TARGET:Receptor-type tyrosine-protein kinase FLT3,10
+bio,TARGET:NUAK family SNF1-like kinase 1,POTENCY:best_pchembl>=8,10
+bio,TARGET:NUAK family SNF1-like kinase 1,BREADTH:multi(>=5),10
+bio,TARGET:NUAK family SNF1-like kinase 2,BREADTH:multi(>=5),16
+bio,TARGET:Non-receptor tyrosine-protein kinase TNK1,BREADTH:multi(>=5),22
+bio,TARGET:Phosphatidylinositol 5-phosphate 4-kinase type-2 beta,TARGET:AP2-associated protein kinase 1,8
+bio,TARGET:Phosphatidylinositol 5-phosphate 4-kinase type-2 beta,TARGET:BMP-2-inducible protein kinase,8
+bio,TARGET:Phosphatidylinositol 5-phosphate 4-kinase type-2 beta,TARGET:G protein-coupled receptor kinase 4,8
+bio,TARGET:Phosphatidylinositol 5-phosphate 4-kinase type-2 beta,TARGET:Mitogen-activated protein kinase kinase kinase 19,8
+bio,TARGET:Phosphatidylinositol 5-phosphate 4-kinase type-2 beta,TARGET:Mitogen-activated protein kinase kinase kinase 2,8
+bio,TARGET:Phosphatidylinositol 5-phosphate 4-kinase type-2 beta,TARGET:NUAK family SNF1-like kinase 2,8
+bio,TARGET:Phosphatidylinositol 5-phosphate 4-kinase type-2 beta,TARGET:Receptor-type tyrosine-protein kinase FLT3,8
+bio,TARGET:Phosphatidylinositol 5-phosphate 4-kinase type-2 beta,TARGET:STE20-like serine/threonine-protein kinase,8
+bio,TARGET:Phosphatidylinositol 5-phosphate 4-kinase type-2 beta,TARGET:Serine/threonine-protein kinase TBK1,8
+bio,TARGET:Phosphatidylinositol 5-phosphate 4-kinase type-2 beta,POTENCY:best_pchembl>=8,8
+bio,TARGET:Phosphatidylinositol 5-phosphate 4-kinase type-2 beta,BREADTH:multi(>=5),8
+bio,TARGET:Phosphatidylinositol 5-phosphate 4-kinase type-2 beta,ASSAY:broad_panel(>=50_kinases_tested),8
+bio,"TARGET:Phosphorylase b kinase gamma catalytic chain, liver/testis isoform",POTENCY:best_pchembl>=8,11
+bio,"TARGET:Phosphorylase b kinase gamma catalytic chain, liver/testis isoform",BREADTH:multi(>=5),11
+bio,"TARGET:Phosphorylase b kinase gamma catalytic chain, skeletal muscle/heart isoform",TARGET:ALK tyrosine kinase receptor,8
+bio,"TARGET:Phosphorylase b kinase gamma catalytic chain, skeletal muscle/heart isoform",TARGET:BMP-2-inducible protein kinase,8
+bio,"TARGET:Phosphorylase b kinase gamma catalytic chain, skeletal muscle/heart isoform",TARGET:Cyclin-G-associated kinase,8
+bio,"TARGET:Phosphorylase b kinase gamma catalytic chain, skeletal muscle/heart isoform",TARGET:Inhibitor of nuclear factor kappa-B kinase subunit epsilon,8
+bio,"TARGET:Phosphorylase b kinase gamma catalytic chain, skeletal muscle/heart isoform",TARGET:Leucine-rich repeat serine/threonine-protein kinase 2,8
+bio,"TARGET:Phosphorylase b kinase gamma catalytic chain, skeletal muscle/heart isoform",TARGET:Mitogen-activated protein kinase kinase kinase 19,8
+bio,"TARGET:Phosphorylase b kinase gamma catalytic chain, skeletal muscle/heart isoform",TARGET:Mitogen-activated protein kinase kinase kinase 2,8
+bio,"TARGET:Phosphorylase b kinase gamma catalytic chain, skeletal muscle/heart isoform",TARGET:NUAK family SNF1-like kinase 2,8
+bio,"TARGET:Phosphorylase b kinase gamma catalytic chain, skeletal muscle/heart isoform",TARGET:STE20-like serine/threonine-protein kinase,8
+bio,"TARGET:Phosphorylase b kinase gamma catalytic chain, skeletal muscle/heart isoform",TARGET:Serine/threonine-protein kinase SIK2,8
+bio,"TARGET:Phosphorylase b kinase gamma catalytic chain, skeletal muscle/heart isoform",TARGET:Serine/threonine-protein kinase TBK1,8
+bio,"TARGET:Phosphorylase b kinase gamma catalytic chain, skeletal muscle/heart isoform",TARGET:Tyrosine-protein kinase Fgr,8
+bio,"TARGET:Phosphorylase b kinase gamma catalytic chain, skeletal muscle/heart isoform",TARGET:Tyrosine-protein kinase Yes,8
+bio,"TARGET:Phosphorylase b kinase gamma catalytic chain, skeletal muscle/heart isoform",TARGET:Tyrosine-protein kinase receptor UFO,8
+bio,"TARGET:Phosphorylase b kinase gamma catalytic chain, skeletal muscle/heart isoform",TARGET:eIF-2-alpha kinase GCN2,8
+bio,"TARGET:Phosphorylase b kinase gamma catalytic chain, skeletal muscle/heart isoform",POTENCY:best_pchembl>=8,8
+bio,"TARGET:Phosphorylase b kinase gamma catalytic chain, skeletal muscle/heart isoform",BREADTH:multi(>=5),8
+bio,"TARGET:Phosphorylase b kinase gamma catalytic chain, skeletal muscle/heart isoform",ASSAY:broad_panel(>=50_kinases_tested),8
+bio,TARGET:Protein kinase C alpha type,POTENCY:best_pchembl>=8,11
+bio,TARGET:Protein kinase C alpha type,BREADTH:multi(>=5),11
+bio,TARGET:Protein kinase C delta type,POTENCY:best_pchembl>=8,12
+bio,TARGET:Protein kinase C delta type,BREADTH:multi(>=5),12
+bio,TARGET:Protein kinase C theta type,POTENCY:best_pchembl>=8,10
+bio,TARGET:Protein-tyrosine kinase 6,BREADTH:multi(>=5),18
+bio,TARGET:Receptor tyrosine-protein kinase erbB-2,RING:c1ccccc1,24
+bio,TARGET:Receptor-interacting serine/threonine-protein kinase 1,POTENCY:best_pchembl>=8,9
+bio,TARGET:Receptor-interacting serine/threonine-protein kinase 2,BREADTH:multi(>=5),20
+bio,TARGET:Receptor-interacting serine/threonine-protein kinase 3,RING:c1ccccc1,11
+bio,TARGET:Receptor-interacting serine/threonine-protein kinase 3,POTENCY:best_pchembl>=8,11
+bio,TARGET:Receptor-interacting serine/threonine-protein kinase 3,BREADTH:multi(>=5),11
+bio,TARGET:Ribosomal protein S6 kinase alpha-1,BREADTH:multi(>=5),13
+bio,TARGET:Ribosomal protein S6 kinase alpha-2,POTENCY:best_pchembl>=8,11
+bio,TARGET:Ribosomal protein S6 kinase alpha-2,BREADTH:multi(>=5),11
+bio,TARGET:Ribosomal protein S6 kinase alpha-2,ASSAY:broad_panel(>=50_kinases_tested),11
+bio,TARGET:Ribosomal protein S6 kinase alpha-3,POTENCY:best_pchembl>=8,15
+bio,TARGET:Ribosomal protein S6 kinase alpha-3,BREADTH:multi(>=5),15
+bio,TARGET:Ribosomal protein S6 kinase alpha-4,POTENCY:best_pchembl>=8,15
+bio,TARGET:Ribosomal protein S6 kinase alpha-4,BREADTH:multi(>=5),15
+bio,TARGET:Ribosomal protein S6 kinase alpha-5,POTENCY:best_pchembl>=8,10
+bio,TARGET:Ribosomal protein S6 kinase alpha-5,BREADTH:multi(>=5),10
+bio,TARGET:Ribosomal protein S6 kinase alpha-5,ASSAY:broad_panel(>=50_kinases_tested),10
+bio,TARGET:Ribosomal protein S6 kinase alpha-6,BREADTH:multi(>=5),15
+bio,TARGET:Ribosomal protein S6 kinase beta-1,POTENCY:best_pchembl>=8,16
+bio,TARGET:SRSF protein kinase 3,TARGET:ALK tyrosine kinase receptor,8
+bio,TARGET:SRSF protein kinase 3,TARGET:AP2-associated protein kinase 1,8
+bio,TARGET:SRSF protein kinase 3,TARGET:Cyclin-G-associated kinase,8
+bio,TARGET:SRSF protein kinase 3,TARGET:G protein-coupled receptor kinase 4,8
+bio,TARGET:SRSF protein kinase 3,TARGET:Inhibitor of nuclear factor kappa-B kinase subunit epsilon,8
+bio,TARGET:SRSF protein kinase 3,TARGET:Leucine-rich repeat serine/threonine-protein kinase 2,8
+bio,TARGET:SRSF protein kinase 3,TARGET:Mitogen-activated protein kinase kinase kinase 19,8
+bio,TARGET:SRSF protein kinase 3,TARGET:Mitogen-activated protein kinase kinase kinase 2,8
+bio,TARGET:SRSF protein kinase 3,TARGET:Myosin light chain kinase family member 4,8
+bio,TARGET:SRSF protein kinase 3,TARGET:NUAK family SNF1-like kinase 2,8
+bio,TARGET:SRSF protein kinase 3,TARGET:Proto-oncogene tyrosine-protein kinase receptor Ret,8
+bio,TARGET:SRSF protein kinase 3,TARGET:Receptor-type tyrosine-protein kinase FLT3,8
+bio,TARGET:SRSF protein kinase 3,TARGET:STE20-like serine/threonine-protein kinase,8
+bio,TARGET:SRSF protein kinase 3,TARGET:Serine/threonine-protein kinase SIK2,8
+bio,TARGET:SRSF protein kinase 3,TARGET:Serine/threonine-protein kinase TBK1,8
+bio,TARGET:SRSF protein kinase 3,TARGET:Tyrosine-protein kinase Fgr,8
+bio,TARGET:SRSF protein kinase 3,TARGET:Tyrosine-protein kinase Yes,8
+bio,TARGET:SRSF protein kinase 3,TARGET:Tyrosine-protein kinase receptor UFO,8
+bio,TARGET:SRSF protein kinase 3,TARGET:eIF-2-alpha kinase GCN2,8
+bio,TARGET:SRSF protein kinase 3,POTENCY:best_pchembl>=8,8
+bio,TARGET:SRSF protein kinase 3,BREADTH:multi(>=5),8
+bio,TARGET:SRSF protein kinase 3,ASSAY:broad_panel(>=50_kinases_tested),8
+bio,TARGET:STE20-like serine/threonine-protein kinase,BREADTH:multi(>=5),31
+bio,TARGET:Serine/threonine-protein kinase 10,BREADTH:multi(>=5),31
+bio,TARGET:Serine/threonine-protein kinase 16,BREADTH:multi(>=5),15
+bio,TARGET:Serine/threonine-protein kinase 17A,POTENCY:best_pchembl>=8,14
+bio,TARGET:Serine/threonine-protein kinase 17A,BREADTH:multi(>=5),14
+bio,TARGET:Serine/threonine-protein kinase 24,POTENCY:best_pchembl>=8,11
+bio,TARGET:Serine/threonine-protein kinase 26,POTENCY:best_pchembl>=8,10
+bio,TARGET:Serine/threonine-protein kinase 26,BREADTH:multi(>=5),10
+bio,TARGET:Serine/threonine-protein kinase 3,POTENCY:best_pchembl>=8,19
+bio,TARGET:Serine/threonine-protein kinase 3,BREADTH:multi(>=5),19
+bio,TARGET:Serine/threonine-protein kinase 33,TARGET:Mitogen-activated protein kinase kinase kinase 19,10
+bio,TARGET:Serine/threonine-protein kinase 33,TARGET:STE20-like serine/threonine-protein kinase,10
+bio,TARGET:Serine/threonine-protein kinase 33,TARGET:Tyrosine-protein kinase Yes,10
+bio,TARGET:Serine/threonine-protein kinase 33,TARGET:Tyrosine-protein kinase receptor UFO,10
+bio,TARGET:Serine/threonine-protein kinase 33,POTENCY:best_pchembl>=8,10
+bio,TARGET:Serine/threonine-protein kinase 33,BREADTH:multi(>=5),10
+bio,TARGET:Serine/threonine-protein kinase 33,ASSAY:broad_panel(>=50_kinases_tested),10
+bio,TARGET:Serine/threonine-protein kinase 35,BREADTH:multi(>=5),9
+bio,TARGET:Serine/threonine-protein kinase 35,ASSAY:broad_panel(>=50_kinases_tested),9
+bio,TARGET:Serine/threonine-protein kinase 4,POTENCY:best_pchembl>=8,17
+bio,TARGET:Serine/threonine-protein kinase 4,BREADTH:multi(>=5),17
+bio,TARGET:Serine/threonine-protein kinase Chk2,POTENCY:best_pchembl>=8,14
+bio,TARGET:Serine/threonine-protein kinase Chk2,BREADTH:multi(>=5),14
+bio,TARGET:Serine/threonine-protein kinase D1,POTENCY:best_pchembl>=8,9
+bio,TARGET:Serine/threonine-protein kinase D1,BREADTH:multi(>=5),9
+bio,TARGET:Serine/threonine-protein kinase D1,ASSAY:broad_panel(>=50_kinases_tested),9
+bio,TARGET:Serine/threonine-protein kinase D2,POTENCY:best_pchembl>=8,16
+bio,TARGET:Serine/threonine-protein kinase D2,BREADTH:multi(>=5),16
+bio,TARGET:Serine/threonine-protein kinase D3,POTENCY:best_pchembl>=8,19
+bio,TARGET:Serine/threonine-protein kinase D3,BREADTH:multi(>=5),19
+bio,TARGET:Serine/threonine-protein kinase ICK,POTENCY:best_pchembl>=8,15
+bio,TARGET:Serine/threonine-protein kinase ICK,BREADTH:multi(>=5),15
+bio,TARGET:Serine/threonine-protein kinase LATS1,POTENCY:best_pchembl>=8,10
+bio,TARGET:Serine/threonine-protein kinase LATS1,BREADTH:multi(>=5),10
+bio,TARGET:Serine/threonine-protein kinase MARK1,TARGET:Receptor-type tyrosine-protein kinase FLT3,8
+bio,TARGET:Serine/threonine-protein kinase MARK1,TARGET:Tyrosine-protein kinase JAK2,8
+bio,TARGET:Serine/threonine-protein kinase MARK1,POTENCY:best_pchembl>=8,8
+bio,TARGET:Serine/threonine-protein kinase MARK1,BREADTH:multi(>=5),8
+bio,TARGET:Serine/threonine-protein kinase MARK2,POTENCY:best_pchembl>=8,18
+bio,TARGET:Serine/threonine-protein kinase MARK2,BREADTH:multi(>=5),18
+bio,TARGET:Serine/threonine-protein kinase N1,POTENCY:best_pchembl>=8,13
+bio,TARGET:Serine/threonine-protein kinase N1,BREADTH:multi(>=5),13
+bio,TARGET:Serine/threonine-protein kinase N2,POTENCY:best_pchembl>=8,11
+bio,TARGET:Serine/threonine-protein kinase N2,BREADTH:multi(>=5),11
+bio,TARGET:Serine/threonine-protein kinase Nek9,RING:c1ccccc1,8
+bio,TARGET:Serine/threonine-protein kinase Nek9,BREADTH:multi(>=5),8
+bio,TARGET:Serine/threonine-protein kinase PAK 3,TARGET:Proto-oncogene tyrosine-protein kinase receptor Ret,9
+bio,TARGET:Serine/threonine-protein kinase PAK 3,TARGET:Tyrosine-protein kinase Yes,9
+bio,TARGET:Serine/threonine-protein kinase PAK 3,BREADTH:multi(>=5),9
+bio,TARGET:Serine/threonine-protein kinase PAK 4,POTENCY:best_pchembl>=8,11
+bio,TARGET:Serine/threonine-protein kinase PAK 4,BREADTH:multi(>=5),11
+bio,TARGET:Serine/threonine-protein kinase PLK1,POTENCY:best_pchembl>=8,11
+bio,TARGET:Serine/threonine-protein kinase RIO1,TARGET:AP2-associated protein kinase 1,8
+bio,TARGET:Serine/threonine-protein kinase RIO1,TARGET:G protein-coupled receptor kinase 4,8
+bio,TARGET:Serine/threonine-protein kinase RIO1,TARGET:Homeodomain-interacting protein kinase 2,8
+bio,TARGET:Serine/threonine-protein kinase RIO1,TARGET:Mitogen-activated protein kinase kinase kinase 19,8
+bio,TARGET:Serine/threonine-protein kinase RIO1,TARGET:Mitogen-activated protein kinase kinase kinase 2,8
+bio,TARGET:Serine/threonine-protein kinase RIO1,TARGET:NUAK family SNF1-like kinase 2,8
+bio,TARGET:Serine/threonine-protein kinase RIO1,TARGET:Receptor-type tyrosine-protein kinase FLT3,8
+bio,TARGET:Serine/threonine-protein kinase RIO1,TARGET:STE20-like serine/threonine-protein kinase,8
+bio,TARGET:Serine/threonine-protein kinase RIO1,TARGET:Serine/threonine-protein kinase TBK1,8
+bio,TARGET:Serine/threonine-protein kinase RIO1,POTENCY:best_pchembl>=8,8
+bio,TARGET:Serine/threonine-protein kinase RIO1,BREADTH:multi(>=5),8
+bio,TARGET:Serine/threonine-protein kinase RIO1,ASSAY:broad_panel(>=50_kinases_tested),8
+bio,TARGET:Serine/threonine-protein kinase SIK1,POTENCY:best_pchembl>=8,9
+bio,TARGET:Serine/threonine-protein kinase SIK1,BREADTH:multi(>=5),9
+bio,TARGET:Serine/threonine-protein kinase SIK2,BREADTH:multi(>=5),28
+bio,TARGET:Serine/threonine-protein kinase SIK3,TARGET:Serine/threonine-protein kinase SIK2,9
+bio,TARGET:Serine/threonine-protein kinase SIK3,POTENCY:best_pchembl>=8,9
+bio,TARGET:Serine/threonine-protein kinase SIK3,BREADTH:multi(>=5),9
+bio,TARGET:Serine/threonine-protein kinase STK11,POTENCY:best_pchembl>=8,11
+bio,TARGET:Serine/threonine-protein kinase STK11,BREADTH:multi(>=5),11
+bio,TARGET:Serine/threonine-protein kinase TAO1,POTENCY:best_pchembl>=8,16
+bio,TARGET:Serine/threonine-protein kinase TAO2,BREADTH:multi(>=5),8
+bio,TARGET:Serine/threonine-protein kinase TAO3,BREADTH:multi(>=5),13
+bio,TARGET:Serine/threonine-protein kinase TBK1,POTENCY:best_pchembl>=8,22
+bio,TARGET:Serine/threonine-protein kinase TBK1,BREADTH:multi(>=5),22
+bio,TARGET:Serine/threonine-protein kinase ULK1,POTENCY:best_pchembl>=8,12
+bio,TARGET:Serine/threonine-protein kinase ULK1,BREADTH:multi(>=5),12
+bio,TARGET:Serine/threonine-protein kinase ULK2,TARGET:Interleukin-1 receptor-associated kinase 1,11
+bio,TARGET:Serine/threonine-protein kinase ULK2,POTENCY:best_pchembl>=8,11
+bio,TARGET:Serine/threonine-protein kinase ULK2,BREADTH:multi(>=5),11
+bio,TARGET:Serine/threonine-protein kinase ULK2,ASSAY:broad_panel(>=50_kinases_tested),11
+bio,TARGET:Serine/threonine-protein kinase ULK3,POTENCY:best_pchembl>=8,19
+bio,TARGET:Serine/threonine-protein kinase ULK3,BREADTH:multi(>=5),19
+bio,TARGET:Serine/threonine-protein kinase mTOR,FG:pyridine_N,20
+bio,TARGET:Serine/threonine-protein kinase pim-1,POTENCY:best_pchembl>=8,9
+bio,TARGET:Serine/threonine-protein kinase pim-1,BREADTH:multi(>=5),9
+bio,TARGET:TRAF2 and NCK-interacting protein kinase,POTENCY:best_pchembl>=8,16
+bio,TARGET:TRAF2 and NCK-interacting protein kinase,BREADTH:multi(>=5),16
+bio,TARGET:Tyrosine-protein kinase ABL2,BREADTH:multi(>=5),24
+bio,TARGET:Tyrosine-protein kinase CSK,POTENCY:best_pchembl>=8,11
+bio,TARGET:Tyrosine-protein kinase CSK,BREADTH:multi(>=5),11
+bio,TARGET:Tyrosine-protein kinase FRK,BREADTH:multi(>=5),30
+bio,TARGET:Tyrosine-protein kinase Fer,BREADTH:multi(>=5),28
+bio,TARGET:Tyrosine-protein kinase Fes/Fps,POTENCY:best_pchembl>=8,15
+bio,TARGET:Tyrosine-protein kinase Fes/Fps,BREADTH:multi(>=5),15
+bio,TARGET:Tyrosine-protein kinase Fgr,BREADTH:multi(>=5),21
+bio,TARGET:Tyrosine-protein kinase Fyn,BREADTH:multi(>=5),24
+bio,TARGET:Tyrosine-protein kinase HCK,BREADTH:multi(>=5),21
+bio,TARGET:Tyrosine-protein kinase ITK/TSK,BREADTH:multi(>=5),18
+bio,TARGET:Tyrosine-protein kinase Mer,POTENCY:best_pchembl>=8,18
+bio,TARGET:Tyrosine-protein kinase Mer,BREADTH:multi(>=5),18
+bio,TARGET:Tyrosine-protein kinase TXK,BREADTH:multi(>=5),14
+bio,TARGET:Tyrosine-protein kinase Yes,BREADTH:multi(>=5),31
+bio,TARGET:Tyrosine-protein kinase receptor TYRO3,TARGET:Tyrosine-protein kinase receptor UFO,12
+bio,TARGET:Tyrosine-protein kinase receptor TYRO3,BREADTH:multi(>=5),12
+bio,TARGET:Tyrosine-protein kinase receptor Tie-1,TARGET:STE20-like serine/threonine-protein kinase,11
+bio,TARGET:Tyrosine-protein kinase receptor Tie-1,BREADTH:multi(>=5),11
+bio,TARGET:cAMP-dependent protein kinase catalytic subunit alpha,POTENCY:best_pchembl>=8,10
+bio,TARGET:cAMP-dependent protein kinase catalytic subunit alpha,BREADTH:multi(>=5),10
+bio,TARGET:cAMP-dependent protein kinase catalytic subunit beta,POTENCY:best_pchembl>=8,8
+bio,TARGET:cAMP-dependent protein kinase catalytic subunit beta,BREADTH:multi(>=5),8
+bio,TARGET:eIF-2-alpha kinase GCN2,BREADTH:multi(>=5),12
+bio,ASSAY:broad_panel(>=50_kinases_tested),BREADTH:multi(>=5),41
+bio,MOA:Dual specificity mitogen-activated protein kinase kinase 2 inhibitor,MOA:Dual specificity mitogen-activated protein kinase kinase 1 inhibitor,13
+bio,MOA:MAP kinase p38 alpha inhibitor,RING:c1ccccc1,25
+bio,MOA:Tyrosine-protein kinase BTK inhibitor,FG:amide,18
+bio,MOA:Tyrosine-protein kinase SRC inhibitor,FG:aryl_ether,8
+bio,MOA:Tyrosine-protein kinase SRC inhibitor,FG:basic_aliphatic_amine,8
+bio,MOA:Tyrosine-protein kinase SRC inhibitor,FG:pyridine_N,8
+bio,MOA:Tyrosine-protein kinase SRC inhibitor,PROP:hbd=0-1,8
+bio,MOA:Tyrosine-protein kinase SYK inhibitor,FG:pyridine_N,11
+bio,DIS:brain neoplasm,DIS:cancer,8
+bio,DIS:brain neoplasm,DIS:non-small cell lung carcinoma,8
+bio,DIS:carcinoma,DIS:non-small cell lung carcinoma,10
+bio,DIS:central nervous system neoplasm,FG:pyridine_N,8
+bio,DIS:chronic graft versus host disease,FG:pyridine_N,8
+bio,DIS:colorectal adenocarcinoma,DIS:neoplasm,11
+bio,DIS:endometrial cancer,DIS:neoplasm,15
+bio,DIS:kidney cancer,DIS:neoplasm,8
+bio,DIS:lymphoid leukemia,DIS:neoplasm,8
+bio,DIS:male breast carcinoma,DIS:breast cancer,9
+bio,DIS:male breast carcinoma,DIS:neoplasm,9
+bio,DIS:malignant colon neoplasm,DIS:neoplasm,9
+bio,DIS:myeloid leukemia,RING:c1ccccc1,8
+bio,DIS:paraganglioma,FG:pyridine_N,10
+bio,DIS:peritoneum cancer,DIS:breast cancer,12
+bio,DIS:prostate adenocarcinoma,DIS:neoplasm,10
+bio,DIS:sarcoma,DIS:neoplasm,9
+bio,DIS:squamous cell carcinoma,FG:pyridine_N,10
+bio,DIS:squamous cell carcinoma,DIS:neoplasm,10
+bio,DIS:thyroid carcinoma,FG:fluorine,13
+bio,DIS:urinary bladder cancer,DIS:breast cancer,13

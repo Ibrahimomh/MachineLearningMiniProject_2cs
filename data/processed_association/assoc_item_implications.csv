@@ -1,294 +1,1500 @@
 database,antecedent,consequent,n_antecedent
-structure,FG:tertiary_amide,FG:amide,3192
-structure,FG:diaryl_urea,FG:urea,684
-structure,FG:trifluoromethyl,FG:fluorine,2105
-structure,FG:aryl_fluoride,FG:fluorine,4234
-structure,FG:aryl_chloride,FG:chlorine,3579
-structure,FG:aryl_methyl_ether,FG:aryl_ether,3343
-structure,FG:N_methylpiperazine,FG:piperazine,770
-structure,FG:anilino_heteroaryl,FG:diarylamine_NH,3916
-structure,FG:anilino_heteroaryl,FG:aminopyridine_like,3916
-structure,FG:aminopyrimidine,FG:pyridine_N,3087
-structure,FG:acrylamide_warhead,FG:amide,608
-structure,FG:acrylamide_warhead,FG:michael_acceptor,608
-structure,RING:C1CCNCC1,FG:piperidine,2747
-structure,RING:C1CNCCN1,FG:piperazine,2049
-structure,RING:C1COCCN1,FG:morpholine,1795
-structure,RING:C1CCNC1,FG:pyrrolidine,1198
-structure,RING:c1cn[nH]c1,FG:NH_heteroaromatic,707
-structure,RING:c1ncc2cc[nH]c2n1,FG:pyridine_N,509
-structure,RING:c1ncc2cc[nH]c2n1,FG:NH_heteroaromatic,509
-structure,RING:c1ccc2[nH]ccc2c1,FG:NH_heteroaromatic,502
-structure,RING:c1ccc2[nH]ncc2c1,FG:NH_heteroaromatic,444
-structure,RING:c1cnccn1,FG:pyridine_N,441
-structure,RING:c1ccc2[nH]cnc2c1,FG:imidazole_like,399
-structure,RING:c1ccc2[nH]cnc2c1,FG:NH_heteroaromatic,399
-structure,RING:c1cc2cncnn2c1,FG:pyridine_N,380
-structure,RING:c1ccc2ncnc2c1,FG:imidazole_like,360
-structure,RING:c1ncc2cnnc2n1,FG:pyridine_N,351
-structure,RING:c1cnc2[nH]ccc2c1,FG:pyridine_N,335
-structure,RING:c1cnc2[nH]ccc2c1,FG:NH_heteroaromatic,335
-structure,RING:c1ccn2ccnc2c1,FG:imidazole_like,320
-structure,RING:c1cnn2ccnc2c1,FG:pyridine_N,306
-structure,RING:c1cnn2ccnc2c1,FG:imidazole_like,306
-structure,RING:c1ncc2ccnc2n1,FG:pyridine_N,254
-structure,RING:c1c[nH]cn1,FG:imidazole_like,246
-structure,RING:c1c[nH]cn1,FG:NH_heteroaromatic,246
-structure,RING:C1NCc2ccccc21,FG:amide,226
-structure,RING:C1NCc2ccccc21,FG:lactam,226
-structure,RING:c1ncc2ncnc2n1,FG:pyridine_N,220
-structure,RING:c1cc2[nH]ncc2cn1,FG:NH_heteroaromatic,209
-structure,RING:c1ccn2ncnc2c1,FG:imidazole_like,204
-structure,RING:c1ccc2nccnc2c1,FG:pyridine_N,200
-structure,RING:c1ccnnc1,FG:pyridine_N,181
-structure,RING:c1cnc2ncncc2c1,FG:pyridine_N,180
-structure,RING:c1ncc2sccc2n1,FG:pyridine_N,168
-structure,RING:C1CCCN1,FG:amide,164
-structure,RING:C1CCCN1,FG:lactam,164
-structure,RING:C1CCCN1,FG:pyrrolidine,164
-structure,RING:c1cn2cncc2cn1,FG:pyridine_N,160
-structure,RING:c1cn2cncc2cn1,FG:imidazole_like,160
-structure,RING:c1cn2cncc2cn1,RING:c1ccccc1,160
-structure,RING:c1ncncn1,FG:aminopyridine_like,147
-structure,RING:c1ncncn1,FG:pyridine_N,147
-structure,RING:c1cc[nH]c1,FG:NH_heteroaromatic,145
-structure,RING:c1ccc2c(c1)OCO2,FG:aryl_ether,120
-structure,RING:c1cnc2[nH]ncc2c1,FG:pyridine_N,114
-structure,RING:c1cnc2[nH]ncc2c1,FG:NH_heteroaromatic,114
+structure,FG:tertiary_amide,FG:amide,5887
+structure,FG:diaryl_urea,FG:urea,2074
+structure,FG:trifluoromethyl,FG:fluorine,4810
+structure,FG:aryl_fluoride,FG:fluorine,10476
+structure,FG:aryl_chloride,FG:chlorine,9815
+structure,FG:aryl_methyl_ether,FG:aryl_ether,8374
+structure,FG:N_methylpiperazine,FG:piperazine,1849
+structure,FG:anilino_heteroaryl,FG:diarylamine_NH,9393
+structure,FG:anilino_heteroaryl,FG:aminopyridine_like,9393
+structure,FG:aminopyrimidine,FG:pyridine_N,7328
+structure,FG:acrylamide_warhead,FG:amide,715
+structure,FG:acrylamide_warhead,FG:michael_acceptor,715
+structure,RING:C1CCNCC1,FG:piperidine,6530
+structure,RING:C1CNCCN1,FG:piperazine,4811
+structure,RING:C1COCCN1,FG:morpholine,4384
+structure,RING:C1CCNC1,FG:pyrrolidine,2843
+structure,RING:c1ccc2[nH]ccc2c1,FG:NH_heteroaromatic,1875
+structure,RING:c1ccc2[nH]ncc2c1,FG:NH_heteroaromatic,1871
+structure,RING:c1cn[nH]c1,FG:NH_heteroaromatic,1687
+structure,RING:c1cnccn1,FG:pyridine_N,1175
+structure,RING:c1ncc2cc[nH]c2n1,FG:pyridine_N,1172
+structure,RING:c1ncc2cc[nH]c2n1,FG:NH_heteroaromatic,1172
+structure,RING:c1ncc2cnnc2n1,FG:pyridine_N,1072
+structure,RING:c1ccc2[nH]cnc2c1,FG:imidazole_like,873
+structure,RING:c1ccc2[nH]cnc2c1,FG:NH_heteroaromatic,873
+structure,RING:c1cnc2[nH]ccc2c1,FG:pyridine_N,864
+structure,RING:c1cnc2[nH]ccc2c1,FG:NH_heteroaromatic,864
+structure,RING:c1ncc2ccnc2n1,FG:pyridine_N,738
+structure,RING:c1ncc2ncnc2n1,FG:pyridine_N,693
+structure,RING:c1cnn2ccnc2c1,FG:pyridine_N,666
+structure,RING:c1cnn2ccnc2c1,FG:imidazole_like,666
+structure,RING:c1c[nH]cn1,FG:imidazole_like,663
+structure,RING:c1c[nH]cn1,FG:NH_heteroaromatic,663
+structure,RING:c1cc2cncnn2c1,FG:pyridine_N,621
+structure,RING:c1ccn2ccnc2c1,FG:imidazole_like,543
+structure,RING:c1cc[nH]c1,FG:NH_heteroaromatic,541
+structure,RING:c1cnc2ncncc2c1,FG:pyridine_N,501
+structure,RING:c1ncncn1,FG:aminopyridine_like,462
+structure,RING:c1ncncn1,FG:pyridine_N,462
+structure,RING:c1cn2cncc2cn1,FG:pyridine_N,446
+structure,RING:c1cn2cncc2cn1,FG:imidazole_like,446
+structure,RING:C1C=CCN1,FG:amide,412
+structure,RING:C1C=CCN1,FG:lactam,412
+structure,RING:C1C=CCN1,FG:michael_acceptor,412
+structure,RING:C1CCCN1,FG:amide,394
+structure,RING:C1CCCN1,FG:lactam,394
+structure,RING:C1CCCN1,FG:pyrrolidine,394
+structure,RING:c1ncc2sccc2n1,FG:pyridine_N,382
+structure,RING:c1cc2c(ncn3nncc23)[nH]1,FG:pyridine_N,359
+structure,RING:c1cc2c(ncn3nncc23)[nH]1,FG:imidazole_like,359
+structure,RING:c1cc2c(ncn3nncc23)[nH]1,FG:NH_heteroaromatic,359
+structure,RING:c1ccc2c(c1)OCO2,FG:aryl_ether,354
+structure,RING:c1cnc2[nH]ncc2c1,FG:pyridine_N,327
+structure,RING:c1cnc2[nH]ncc2c1,FG:NH_heteroaromatic,327
+structure,RING:c1cc2[nH]ncc2cn1,FG:NH_heteroaromatic,307
+structure,RING:c1ccc2nccnc2c1,FG:pyridine_N,297
+structure,RING:c1ccn2cnnc2c1,FG:imidazole_like,276
+structure,RING:c1cnc[nH]c1,FG:NH_heteroaromatic,272
+structure,RING:c1cn2ccnc2cn1,FG:pyridine_N,266
+structure,RING:c1cn2ccnc2cn1,FG:imidazole_like,266
+structure,RING:c1nnc[nH]1,FG:imidazole_like,256
+structure,RING:c1nnc[nH]1,FG:NH_heteroaromatic,256
+structure,RING:c1ccc2c(c1)OCCn1ccnc1-2,FG:aryl_ether,248
+structure,RING:c1ccc2c(c1)OCCn1ccnc1-2,FG:imidazole_like,248
+structure,RING:c1ccnnc1,FG:pyridine_N,241
+structure,RING:c1ccn2ncnc2c1,FG:imidazole_like,237
+structure,RING:c1cnc2[nH]cnc2c1,FG:pyridine_N,227
+structure,RING:c1cnc2[nH]cnc2c1,FG:NH_heteroaromatic,227
+structure,RING:c1ccc2c(c1)[nH]cc1sccc12,FG:NH_heteroaromatic,218
+structure,RING:c1ncc2nc[nH]c2n1,FG:pyridine_N,209
+structure,RING:c1ncc2nc[nH]c2n1,FG:NH_heteroaromatic,209
+structure,RING:c1cc2sccc2cn1,FG:pyridine_N,199
+structure,RING:c1cnc2ccncc2c1,FG:pyridine_N,197
+structure,RING:c1cnn2cccc2c1,FG:pyridine_N,188
+structure,RING:c1cc2ncnc2cn1,FG:pyridine_N,183
+structure,RING:c1ccc2c(c1)Cc1cn[nH]c1-2,FG:NH_heteroaromatic,177
+structure,RING:c1ncc2cn[nH]c2n1,FG:pyridine_N,168
+structure,RING:c1ncc2cn[nH]c2n1,FG:NH_heteroaromatic,168
+structure,RING:c1ncnn1,FG:imidazole_like,167
+structure,RING:c1cc2nncc2cn1,FG:pyridine_N,154
+structure,RING:C1=NNCC1,RING:c1ccccc1,152
+structure,RING:c1ccc2c(c1)ncc1cncn12,FG:pyridine_N,149
+structure,RING:c1ccc2c(c1)ncc1cncn12,FG:imidazole_like,149
+structure,RING:c1ccc2c(c1)-c1nccn1C1CC2C1,FG:aliphatic_hydroxyl,149
+structure,RING:c1ccc2c(c1)-c1nccn1C1CC2C1,FG:imidazole_like,149
+structure,RING:c1cnc2cccnc2c1,FG:pyridine_N,145
+structure,RING:c1nc[nH]n1,FG:imidazole_like,143
+structure,RING:c1nc[nH]n1,FG:NH_heteroaromatic,143
+structure,RING:c1nncn1,FG:imidazole_like,142
+structure,RING:c1cnn2cnnc2c1,FG:pyridine_N,138
+structure,RING:c1cnn2cnnc2c1,FG:imidazole_like,138
+structure,RING:c1ccc2cnncc2c1,FG:pyridine_N,137
+structure,RING:c1ccc2c(c1)Cc1c[nH]nc1-2,FG:NH_heteroaromatic,135
+structure,RING:C1NCCc2[nH]ccc21,FG:NH_heteroaromatic,134
+structure,RING:c1cnc2sccc2c1,FG:pyridine_N,134
+structure,RING:c1cnc2nccc2c1,FG:pyridine_N,130
+structure,RING:c1nnnn1,FG:imidazole_like,128
+structure,RING:C1Cc2ccccc2O1,FG:aryl_ether,127
+structure,RING:C1Cc2ccccc2O1,FG:michael_acceptor,127
+structure,RING:C1CCCc2[nH]ccc21,FG:NH_heteroaromatic,127
+structure,RING:C1CC2CNCC1O2,FG:morpholine,125
+structure,RING:c1ncc2ccoc2n1,FG:pyridine_N,125
+structure,RING:c1ccc2nncnc2c1,FG:pyridine_N,123
+structure,RING:c1cc[nH]cc1,FG:NH_heteroaromatic,123
+structure,RING:c1cc2cncnc2cn1,FG:pyridine_N,122
+structure,RING:c1ncc2c(n1)-c1nncc1CC2,FG:aminopyrimidine,120
+structure,RING:c1ncc2c(n1)-c1nncc1CC2,FG:aminopyridine_like,120
+structure,RING:c1ncc2c(n1)-c1nncc1CC2,FG:pyridine_N,120
+structure,RING:C1NCc2c1ccc1nc3ccccc3c21,FG:amide,117
+structure,RING:C1NCc2c1ccc1nc3ccccc3c21,FG:lactam,117
+structure,RING:C1NCc2c1ccc1nc3ccccc3c21,FG:phenol,117
 structure,RING:C1Nc2ccnc3scc(c23)N1,FG:amide,113
 structure,RING:C1Nc2ccnc3scc(c23)N1,FG:lactam,113
 structure,RING:C1Nc2ccnc3scc(c23)N1,FG:urea,113
 structure,RING:C1Nc2ccnc3scc(c23)N1,FG:pyridine_N,113
-structure,RING:c1nncn1,FG:imidazole_like,110
-structure,RING:c1cc2nncc2c[nH]1,FG:aminopyridine_like,110
-structure,RING:c1cc2nncc2c[nH]1,FG:NH_heteroaromatic,110
-structure,RING:C1C=CCN1,FG:amide,108
-structure,RING:C1C=CCN1,FG:lactam,108
-structure,RING:C1C=CCN1,FG:michael_acceptor,108
-structure,RING:c1ncc2nc[nH]c2n1,FG:pyridine_N,100
-structure,RING:c1ncc2nc[nH]c2n1,FG:imidazole_like,100
-structure,RING:c1ncc2nc[nH]c2n1,FG:NH_heteroaromatic,100
-structure,RING:c1cnc[nH]c1,FG:NH_heteroaromatic,99
-structure,RING:c1cnn2cccc2c1,FG:pyridine_N,98
-structure,RING:C1CCCc2[nH]ccc21,FG:NH_heteroaromatic,94
-structure,RING:c1ncnn1,FG:imidazole_like,86
-structure,RING:c1ncc2cn[nH]c2n1,FG:pyridine_N,86
-structure,RING:c1ncc2cn[nH]c2n1,FG:NH_heteroaromatic,86
-structure,RING:c1cc[nH]cc1,FG:NH_heteroaromatic,83
-structure,RING:c1ncc2ccsc2n1,FG:pyridine_N,81
+structure,RING:c1ccc2c(c1)OCCc1scnc1-2,FG:aryl_ether,113
+structure,RING:c1cc2nncc2c[nH]1,FG:aminopyridine_like,112
+structure,RING:c1cc2nncc2c[nH]1,FG:NH_heteroaromatic,112
+structure,RING:c1cnn2nccc2c1,FG:aminopyrimidine,112
+structure,RING:c1cnn2nccc2c1,FG:aminopyridine_like,112
+structure,RING:c1cnn2nccc2c1,FG:pyridine_N,112
+structure,RING:c1cnn2nccc2c1,FG:biaryl,112
+structure,RING:c1cnn2nccc2c1,RING:c1cncnc1,112
+structure,RING:c1cc2cn[nH]c2cn1,FG:pyridine_N,110
+structure,RING:c1cc2cn[nH]c2cn1,FG:NH_heteroaromatic,110
+structure,RING:C1Nc2ccccc2Nc2ccccc21,FG:amide,107
+structure,RING:C1Nc2ccccc2Nc2ccccc21,FG:lactam,107
+structure,RING:C1NCc2c1ccc1[nH]c3ccccc3c21,FG:amide,107
+structure,RING:C1NCc2c1ccc1[nH]c3ccccc3c21,FG:lactam,107
+structure,RING:C1NCc2c1ccc1[nH]c3ccccc3c21,FG:NH_heteroaromatic,107
+structure,RING:c1ccc2c(c1)CCO2,FG:aryl_ether,106
+structure,RING:C1NCCn2cccc21,FG:amide,105
+structure,RING:C1NCCn2cccc21,FG:lactam,105
+structure,RING:C1NCCn2cccc21,FG:biaryl,105
+structure,RING:C1CNC=N1,FG:amide,104
+structure,RING:C1CNC=N1,FG:lactam,104
+structure,RING:C1CNC=N1,FG:michael_acceptor,104
+structure,RING:c1cc2n(c1)CCNC2,FG:biaryl,103
+structure,RING:c1ccc2c(c1)OCCO2,FG:aryl_ether,102
+structure,RING:c1ccc2nc[nH]c2c1,FG:NH_heteroaromatic,99
+structure,RING:c1ccc2c(c1)NCCO2,FG:aryl_ether,98
+structure,RING:c1cc2ccoc2cn1,FG:pyridine_N,97
+structure,RING:C1CC2COCC1N2,FG:morpholine,96
+structure,RING:C1CC2COCC1N2,FG:pyrrolidine,96
+structure,RING:c1cn2ccsc2n1,FG:imidazole_like,96
+structure,RING:c1cnn2cncc2c1,FG:pyridine_N,92
+structure,RING:c1cnn2cncc2c1,FG:imidazole_like,92
+structure,RING:c1cnc2cnccc2c1,FG:pyridine_N,91
+structure,RING:c1[nH]nc2c1CNC2,FG:NH_heteroaromatic,88
+structure,RING:C1CNc2ncncc2N1,FG:amide,87
+structure,RING:C1CNc2ncncc2N1,FG:lactam,87
+structure,RING:C1CNc2ncncc2N1,FG:aminopyridine_like,87
+structure,RING:C1CNc2ncncc2N1,FG:pyridine_N,87
+structure,RING:C1CC2CCC(C1)N2,FG:piperidine,87
+structure,RING:C1CC2CCC(C1)N2,FG:pyrrolidine,87
+structure,RING:c1ccc2[nH]c[nH]c2c1,FG:NH_heteroaromatic,86
+structure,RING:c1cnc2ccsc2c1,FG:pyridine_N,83
 structure,RING:C1=CNNN1,FG:nitrile,80
 structure,RING:C1=CNNN1,FG:pyridine_N,80
 structure,RING:C1=CNNN1,RING:c1ccc2ncccc2c1,80
 structure,RING:C1=CNNN1,PROP:hbd>=3,80
+structure,RING:c1cnc2[nH]c[nH]c2c1,FG:pyridine_N,80
+structure,RING:c1cnc2[nH]c[nH]c2c1,FG:NH_heteroaromatic,80
+structure,RING:c1ncc2[nH]cnc2n1,FG:pyridine_N,79
+structure,RING:c1ncc2[nH]cnc2n1,FG:NH_heteroaromatic,79
 structure,RING:c1cc2ncncc2cn1,FG:aminopyridine_like,79
-structure,RING:c1cnc2ccncc2c1,FG:pyridine_N,77
-structure,RING:c1cc2cncnc2cn1,FG:aminopyridine_like,75
-structure,RING:c1cc2cncnc2cn1,FG:pyridine_N,75
-structure,RING:c1cn2ccnc2cn1,FG:pyridine_N,74
-structure,RING:c1cn2ccnc2cn1,FG:imidazole_like,74
-structure,RING:c1ccc2c(c1)CCO2,FG:aryl_ether,70
-structure,RING:c1cnc2cnccc2c1,FG:pyridine_N,61
-structure,RING:c1ccc2c(c1)NCCO2,FG:aryl_ether,60
-structure,RING:c1nnc[nH]1,FG:imidazole_like,59
-structure,RING:c1nnc[nH]1,FG:NH_heteroaromatic,59
-structure,RING:c1cnc2nccc2c1,FG:pyridine_N,59
-structure,RING:c1cc2ncnc2cn1,FG:pyridine_N,57
-structure,RING:c1ccn2cnnc2c1,FG:imidazole_like,55
-structure,RING:c1cnc2cncnc2c1,FG:pyridine_N,53
-structure,RING:c1cc2nncc2cn1,FG:pyridine_N,53
-structure,RING:c1nc[nH]n1,FG:imidazole_like,51
-structure,RING:c1nc[nH]n1,FG:NH_heteroaromatic,51
+structure,RING:c1n[nH]c2c1CNC2,FG:NH_heteroaromatic,76
+structure,RING:C1CNCN1,FG:amide,76
+structure,RING:C1CNCN1,FG:lactam,76
+structure,RING:c1cc2ccsc2cn1,FG:pyridine_N,76
+structure,RING:c1ccc2[nH]cccc2c1,FG:NH_heteroaromatic,75
+structure,RING:C1C=CCc2ccccc21,FG:michael_acceptor,74
+structure,RING:C1NCNc2c1cnc1[nH]ccc21,FG:amide,73
+structure,RING:C1NCNc2c1cnc1[nH]ccc21,FG:lactam,73
+structure,RING:C1NCNc2c1cnc1[nH]ccc21,FG:pyridine_N,73
+structure,RING:C1NCNc2c1cnc1[nH]ccc21,FG:NH_heteroaromatic,73
+structure,RING:C1NCNc2c1cnc1[nH]ccc21,RING:C1CCCCC1,73
+structure,RING:C1NCNc2c1cnc1[nH]ccc21,PROP:aromatic_rings<=2,73
+structure,RING:c1ccc2c(c1)sc1c[nH]cnc12,FG:pyridine_N,71
+structure,RING:c1ccc2c(c1)sc1c[nH]cnc12,FG:NH_heteroaromatic,71
+structure,RING:c1ccc2c(c1)ncc1ncnc12,FG:pyridine_N,70
+structure,RING:c1ccc2c(c1)oc1c[nH]cnc12,FG:pyridine_N,70
+structure,RING:c1ccc2c(c1)oc1c[nH]cnc12,FG:NH_heteroaromatic,70
+structure,RING:C1NCCCn2c1cc1ccccc12,FG:amide,69
+structure,RING:C1NCCCn2c1cc1ccccc12,FG:lactam,69
+structure,RING:C1c2ccccc2Cc2[nH]c3ccccc3c21,FG:NH_heteroaromatic,66
+structure,RING:c1ccc2c(c1)OCCc1ccnn1-2,FG:amide,65
+structure,RING:c1ccc2c(c1)OCCc1ccnn1-2,FG:aliphatic_hydroxyl,65
+structure,RING:c1ccc2c(c1)OCCc1ccnn1-2,FG:aryl_ether,65
+structure,RING:c1ccc2c(c1)OCCc1ccnn1-2,FG:alkyne,65
+structure,RING:c1ccc2c(c1)OCCc1ccnn1-2,PROP:rtb<=3,65
+structure,RING:c1cnc2cncnc2c1,FG:pyridine_N,64
+structure,RING:c1cc2nccc2cn1,FG:pyridine_N,64
+structure,RING:C1NCc2cncnc2N1,FG:lactam,64
+structure,RING:C1NCc2cncnc2N1,FG:urea,64
+structure,RING:C1NCc2cncnc2N1,FG:pyridine_N,64
+structure,RING:C1NCc2cncnc2N1,RING:c1ccccc1,64
+structure,RING:c1cnc2csnc2c1,FG:pyridine_N,64
+structure,RING:C1CSC=N1,FG:thioether,63
+structure,RING:c1ncc2ncncc2n1,FG:diarylamine_NH,63
+structure,RING:c1ncc2ncncc2n1,FG:anilino_heteroaryl,63
+structure,RING:c1ncc2ncncc2n1,FG:aminopyrimidine,63
+structure,RING:c1ncc2ncncc2n1,FG:aminopyridine_like,63
+structure,RING:c1ncc2ncncc2n1,FG:pyridine_N,63
+structure,RING:c1ncc2ncncc2n1,RING:c1ccccc1,63
+structure,RING:c1ccc2c(c1)[nH]c1ccccc12,FG:NH_heteroaromatic,62
+structure,RING:C1Cc2ccccc2CN1,FG:amide,61
+structure,RING:C1Cc2ccccc2CN1,FG:lactam,61
+structure,RING:c1cc2nccn2cn1,FG:aminopyridine_like,61
+structure,RING:c1cc2nccn2cn1,FG:pyridine_N,61
+structure,RING:c1cc2nccn2cn1,FG:imidazole_like,61
+structure,RING:C1NCCc2c1[nH]c1ccccc21,FG:amide,61
+structure,RING:C1NCCc2c1[nH]c1ccccc21,FG:lactam,61
+structure,RING:C1NCCc2c1[nH]c1ccccc21,FG:NH_heteroaromatic,61
+structure,RING:c1cnc2[nH]ccc2n1,FG:pyridine_N,60
+structure,RING:c1cnc2[nH]ccc2n1,FG:NH_heteroaromatic,60
+structure,RING:c1cc2c([nH]1)CCCC2,FG:amide,60
+structure,RING:c1cc2c([nH]1)CCCC2,FG:NH_heteroaromatic,60
+structure,RING:c1cc2c([nH]1)CCCC2,FG:michael_acceptor,60
+structure,RING:C1Cc2c([nH]c3ccccc23)-c2ccccc2N1,FG:amide,58
+structure,RING:C1Cc2c([nH]c3ccccc23)-c2ccccc2N1,FG:lactam,58
+structure,RING:C1Cc2c([nH]c3ccccc23)-c2ccccc2N1,FG:NH_heteroaromatic,58
+structure,RING:c1ccc2c(c1)ncc1ccncc12,FG:pyridine_N,57
+structure,RING:c1cnc2ncnc2c1,FG:pyridine_N,57
+structure,RING:C1Nc2cncc(n2)OCCCCCOc2ccccc2N1,FG:lactam,57
+structure,RING:C1Nc2cncc(n2)OCCCCCOc2ccccc2N1,FG:urea,57
+structure,RING:C1Nc2cncc(n2)OCCCCCOc2ccccc2N1,FG:diaryl_urea,57
+structure,RING:C1Nc2cncc(n2)OCCCCCOc2ccccc2N1,FG:aryl_ether,57
+structure,RING:C1Nc2cncc(n2)OCCCCCOc2ccccc2N1,FG:pyridine_N,57
+structure,RING:c1cc2cnccc2cn1,FG:pyridine_N,57
+structure,RING:c1cc2cnccc2cn1,FG:biaryl,57
+structure,RING:C1NC2CNC1C2,FG:piperazine,56
+structure,RING:C1NC2CNC1C2,FG:pyrrolidine,56
+structure,RING:C1CN2C(=NN1)COc1ccccc12,FG:amide,56
+structure,RING:C1CN2C(=NN1)COc1ccccc12,FG:lactam,56
+structure,RING:C1CN2C(=NN1)COc1ccccc12,FG:aryl_ether,56
+structure,RING:C1CN2C(=NN1)COc1ccccc12,PROP:aromatic_rings<=2,56
+structure,RING:C1Cc2cncnc2N1,FG:amide,56
+structure,RING:C1Cc2cncnc2N1,FG:lactam,56
+structure,RING:C1Cc2cncnc2N1,FG:aminopyridine_like,56
+structure,RING:C1Cc2cncnc2N1,FG:pyridine_N,56
+structure,RING:C1CCCC2=C1CN=CN2,FG:aminopyridine_like,55
+structure,RING:C1CCCC2=C1CN=CN2,FG:michael_acceptor,55
+structure,RING:C1CCCC2=C1CN=CN2,PROP:rtb<=3,55
+structure,RING:c1ncc2cncn2n1,FG:aminopyridine_like,54
+structure,RING:c1ncc2cncn2n1,FG:pyridine_N,54
+structure,RING:c1ncc2cncn2n1,FG:imidazole_like,54
+structure,RING:c1ncc2cncn2n1,FG:biaryl,54
+structure,RING:c1nn[nH]n1,FG:imidazole_like,54
+structure,RING:c1nn[nH]n1,FG:NH_heteroaromatic,54
+structure,RING:C1CNN=C1,FG:amide,53
+structure,RING:C1CNN=C1,FG:lactam,53
+structure,RING:C1NCCN1,FG:lactam,52
+structure,RING:C1NCCN1,FG:urea,52
+structure,RING:c1ccc2c(c1)ncc1cnccc12,FG:aryl_ether,52
+structure,RING:c1ccc2c(c1)ncc1cnccc12,FG:aniline_NH2,52
+structure,RING:c1ccc2c(c1)ncc1cnccc12,FG:aminopyridine_like,52
+structure,RING:c1ccc2c(c1)ncc1cnccc12,FG:pyridine_N,52
+structure,RING:c1cc2c(ncc3ncnc32)[nH]1,FG:pyridine_N,52
+structure,RING:c1cc2c(ncc3ncnc32)[nH]1,FG:NH_heteroaromatic,52
+structure,RING:c1ccc2c(c1)sc1cncnc12,FG:aminopyridine_like,52
+structure,RING:c1ccc2c(c1)sc1cncnc12,FG:pyridine_N,52
+structure,RING:c1ccc2c(c1)[nH]c1cnccc12,FG:pyridine_N,51
+structure,RING:c1ccc2c(c1)[nH]c1cnccc12,FG:NH_heteroaromatic,51
+structure,RING:c1cc2c(s1)CCCC2,FG:amide,51
 structure,RING:c1ncc2c(n1)-c1cnnc1CC2,FG:diarylamine_NH,51
 structure,RING:c1ncc2c(n1)-c1cnnc1CC2,FG:aminopyrimidine,51
 structure,RING:c1ncc2c(n1)-c1cnnc1CC2,FG:aminopyridine_like,51
 structure,RING:c1ncc2c(n1)-c1cnnc1CC2,FG:pyridine_N,51
-structure,RING:c1ncc2[nH]cnc2n1,FG:pyridine_N,50
-structure,RING:c1ncc2[nH]cnc2n1,FG:NH_heteroaromatic,50
-structure,RING:c1cc2nccc2cn1,FG:pyridine_N,50
+structure,RING:C1NCCO1,FG:lactam,50
+structure,RING:C1NCCO1,FG:carbamate,50
 structure,RING:c1cc2c(cn1)nc1ncncc12,FG:diarylamine_NH,50
 structure,RING:c1cc2c(cn1)nc1ncncc12,FG:aminopyrimidine,50
 structure,RING:c1cc2c(cn1)nc1ncncc12,FG:aminopyridine_like,50
 structure,RING:c1cc2c(cn1)nc1ncncc12,FG:pyridine_N,50
 structure,RING:c1cc2c(cn1)nc1ncncc12,PROP:aromatic_rings=4,50
-structure,RING:c1ccc2cnncc2c1,FG:pyridine_N,50
-structure,RING:c1nnnn1,FG:imidazole_like,50
-bio,FG:tertiary_amide,FG:amide,51
-bio,FG:lactam,FG:amide,42
-bio,FG:diaryl_urea,FG:urea,12
-bio,FG:diaryl_urea,RING:c1ccccc1,12
-bio,FG:sulfone,RING:c1ccccc1,8
-bio,FG:iodine,FG:fluorine,9
-bio,FG:iodine,FG:aryl_fluoride,9
-bio,FG:iodine,FG:diarylamine_NH,9
-bio,FG:iodine,RING:c1ccccc1,9
-bio,FG:iodine,MOA:Dual specificity mitogen-activated protein kinase kinase 1 inhibitor,9
-bio,FG:iodine,MOA:Dual specificity mitogen-activated protein kinase kinase 2 inhibitor,9
-bio,FG:trifluoromethyl,FG:fluorine,36
-bio,FG:aryl_fluoride,FG:fluorine,107
-bio,FG:aryl_chloride,FG:chlorine,64
-bio,FG:aryl_methyl_ether,FG:aryl_ether,59
-bio,FG:N_methylpiperazine,FG:basic_aliphatic_amine,25
-bio,FG:N_methylpiperazine,FG:piperazine,25
-bio,FG:N_methylpiperazine,RING:C1CNCCN1,25
-bio,FG:anilino_heteroaryl,FG:diarylamine_NH,82
-bio,FG:anilino_heteroaryl,FG:aminopyridine_like,82
-bio,FG:aminopyrimidine,FG:aminopyridine_like,68
-bio,FG:aminopyrimidine,FG:pyridine_N,68
-bio,FG:acrylamide_warhead,FG:amide,14
-bio,FG:acrylamide_warhead,FG:michael_acceptor,14
-bio,RING:c1cncnc1,FG:pyridine_N,50
-bio,RING:C1CCNCC1,FG:piperidine,53
-bio,RING:C1CNCCN1,FG:piperazine,47
-bio,RING:C1CCNC1,FG:pyrrolidine,20
-bio,RING:c1ccc2ncccc2c1,FG:pyridine_N,16
-bio,RING:c1cn[nH]c1,FG:NH_heteroaromatic,16
-bio,RING:c1ccc2[nH]ncc2c1,FG:NH_heteroaromatic,10
-bio,RING:c1cnccn1,FG:pyridine_N,8
-bio,RING:c1ccc2ncnc2c1,FG:imidazole_like,8
-bio,RING:c1ccc2ncnc2c1,PROP:psa=60-90,8
-bio,RING:c1cnc2ncncc2c1,FG:pyridine_N,10
-bio,TARGET:3-phosphoinositide-dependent protein kinase 1,POTENCY:best_pchembl>=8,10
-bio,TARGET:3-phosphoinositide-dependent protein kinase 1,BREADTH:multi(>=5),10
-bio,TARGET:5'-AMP-activated protein kinase catalytic subunit alpha-1,POTENCY:best_pchembl>=8,18
-bio,TARGET:5'-AMP-activated protein kinase catalytic subunit alpha-1,BREADTH:multi(>=5),18
-bio,TARGET:ALK tyrosine kinase receptor,POTENCY:best_pchembl>=8,26
-bio,TARGET:AP2-associated protein kinase 1,POTENCY:best_pchembl>=8,22
-bio,TARGET:AP2-associated protein kinase 1,BREADTH:multi(>=5),22
+structure,RING:c1cn2c(cnc3ccsc32)n1,FG:pyridine_N,50
+structure,RING:c1cn2c(cnc3ccsc32)n1,FG:imidazole_like,50
+bio,FG:tertiary_amide,FG:amide,2801
+bio,FG:diaryl_urea,FG:urea,1409
+bio,FG:trifluoromethyl,FG:fluorine,2746
+bio,FG:aryl_fluoride,FG:fluorine,6386
+bio,FG:aryl_chloride,FG:chlorine,6324
+bio,FG:aryl_methyl_ether,FG:aryl_ether,5128
+bio,FG:N_methylpiperazine,FG:piperazine,1110
+bio,FG:anilino_heteroaryl,FG:diarylamine_NH,5571
+bio,FG:anilino_heteroaryl,FG:aminopyridine_like,5571
+bio,FG:aminopyrimidine,FG:pyridine_N,4315
+bio,FG:acrylamide_warhead,FG:amide,121
+bio,FG:acrylamide_warhead,FG:michael_acceptor,121
+bio,RING:C1CCNCC1,FG:piperidine,3849
+bio,RING:C1CNCCN1,FG:piperazine,2831
+bio,RING:C1COCCN1,FG:morpholine,2637
+bio,RING:C1CCNC1,FG:pyrrolidine,1675
+bio,RING:c1ccc2[nH]ccc2c1,FG:NH_heteroaromatic,1392
+bio,RING:c1ccc2[nH]ncc2c1,FG:NH_heteroaromatic,1443
+bio,RING:c1cn[nH]c1,FG:NH_heteroaromatic,998
+bio,RING:c1cncn1,FG:imidazole_like,774
+bio,RING:c1cnccn1,FG:pyridine_N,745
+bio,RING:c1ncc2cc[nH]c2n1,FG:pyridine_N,674
+bio,RING:c1ncc2cc[nH]c2n1,FG:NH_heteroaromatic,674
+bio,RING:c1ncc2cnnc2n1,FG:pyridine_N,728
+bio,RING:c1ccc2[nH]cnc2c1,FG:imidazole_like,479
+bio,RING:c1ccc2[nH]cnc2c1,FG:NH_heteroaromatic,479
+bio,RING:c1cnc2[nH]ccc2c1,FG:pyridine_N,545
+bio,RING:c1cnc2[nH]ccc2c1,FG:NH_heteroaromatic,545
+bio,RING:c1ncc2ccnc2n1,FG:pyridine_N,485
+bio,RING:c1ncc2ncnc2n1,FG:pyridine_N,479
+bio,RING:c1cnn2ccnc2c1,FG:pyridine_N,364
+bio,RING:c1cnn2ccnc2c1,FG:imidazole_like,364
+bio,RING:c1c[nH]cn1,FG:imidazole_like,429
+bio,RING:c1c[nH]cn1,FG:NH_heteroaromatic,429
+bio,RING:c1cc2cncnn2c1,FG:pyridine_N,244
+bio,RING:c1ccn2ccnc2c1,FG:imidazole_like,226
+bio,RING:c1cc[nH]c1,FG:NH_heteroaromatic,424
+bio,RING:c1cnc2ncncc2c1,FG:pyridine_N,331
+bio,RING:c1ncncn1,FG:aminopyridine_like,320
+bio,RING:c1ncncn1,FG:pyridine_N,320
+bio,RING:c1cn2cncc2cn1,FG:aminopyridine_like,288
+bio,RING:c1cn2cncc2cn1,FG:pyridine_N,288
+bio,RING:c1cn2cncc2cn1,FG:imidazole_like,288
+bio,RING:C1C=CCN1,FG:amide,310
+bio,RING:C1C=CCN1,FG:lactam,310
+bio,RING:C1C=CCN1,FG:michael_acceptor,310
+bio,RING:C1CCCN1,FG:amide,232
+bio,RING:C1CCCN1,FG:lactam,232
+bio,RING:C1CCCN1,FG:pyrrolidine,232
+bio,RING:c1ncc2sccc2n1,FG:pyridine_N,218
+bio,RING:c1cc2c(ncn3nncc23)[nH]1,FG:pyridine_N,314
+bio,RING:c1cc2c(ncn3nncc23)[nH]1,FG:imidazole_like,314
+bio,RING:c1cc2c(ncn3nncc23)[nH]1,FG:NH_heteroaromatic,314
+bio,RING:c1ccc2c(c1)OCO2,FG:aryl_ether,242
+bio,RING:c1cnc2[nH]ncc2c1,FG:pyridine_N,213
+bio,RING:c1cnc2[nH]ncc2c1,FG:NH_heteroaromatic,213
+bio,RING:c1cc2[nH]ncc2cn1,FG:NH_heteroaromatic,98
+bio,RING:c1cc2[nH]ncc2cn1,BREADTH:selective(1),98
+bio,RING:c1ccc2nccnc2c1,FG:pyridine_N,97
+bio,RING:c1ccn2cnnc2c1,FG:imidazole_like,223
+bio,RING:c1cnc[nH]c1,FG:NH_heteroaromatic,174
+bio,RING:c1cn2ccnc2cn1,FG:pyridine_N,194
+bio,RING:c1cn2ccnc2cn1,FG:imidazole_like,194
+bio,RING:c1nnc[nH]1,FG:imidazole_like,198
+bio,RING:c1nnc[nH]1,FG:NH_heteroaromatic,198
+bio,RING:c1ccc2c(c1)OCCn1ccnc1-2,FG:amide,210
+bio,RING:c1ccc2c(c1)OCCn1ccnc1-2,FG:aryl_ether,210
+bio,RING:c1ccc2c(c1)OCCn1ccnc1-2,FG:imidazole_like,210
+bio,RING:c1ccnnc1,FG:pyridine_N,63
+bio,RING:c1ccn2ncnc2c1,FG:imidazole_like,37
+bio,RING:c1cnc2[nH]cnc2c1,FG:pyridine_N,181
+bio,RING:c1cnc2[nH]cnc2c1,FG:NH_heteroaromatic,181
+bio,RING:c1ccc2c(c1)[nH]cc1sccc12,FG:NH_heteroaromatic,195
+bio,RING:c1ccc2c(c1)[nH]cc1sccc12,TARGET:Serine/threonine-protein kinase Nek1,195
+bio,RING:c1ccc2c(c1)[nH]cc1sccc12,BREADTH:selective(1),195
+bio,RING:c1ncc2nc[nH]c2n1,FG:pyridine_N,113
+bio,RING:c1ncc2nc[nH]c2n1,FG:NH_heteroaromatic,113
+bio,RING:C1CSCN1,FG:thioether,153
+bio,RING:c1cc2sccc2cn1,FG:pyridine_N,171
+bio,RING:c1cnc2ccncc2c1,FG:pyridine_N,120
+bio,RING:c1cnn2cccc2c1,FG:pyridine_N,90
+bio,RING:c1cc2ncnc2cn1,FG:pyridine_N,128
+bio,RING:c1ccc2c(c1)Cc1cn[nH]c1-2,FG:NH_heteroaromatic,144
+bio,RING:c1ncc2cn[nH]c2n1,FG:pyridine_N,83
+bio,RING:c1ncc2cn[nH]c2n1,FG:NH_heteroaromatic,83
+bio,RING:c1ncnn1,FG:imidazole_like,84
+bio,RING:c1cc2nncc2cn1,FG:pyridine_N,101
+bio,RING:c1cc2nncc2cn1,FG:biaryl,101
+bio,RING:C1=NNCC1,RING:c1ccccc1,107
+bio,RING:c1ccc2c(c1)ncc1cncn12,FG:pyridine_N,132
+bio,RING:c1ccc2c(c1)ncc1cncn12,FG:imidazole_like,132
+bio,RING:c1ccc2c(c1)-c1nccn1C1CC2C1,FG:aliphatic_hydroxyl,137
+bio,RING:c1ccc2c(c1)-c1nccn1C1CC2C1,FG:imidazole_like,137
+bio,RING:c1ccc2c(c1)-c1nccn1C1CC2C1,TARGET:Mitogen-activated protein kinase kinase kinase 14,137
+bio,RING:c1ccc2c(c1)-c1nccn1C1CC2C1,BREADTH:selective(1),137
+bio,RING:c1cnc2cccnc2c1,FG:pyridine_N,111
+bio,RING:c1nc[nH]n1,FG:imidazole_like,94
+bio,RING:c1nc[nH]n1,FG:NH_heteroaromatic,94
+bio,RING:c1nncn1,FG:imidazole_like,33
+bio,RING:c1cnon1,FG:biaryl,118
+bio,RING:c1cnn2cnnc2c1,FG:pyridine_N,102
+bio,RING:c1cnn2cnnc2c1,FG:imidazole_like,102
+bio,RING:c1ccc2cnncc2c1,FG:pyridine_N,87
+bio,RING:c1ccc2c(c1)Cc1c[nH]nc1-2,FG:NH_heteroaromatic,114
+bio,RING:C1NCCc2[nH]ccc21,FG:amide,89
+bio,RING:C1NCCc2[nH]ccc21,FG:lactam,89
+bio,RING:C1NCCc2[nH]ccc21,FG:NH_heteroaromatic,89
+bio,RING:c1cnc2sccc2c1,FG:pyridine_N,111
+bio,RING:c1cnc2nccc2c1,FG:pyridine_N,71
+bio,RING:c1nnnn1,FG:imidazole_like,79
+bio,RING:C1Cc2ccccc2O1,FG:aryl_ether,110
+bio,RING:C1Cc2ccccc2O1,FG:michael_acceptor,110
+bio,RING:C1CCCc2[nH]ccc21,FG:amide,35
+bio,RING:C1CCCc2[nH]ccc21,FG:lactam,35
+bio,RING:C1CCCc2[nH]ccc21,FG:NH_heteroaromatic,35
+bio,RING:C1CCCc2[nH]ccc21,FG:michael_acceptor,35
+bio,RING:C1CCCc2[nH]ccc21,RING:C1Cc2ccccc2N1,35
+bio,RING:C1CC2CNCC1O2,FG:morpholine,98
+bio,RING:c1ncc2ccoc2n1,FG:pyridine_N,87
+bio,RING:c1ncc2ccoc2n1,FG:biaryl,87
+bio,RING:c1ccc2nncnc2c1,FG:pyridine_N,88
+bio,RING:c1cc[nH]cc1,FG:NH_heteroaromatic,41
+bio,RING:c1cc2cncnc2cn1,FG:pyridine_N,47
+bio,RING:c1ncc2c(n1)-c1nncc1CC2,FG:aminopyrimidine,104
+bio,RING:c1ncc2c(n1)-c1nncc1CC2,FG:aminopyridine_like,104
+bio,RING:c1ncc2c(n1)-c1nncc1CC2,FG:pyridine_N,104
+bio,RING:C1NCc2c1ccc1nc3ccccc3c21,FG:amide,99
+bio,RING:C1NCc2c1ccc1nc3ccccc3c21,FG:lactam,99
+bio,RING:C1NCc2c1ccc1nc3ccccc3c21,FG:phenol,99
+bio,RING:C1NCc2c1ccc1nc3ccccc3c21,TARGET:Wee1-like protein kinase,99
+bio,RING:c1ccc2c(c1)OCCc1scnc1-2,FG:amide,106
+bio,RING:c1ccc2c(c1)OCCc1scnc1-2,FG:aliphatic_hydroxyl,106
+bio,RING:c1ccc2c(c1)OCCc1scnc1-2,FG:aryl_ether,106
+bio,RING:c1ccc2c(c1)OCCc1scnc1-2,FG:alkyne,106
+bio,RING:c1ccc2c(c1)OCCc1scnc1-2,PROP:rtb<=3,106
+bio,RING:c1ccc2c(c1)OCCc1scnc1-2,TARGET:Mitogen-activated protein kinase kinase kinase 14,106
+bio,RING:c1ccc2c(c1)OCCc1scnc1-2,BREADTH:selective(1),106
+bio,RING:c1cnn2nccc2c1,FG:aminopyrimidine,91
+bio,RING:c1cnn2nccc2c1,FG:aminopyridine_like,91
+bio,RING:c1cnn2nccc2c1,FG:pyridine_N,91
+bio,RING:c1cnn2nccc2c1,FG:biaryl,91
+bio,RING:c1cnn2nccc2c1,RING:c1cncnc1,91
+bio,RING:c1cc2cn[nH]c2cn1,FG:pyridine_N,67
+bio,RING:c1cc2cn[nH]c2cn1,FG:NH_heteroaromatic,67
+bio,RING:C1Nc2ccccc2Nc2ccccc21,FG:amide,100
+bio,RING:C1Nc2ccccc2Nc2ccccc21,FG:lactam,100
+bio,RING:C1NCc2c1ccc1[nH]c3ccccc3c21,FG:amide,94
+bio,RING:C1NCc2c1ccc1[nH]c3ccccc3c21,FG:lactam,94
+bio,RING:C1NCc2c1ccc1[nH]c3ccccc3c21,FG:NH_heteroaromatic,94
+bio,RING:c1ccc2c(c1)CCO2,FG:aryl_ether,36
+bio,RING:C1NCCn2cccc21,FG:amide,85
+bio,RING:C1NCCn2cccc21,FG:lactam,85
+bio,RING:C1NCCn2cccc21,FG:biaryl,85
+bio,RING:C1CNC=N1,FG:amide,95
+bio,RING:C1CNC=N1,FG:lactam,95
+bio,RING:C1CNC=N1,FG:michael_acceptor,95
+bio,RING:c1cc2n(c1)CCNC2,FG:biaryl,93
+bio,RING:c1ccc2c(c1)OCCO2,FG:aryl_ether,69
+bio,RING:c1ccc2nc[nH]c2c1,FG:NH_heteroaromatic,82
+bio,RING:c1ccc2c(c1)NCCO2,FG:aryl_ether,38
+bio,RING:c1cc2ccoc2cn1,FG:pyridine_N,85
+bio,RING:C1CC2COCC1N2,FG:morpholine,67
+bio,RING:C1CC2COCC1N2,FG:pyrrolidine,67
+bio,RING:c1cn2ccsc2n1,FG:imidazole_like,80
+bio,RING:c1cnn2cncc2c1,FG:pyridine_N,86
+bio,RING:c1cnn2cncc2c1,FG:imidazole_like,86
+bio,RING:c1cnc2cnccc2c1,FG:pyridine_N,31
+bio,RING:c1[nH]nc2c1CNC2,FG:NH_heteroaromatic,77
+bio,RING:C1CNc2ncncc2N1,FG:amide,68
+bio,RING:C1CNc2ncncc2N1,FG:lactam,68
+bio,RING:C1CNc2ncncc2N1,FG:aminopyridine_like,68
+bio,RING:C1CNc2ncncc2N1,FG:pyridine_N,68
+bio,RING:C1CC2CCC(C1)N2,FG:piperidine,40
+bio,RING:C1CC2CCC(C1)N2,FG:pyrrolidine,40
+bio,RING:c1ccc2[nH]c[nH]c2c1,FG:NH_heteroaromatic,73
+bio,RING:c1cnc2ccsc2c1,FG:pyridine_N,38
+bio,RING:c1cnc2[nH]c[nH]c2c1,FG:pyridine_N,73
+bio,RING:c1cnc2[nH]c[nH]c2c1,FG:NH_heteroaromatic,73
+bio,RING:c1ncc2[nH]cnc2n1,FG:pyridine_N,30
+bio,RING:c1ncc2[nH]cnc2n1,FG:NH_heteroaromatic,30
+bio,RING:c1n[nH]c2c1CNC2,FG:NH_heteroaromatic,30
+bio,RING:c1n[nH]c2c1CNC2,RING:c1ccccc1,30
+bio,RING:C1CNCN1,FG:amide,36
+bio,RING:C1CNCN1,FG:lactam,36
+bio,RING:c1cc2ccsc2cn1,FG:pyridine_N,66
+bio,RING:c1ccc2[nH]cccc2c1,FG:NH_heteroaromatic,37
+bio,RING:C1C=CCc2ccccc21,FG:michael_acceptor,64
+bio,RING:C1NCNc2c1cnc1[nH]ccc21,FG:amide,66
+bio,RING:C1NCNc2c1cnc1[nH]ccc21,FG:lactam,66
+bio,RING:C1NCNc2c1cnc1[nH]ccc21,FG:pyridine_N,66
+bio,RING:C1NCNc2c1cnc1[nH]ccc21,FG:NH_heteroaromatic,66
+bio,RING:C1NCNc2c1cnc1[nH]ccc21,RING:C1CCCCC1,66
+bio,RING:C1NCNc2c1cnc1[nH]ccc21,PROP:aromatic_rings<=2,66
+bio,RING:C1NCNc2c1cnc1[nH]ccc21,TARGET:Non-receptor tyrosine-protein kinase TYK2,66
+bio,RING:C1NCNc2c1cnc1[nH]ccc21,POTENCY:best_pchembl=6-8,66
+bio,RING:C1NCNc2c1cnc1[nH]ccc21,BREADTH:selective(1),66
+bio,RING:c1ccc2c(c1)sc1c[nH]cnc12,FG:pyridine_N,65
+bio,RING:c1ccc2c(c1)sc1c[nH]cnc12,FG:NH_heteroaromatic,65
+bio,RING:c1ccc2c(c1)sc1c[nH]cnc12,TARGET:Serine/threonine-protein kinase pim-1,65
+bio,RING:c1ccc2c(c1)ncc1ncnc12,FG:pyridine_N,35
+bio,RING:c1ccc2c(c1)ncc1ncnc12,FG:biaryl,35
+bio,RING:c1ccc2c(c1)oc1c[nH]cnc12,FG:pyridine_N,65
+bio,RING:c1ccc2c(c1)oc1c[nH]cnc12,FG:NH_heteroaromatic,65
+bio,RING:C1NCCCn2c1cc1ccccc12,FG:amide,55
+bio,RING:C1NCCCn2c1cc1ccccc12,FG:lactam,55
+bio,RING:C1c2ccccc2Cc2[nH]c3ccccc3c21,FG:NH_heteroaromatic,34
+bio,RING:c1ccc2c(c1)OCCc1ccnn1-2,FG:amide,63
+bio,RING:c1ccc2c(c1)OCCc1ccnn1-2,FG:aliphatic_hydroxyl,63
+bio,RING:c1ccc2c(c1)OCCc1ccnn1-2,FG:aryl_ether,63
+bio,RING:c1ccc2c(c1)OCCc1ccnn1-2,FG:alkyne,63
+bio,RING:c1ccc2c(c1)OCCc1ccnn1-2,PROP:rtb<=3,63
+bio,RING:c1cnc2cncnc2c1,FG:aminopyridine_like,12
+bio,RING:c1cnc2cncnc2c1,FG:pyridine_N,12
+bio,RING:c1cc2nccc2cn1,FG:pyridine_N,14
+bio,RING:c1cc2nccc2cn1,FG:biaryl,14
+bio,RING:C1NCc2cncnc2N1,FG:lactam,26
+bio,RING:C1NCc2cncnc2N1,FG:urea,26
+bio,RING:C1NCc2cncnc2N1,FG:pyridine_N,26
+bio,RING:C1NCc2cncnc2N1,RING:c1ccccc1,26
+bio,RING:c1cnc2csnc2c1,FG:pyridine_N,53
+bio,RING:c1cnc2csnc2c1,FG:biaryl,53
+bio,RING:C1CSC=N1,FG:thioether,36
+bio,RING:c1ncc2ncncc2n1,FG:diarylamine_NH,61
+bio,RING:c1ncc2ncncc2n1,FG:anilino_heteroaryl,61
+bio,RING:c1ncc2ncncc2n1,FG:aminopyrimidine,61
+bio,RING:c1ncc2ncncc2n1,FG:aminopyridine_like,61
+bio,RING:c1ncc2ncncc2n1,FG:pyridine_N,61
+bio,RING:c1ncc2ncncc2n1,RING:c1ccccc1,61
+bio,RING:c1ccc2c(c1)[nH]c1ccccc12,FG:NH_heteroaromatic,27
+bio,RING:C1Cc2ccccc2CN1,FG:amide,44
+bio,RING:C1Cc2ccccc2CN1,FG:lactam,44
+bio,RING:c1cc2nccn2cn1,FG:aminopyridine_like,49
+bio,RING:c1cc2nccn2cn1,FG:pyridine_N,49
+bio,RING:c1cc2nccn2cn1,FG:imidazole_like,49
+bio,RING:C1NCCc2c1[nH]c1ccccc21,FG:amide,51
+bio,RING:C1NCCc2c1[nH]c1ccccc21,FG:lactam,51
+bio,RING:C1NCCc2c1[nH]c1ccccc21,FG:NH_heteroaromatic,51
+bio,RING:c1cnc2[nH]ccc2n1,FG:pyridine_N,32
+bio,RING:c1cnc2[nH]ccc2n1,FG:NH_heteroaromatic,32
+bio,RING:c1cc2c([nH]1)CCCC2,FG:amide,58
+bio,RING:c1cc2c([nH]1)CCCC2,FG:lactam,58
+bio,RING:c1cc2c([nH]1)CCCC2,FG:NH_heteroaromatic,58
+bio,RING:c1cc2c([nH]1)CCCC2,FG:michael_acceptor,58
+bio,RING:c1cc2c([nH]1)CCCC2,RING:C1Cc2ccccc2N1,58
+bio,RING:C1Cc2c([nH]c3ccccc23)-c2ccccc2N1,FG:amide,48
+bio,RING:C1Cc2c([nH]c3ccccc23)-c2ccccc2N1,FG:lactam,48
+bio,RING:C1Cc2c([nH]c3ccccc23)-c2ccccc2N1,FG:NH_heteroaromatic,48
+bio,RING:c1ccc2c(c1)ncc1ccncc12,FG:aminopyridine_like,47
+bio,RING:c1ccc2c(c1)ncc1ccncc12,FG:pyridine_N,47
+bio,RING:c1cnc2ncnc2c1,FG:pyridine_N,21
+bio,RING:C1Nc2cncc(n2)OCCCCCOc2ccccc2N1,FG:lactam,49
+bio,RING:C1Nc2cncc(n2)OCCCCCOc2ccccc2N1,FG:urea,49
+bio,RING:C1Nc2cncc(n2)OCCCCCOc2ccccc2N1,FG:diaryl_urea,49
+bio,RING:C1Nc2cncc(n2)OCCCCCOc2ccccc2N1,FG:aryl_ether,49
+bio,RING:C1Nc2cncc(n2)OCCCCCOc2ccccc2N1,FG:pyridine_N,49
+bio,RING:c1cc2cnccc2cn1,FG:pyridine_N,44
+bio,RING:c1cc2cnccc2cn1,FG:biaryl,44
+bio,RING:C1NC2CNC1C2,FG:piperazine,36
+bio,RING:C1NC2CNC1C2,FG:pyrrolidine,36
+bio,RING:C1CN2C(=NN1)COc1ccccc12,FG:amide,50
+bio,RING:C1CN2C(=NN1)COc1ccccc12,FG:lactam,50
+bio,RING:C1CN2C(=NN1)COc1ccccc12,FG:aryl_ether,50
+bio,RING:C1CN2C(=NN1)COc1ccccc12,PROP:aromatic_rings<=2,50
+bio,RING:C1Cc2cncnc2N1,FG:amide,44
+bio,RING:C1Cc2cncnc2N1,FG:lactam,44
+bio,RING:C1Cc2cncnc2N1,FG:aminopyridine_like,44
+bio,RING:C1Cc2cncnc2N1,FG:pyridine_N,44
+bio,RING:C1CCCC2=C1CN=CN2,FG:aminopyridine_like,55
+bio,RING:C1CCCC2=C1CN=CN2,FG:michael_acceptor,55
+bio,RING:C1CCCC2=C1CN=CN2,PROP:rtb<=3,55
+bio,RING:c1ncc2cncn2n1,FG:aminopyridine_like,41
+bio,RING:c1ncc2cncn2n1,FG:pyridine_N,41
+bio,RING:c1ncc2cncn2n1,FG:imidazole_like,41
+bio,RING:c1ncc2cncn2n1,FG:biaryl,41
+bio,RING:c1ccc2c(c1)CCNCC2,FG:basic_aliphatic_amine,30
+bio,RING:c1nn[nH]n1,FG:imidazole_like,44
+bio,RING:c1nn[nH]n1,FG:NH_heteroaromatic,44
+bio,RING:C1CNN=C1,FG:amide,45
+bio,RING:C1CNN=C1,FG:lactam,45
+bio,RING:C1NCCN1,FG:lactam,19
+bio,RING:C1NCCN1,FG:urea,19
+bio,RING:c1ccc2c(c1)ncc1cnccc12,FG:aryl_ether,50
+bio,RING:c1ccc2c(c1)ncc1cnccc12,FG:aniline_NH2,50
+bio,RING:c1ccc2c(c1)ncc1cnccc12,FG:aminopyridine_like,50
+bio,RING:c1ccc2c(c1)ncc1cnccc12,FG:pyridine_N,50
+bio,RING:c1cc2c(ncc3ncnc32)[nH]1,FG:pyridine_N,33
+bio,RING:c1cc2c(ncc3ncnc32)[nH]1,FG:imidazole_like,33
+bio,RING:c1cc2c(ncc3ncnc32)[nH]1,FG:NH_heteroaromatic,33
+bio,RING:c1ccc2c(c1)sc1cncnc12,FG:aminopyridine_like,44
+bio,RING:c1ccc2c(c1)sc1cncnc12,FG:pyridine_N,44
+bio,RING:c1ccc2c(c1)[nH]c1cnccc12,FG:pyridine_N,42
+bio,RING:c1ccc2c(c1)[nH]c1cnccc12,FG:NH_heteroaromatic,42
+bio,RING:c1cc2c(s1)CCCC2,FG:amide,44
+bio,RING:C1NCCO1,FG:lactam,19
+bio,RING:C1NCCO1,FG:carbamate,19
+bio,RING:c1cn2c(cnc3ccsc32)n1,FG:aminopyridine_like,40
+bio,RING:c1cn2c(cnc3ccsc32)n1,FG:pyridine_N,40
+bio,RING:c1cn2c(cnc3ccsc32)n1,FG:imidazole_like,40
+bio,RING:c1ccc2nnccc2c1,FG:pyridine_N,28
+bio,RING:c1cnc2nc[nH]c2c1,FG:pyridine_N,13
+bio,RING:c1cnc2nc[nH]c2c1,FG:NH_heteroaromatic,13
+bio,RING:c1cnc2nc[nH]c2c1,PROP:rtb=4-5,13
+bio,RING:C1Nc2cncnc2Nc2ccccc21,FG:amide,37
+bio,RING:C1Nc2cncnc2Nc2ccccc21,FG:tertiary_amide,37
+bio,RING:C1Nc2cncnc2Nc2ccccc21,FG:lactam,37
+bio,RING:C1Nc2cncnc2Nc2ccccc21,FG:diarylamine_NH,37
+bio,RING:C1Nc2cncnc2Nc2ccccc21,FG:anilino_heteroaryl,37
+bio,RING:C1Nc2cncnc2Nc2ccccc21,FG:aminopyrimidine,37
+bio,RING:C1Nc2cncnc2Nc2ccccc21,FG:aminopyridine_like,37
+bio,RING:C1Nc2cncnc2Nc2ccccc21,FG:pyridine_N,37
+bio,RING:C1Nc2cncnc2Nc2ccccc21,RING:c1ccccc1,37
+bio,RING:C1NC=CCN1,FG:amide,41
+bio,RING:C1NC=CCN1,FG:lactam,41
+bio,RING:C1NC=CCN1,FG:urea,41
+bio,RING:C1NC=CCN1,FG:fluorine,41
+bio,RING:C1NC=CCN1,FG:aryl_fluoride,41
+bio,RING:C1NC=CCN1,FG:NH_heteroaromatic,41
+bio,RING:C1NC=CCN1,FG:michael_acceptor,41
+bio,RING:C1NC=CCN1,RING:c1ccccc1,41
+bio,RING:C1NC=CCN1,RING:c1ccc2[nH]ncc2c1,41
+bio,RING:C1NC=CCN1,PROP:hbd>=3,41
+bio,RING:C1NCC2CC12,FG:piperidine,9
+bio,RING:C1NCC2CC12,FG:pyrrolidine,9
+bio,RING:C1NCC2CC12,FG:aminopyridine_like,9
+bio,RING:C1NCC2CC12,FG:pyridine_N,9
+bio,RING:c1ncc2c(ccc3ncsc32)n1,FG:aminopyridine_like,42
+bio,RING:c1ncc2c(ccc3ncsc32)n1,FG:pyridine_N,42
+bio,RING:C1CCCCN1,FG:amide,15
+bio,RING:C1CCCCN1,FG:tertiary_amide,15
+bio,RING:C1CCCCN1,FG:lactam,15
+bio,RING:C1CCCCN1,FG:piperidine,15
+bio,RING:C1NCc2ccccc2N1,FG:lactam,42
+bio,RING:C1NCc2ccccc2N1,FG:urea,42
+bio,RING:C1NCc2ccccc2N1,FG:biaryl,42
+bio,RING:C1NCc2ccccc2N1,PROP:hba<=4,42
+bio,RING:C1NCc2ccccc2N1,PROP:aromatic_rings=3,42
+bio,RING:C1NCc2ccccc2N1,BREADTH:selective(1),42
+bio,RING:c1ccc2c(c1)CCCO2,FG:aryl_ether,29
+bio,RING:c1ccc2c(c1)ncc1ccsc12,FG:aminopyridine_like,26
+bio,RING:c1ccc2c(c1)ncc1ccsc12,FG:pyridine_N,26
+bio,RING:c1ccc2c(c1)ncc1ccsc12,TARGET:Serine/threonine-protein kinase pim-2,26
+bio,RING:c1ccc2c(c1)ncc1ccsc12,BREADTH:selective(1),26
+bio,RING:c1ccc2c(c1)OCCc1ccsc1-2,FG:aryl_ether,40
+bio,RING:c1ccc2c(c1)OCCc1ccsc1-2,BREADTH:selective(1),40
+bio,RING:C1CC2=CCC3=C(CCC4CCCC34)C2CO1,FG:ester,45
+bio,RING:C1CC2=CCC3=C(CCC4CCCC34)C2CO1,FG:michael_acceptor,45
+bio,RING:c1ncc2nccc2n1,FG:pyridine_N,18
+bio,RING:c1cnc2nccn2c1,FG:pyridine_N,32
+bio,RING:c1ccc2c(c1)CCc1cnnc1-2,FG:amide,31
+bio,RING:c1ccc2c(c1)CCc1cnnc1-2,FG:aminopyridine_like,31
+bio,RING:c1ccc2c(c1)CCc1cnnc1-2,FG:pyridine_N,31
+bio,RING:c1ccc2c(c1)CCc1cnnc1-2,FG:biaryl,31
+bio,RING:c1ccc2c(c1)CCc1cnnc1-2,RING:c1ccncc1,31
+bio,RING:c1ccc2c(c1)CCc1cnnc1-2,PROP:aromatic_rings=4,31
+bio,RING:c1ncc2c[nH]nc2n1,FG:aminopyridine_like,22
+bio,RING:c1ncc2c[nH]nc2n1,FG:pyridine_N,22
+bio,RING:c1ncc2c[nH]nc2n1,FG:NH_heteroaromatic,22
+bio,RING:C1CCCCCN1,FG:amide,36
+bio,RING:C1CCCCCN1,FG:lactam,36
+bio,RING:C1CCCCCN1,PROP:hbd>=3,36
+bio,RING:c1cc2n(n1)CCC2,FG:pyridine_N,22
+bio,RING:c1cc2n(n1)CCC2,FG:biaryl,22
+bio,RING:c1cc2n(n1)CCC2,RING:c1ccncc1,22
+bio,RING:c1coc2ccsc2c1,FG:morpholine,36
+bio,RING:c1coc2ccsc2c1,RING:C1COCCN1,36
+bio,RING:c1coc2ccsc2c1,PROP:hbd=0-1,36
+bio,RING:C1COc2ccccc2-n2cccc21,FG:aryl_ether,41
+bio,RING:C1COc2ccccc2-n2cccc21,RING:c1ccccc1,41
+bio,RING:C1COc2ccccc2-n2cccc21,PROP:hbd=0-1,41
+bio,RING:c1ccc2c(c1)ccc1cc[nH]cc12,FG:NH_heteroaromatic,36
+bio,RING:c1ccc2c(c1)ccc1cc[nH]cc12,PROP:hba<=4,36
+bio,RING:c1cc2n(n1)CCNC2,FG:pyridine_N,18
+bio,RING:c1ncc2nnnc2n1,FG:aminopyridine_like,32
+bio,RING:c1ncc2nnnc2n1,FG:pyridine_N,32
+bio,RING:c1ncc2nnnc2n1,FG:imidazole_like,32
+bio,RING:C1CCCO1,FG:ester,33
+bio,RING:c1ncc2c3c([nH]c2n1)CCCC3,FG:amide,30
+bio,RING:c1ncc2c3c([nH]c2n1)CCCC3,FG:basic_aliphatic_amine,30
+bio,RING:c1ncc2c3c([nH]c2n1)CCCC3,FG:piperidine,30
+bio,RING:c1ncc2c3c([nH]c2n1)CCCC3,FG:aminopyridine_like,30
+bio,RING:c1ncc2c3c([nH]c2n1)CCCC3,FG:pyridine_N,30
+bio,RING:c1ncc2c3c([nH]c2n1)CCCC3,FG:NH_heteroaromatic,30
+bio,RING:c1ncc2c3c([nH]c2n1)CCCC3,RING:c1ccccc1,30
+bio,RING:c1ncc2c3c([nH]c2n1)CCCC3,RING:C1CCNCC1,30
+bio,RING:c1ncc2c3c([nH]c2n1)CCCC3,TARGET:LIM domain kinase 2,30
+bio,RING:c1ncc2c3c([nH]c2n1)CCCC3,BREADTH:selective(1),30
+bio,RING:c1ncn2nccc2n1,FG:aminopyridine_like,32
+bio,RING:c1ncn2nccc2n1,FG:pyridine_N,32
+bio,RING:c1ncn2nccc2n1,RING:c1ccccc1,32
+bio,RING:c1ccc2c(c1)ccc1n[nH]cn12,FG:imidazole_like,35
+bio,RING:c1ccc2c(c1)ccc1n[nH]cn12,FG:NH_heteroaromatic,35
+bio,RING:c1ccc2n[nH]cc2c1,FG:NH_heteroaromatic,28
+bio,RING:C1NCc2ncccc2N1,FG:lactam,32
+bio,RING:C1NCc2ncccc2N1,FG:urea,32
+bio,RING:C1NCc2ncccc2N1,FG:pyridine_N,32
+bio,RING:C1NCc2ncccc2N1,RING:c1ccccc1,32
+bio,RING:C1NCc2ncccc2N1,PROP:aromatic_rings=3,32
+bio,RING:C1NCCn2c1cc1ccccc12,FG:amide,31
+bio,RING:C1NCCn2c1cc1ccccc12,FG:lactam,31
+bio,RING:C1=CNC=NC1,FG:michael_acceptor,33
+bio,RING:C1OC2CNC1C2,FG:morpholine,18
+bio,RING:C1OC2CNC1C2,FG:pyrrolidine,18
+bio,RING:C1OC2CNC1C2,FG:pyridine_N,18
+bio,RING:c1cnc2ccnc2c1,FG:pyridine_N,25
+bio,RING:c1cnc2[nH]ccnc2c1,FG:aryl_ether,32
+bio,RING:c1cnc2[nH]ccnc2c1,FG:pyridine_N,32
+bio,RING:c1cnc2[nH]ccnc2c1,FG:NH_heteroaromatic,32
+bio,RING:c1cnc2[nH]ccnc2c1,RING:c1ccccc1,32
+bio,RING:C1COc2ccccc2N1,FG:amide,14
+bio,RING:C1COc2ccccc2N1,FG:lactam,14
+bio,RING:C1COc2ccccc2N1,FG:aryl_ether,14
+bio,RING:c1cnc2ncnn2c1,FG:pyridine_N,23
+bio,RING:c1cnc2ncnn2c1,FG:imidazole_like,23
+bio,RING:c1cnc2ncnn2c1,RING:c1ccccc1,23
+bio,RING:c1nnn[nH]1,FG:imidazole_like,17
+bio,RING:c1nnn[nH]1,FG:NH_heteroaromatic,17
+bio,RING:c1nc2cnc3scnc3c2n1,FG:aminopyridine_like,28
+bio,RING:c1nc2cnc3scnc3c2n1,FG:pyridine_N,28
+bio,RING:c1nc2cnc3scnc3c2n1,FG:imidazole_like,28
+bio,RING:c1cc2cc[nH]c2cn1,FG:pyridine_N,25
+bio,RING:c1cc2cc[nH]c2cn1,FG:NH_heteroaromatic,25
+bio,RING:c1cnc2nccnc2c1,FG:pyridine_N,18
+bio,RING:c1cnc2cc[nH]c2c1,FG:pyridine_N,22
+bio,RING:c1cnc2cc[nH]c2c1,FG:NH_heteroaromatic,22
+bio,RING:C1CNSC1,FG:sulfonamide,28
+bio,RING:C1NCCc2cscc21,FG:amide,28
+bio,RING:C1NCCc2cscc21,FG:lactam,28
+bio,RING:C1NCCc2cscc21,FG:thioether,28
+bio,RING:C1NCCc2cscc21,FG:NH_heteroaromatic,28
+bio,RING:C1NCCc2cscc21,FG:biaryl,28
+bio,RING:C1NCCc2cscc21,RING:c1cn[nH]c1,28
+bio,RING:c1cc[se]c1,FG:amide,31
+bio,RING:c1cc[se]c1,FG:lactam,31
+bio,RING:c1cc[se]c1,FG:phenol,31
+bio,RING:c1cc[se]c1,FG:biaryl,31
+bio,RING:c1cc[se]c1,FG:michael_acceptor,31
+bio,RING:c1cc[se]c1,RING:c1ccccc1,31
+bio,RING:c1cc[se]c1,RING:C1Cc2ccccc2N1,31
+bio,RING:c1cc[se]c1,TARGET:Serine/threonine-protein kinase Chk1,31
+bio,RING:c1cc[se]c1,BREADTH:selective(1),31
+bio,RING:C1=CCCC=C1,FG:amide,22
+bio,RING:C1=CCCC=C1,TARGET:Ribosomal protein S6 kinase beta-1,22
+bio,RING:C1=CCCC=C1,BREADTH:selective(1),22
+bio,RING:C1C=CCCOCc2ccccc2C=CCCC1,FG:ester,28
+bio,RING:C1C=CCCOCc2ccccc2C=CCCC1,FG:phenol,28
+bio,RING:C1C=CCCOCc2ccccc2C=CCCC1,FG:michael_acceptor,28
+bio,RING:C1C=CCCOCc2ccccc2C=CCCC1,PROP:aromatic_rings<=2,28
+bio,RING:c1ccc2c(c1)[nH]c1ncncc12,FG:pyridine_N,22
+bio,RING:c1ccc2c(c1)[nH]c1ncncc12,FG:NH_heteroaromatic,22
+bio,RING:C1CNNC1,RING:c1ccccc1,26
+bio,RING:c1n[nH]cn1,FG:imidazole_like,26
+bio,RING:c1n[nH]cn1,FG:NH_heteroaromatic,26
+bio,RING:c1n[nH]cn1,FG:biaryl,26
+bio,RING:c1ncc2c3c(sc2n1)CCCC3,FG:pyridine_N,11
+bio,RING:c1ncc2c3c(sc2n1)CCCC3,POTENCY:best_pchembl<6,11
+bio,RING:c1cc2n[nH]cc2cn1,FG:pyridine_N,25
+bio,RING:c1cc2n[nH]cc2cn1,FG:NH_heteroaromatic,25
+bio,RING:c1cc2n[nH]cc2cn1,BREADTH:selective(1),25
+bio,RING:c1cnc2ncncc2n1,FG:pyridine_N,19
+bio,RING:c1ccc2c(c1)COCO2,FG:amide,28
+bio,RING:c1ccc2c(c1)COCO2,FG:fluorine,28
+bio,RING:c1ccc2c(c1)COCO2,FG:aryl_fluoride,28
+bio,RING:c1ccc2c(c1)COCO2,FG:aryl_ether,28
+bio,RING:c1cc2ccc3ncnc3c2cn1,FG:chlorine,29
+bio,RING:c1cc2ccc3ncnc3c2cn1,FG:aryl_chloride,29
+bio,RING:c1cc2ccc3ncnc3c2cn1,FG:phenol,29
+bio,RING:c1cc2ccc3ncnc3c2cn1,FG:diarylamine_NH,29
+bio,RING:c1cc2ccc3ncnc3c2cn1,FG:anilino_heteroaryl,29
+bio,RING:c1cc2ccc3ncnc3c2cn1,FG:aminopyridine_like,29
+bio,RING:c1cc2ccc3ncnc3c2cn1,FG:pyridine_N,29
+bio,RING:c1cc2ccc3ncnc3c2cn1,FG:imidazole_like,29
+bio,RING:c1cc2ccc3ncnc3c2cn1,RING:c1ccccc1,29
+bio,RING:c1ccc2c(c1)CCn1nccc1N2,FG:amide,29
+bio,RING:c1ccc2c(c1)CCn1nccc1N2,FG:aryl_ether,29
+bio,RING:c1ccc2c(c1)CCn1nccc1N2,FG:diarylamine_NH,29
+bio,RING:c1ccc2c(c1)CCn1nccc1N2,FG:anilino_heteroaryl,29
+bio,RING:c1ccc2c(c1)CCn1nccc1N2,FG:aminopyridine_like,29
+bio,RING:c1ccc2c(c1)CCn1nccc1N2,FG:biaryl,29
+bio,RING:c1ccc2c(c1)CCn1nccc1N2,RING:c1ccccc1,29
+bio,RING:c1ccc2c(c1)CCn1nccc1N2,TARGET:Tyrosine-protein kinase Lck,29
+bio,RING:c1ccc2c(c1)CCn1nccc1N2,POTENCY:best_pchembl>=8,29
+bio,RING:C1CCSc2ccccc2N1,FG:amide,16
+bio,RING:C1CCSc2ccccc2N1,FG:lactam,16
+bio,RING:C1CCSc2ccccc2N1,RING:c1ccccc1,16
+bio,RING:c1ncc2scnc2n1,FG:pyridine_N,17
+bio,RING:c1cc2[nH]ncc2s1,FG:NH_heteroaromatic,25
+bio,RING:c1cc2[nH]ncc2s1,PROP:hbd>=3,25
+bio,RING:c1ccc2c3c([nH]c2c1)CNCC3,FG:basic_aliphatic_amine,21
+bio,RING:c1ccc2c3c([nH]c2c1)CNCC3,FG:NH_heteroaromatic,21
+bio,RING:c1ccc2c3c([nH]c2c1)CNCC3,PROP:hba<=4,21
+bio,RING:c1ncc2c(n1)NCC2,FG:aminopyrimidine,20
+bio,RING:c1ncc2c(n1)NCC2,FG:aminopyridine_like,20
+bio,RING:c1ncc2c(n1)NCC2,FG:pyridine_N,20
+bio,RING:c1c[nH]c2ncncc2c1,FG:amide,24
+bio,RING:c1c[nH]c2ncncc2c1,FG:pyridine_N,24
+bio,RING:c1c[nH]c2ncncc2c1,FG:NH_heteroaromatic,24
+bio,RING:c1c[nH]c2ncncc2c1,RING:c1ccccc1,24
+bio,RING:c1c[nH]c2ncncc2c1,PROP:psa>120,24
+bio,RING:C1NCCc2nccc21,FG:amide,14
+bio,RING:C1NCCc2nccc21,FG:lactam,14
+bio,RING:C1NCCc2nccc21,FG:pyridine_N,14
+bio,RING:C1NCCc2nccc21,FG:biaryl,14
+bio,RING:C1NCCc2nccc21,PROP:mol_weight<=350,14
+bio,RING:C1CCCc2ncsc21,PROP:hbd=0-1,23
+bio,RING:C1CCCc2ncsc21,PROP:rtb<=3,23
+bio,RING:C1CC2CNCC2N1,FG:basic_aliphatic_amine,20
+bio,RING:C1CC2CNCC2N1,FG:pyrrolidine,20
+bio,RING:C1CC2CNCC2N1,FG:aminopyridine_like,20
+bio,RING:C1CC2CNCC2N1,FG:pyridine_N,20
+bio,RING:C1CC2CNCC2N1,FG:biaryl,20
+bio,RING:C1CC2CNCC2N1,RING:c1ccccc1,20
+bio,RING:C1CC2CNCC2N1,RING:c1ncc2ncoc2n1,20
+bio,RING:C1CC2CNCC2N1,PROP:hbd=0-1,20
+bio,RING:C1CC2CNCC2N1,TARGET:Adenosine kinase,20
+bio,RING:C1CC2CNCC2N1,BREADTH:selective(1),20
+bio,RING:C1=CCOCc2cccc(c2)-c2ccnc(n2)Nc2cccc(c2)COC1,FG:diarylamine_NH,21
+bio,RING:C1=CCOCc2cccc(c2)-c2ccnc(n2)Nc2cccc(c2)COC1,FG:anilino_heteroaryl,21
+bio,RING:C1=CCOCc2cccc(c2)-c2ccnc(n2)Nc2cccc(c2)COC1,FG:aminopyrimidine,21
+bio,RING:C1=CCOCc2cccc(c2)-c2ccnc(n2)Nc2cccc(c2)COC1,FG:aminopyridine_like,21
+bio,RING:C1=CCOCc2cccc(c2)-c2ccnc(n2)Nc2cccc(c2)COC1,FG:pyridine_N,21
+bio,RING:C1=CCOCc2cccc(c2)-c2ccnc(n2)Nc2cccc(c2)COC1,PROP:aromatic_rings=3,21
+bio,RING:C1=CCOCc2cccc(c2)-c2ccnc(n2)Nc2cccc(c2)COC1,TARGET:Non-receptor tyrosine-protein kinase TYK2,21
+bio,RING:C1=CCOCc2cccc(c2)-c2ccnc(n2)Nc2cccc(c2)COC1,BREADTH:selective(1),21
+bio,RING:C1CCOc2ccccc2N1,FG:amide,9
+bio,RING:C1CCOc2ccccc2N1,FG:lactam,9
+bio,RING:C1CCOc2ccccc2N1,FG:aryl_ether,9
+bio,RING:c1cnc2ncc[nH]c2c1,FG:aryl_ether,23
+bio,RING:c1cnc2ncc[nH]c2c1,FG:pyridine_N,23
+bio,RING:c1cnc2ncc[nH]c2c1,FG:NH_heteroaromatic,23
+bio,RING:c1cnc2ncc[nH]c2c1,RING:c1ccccc1,23
+bio,RING:C1NCCc2[nH]c3c(c21)CCc1cnccc1-3,FG:amide,23
+bio,RING:C1NCCc2[nH]c3c(c21)CCc1cnccc1-3,FG:lactam,23
+bio,RING:C1NCCc2[nH]c3c(c21)CCc1cnccc1-3,FG:pyridine_N,23
+bio,RING:C1NCCc2[nH]c3c(c21)CCc1cnccc1-3,FG:NH_heteroaromatic,23
+bio,RING:C1NCCc2[nH]c3c(c21)CCc1cnccc1-3,FG:biaryl,23
+bio,RING:C1NCCc2[nH]c3c(c21)CCc1cnccc1-3,PROP:aromatic_rings=3,23
+bio,RING:C1OCc2ccccc21,FG:ester,15
+bio,RING:c1cc2nc[nH]c2cn1,FG:pyridine_N,19
+bio,RING:c1cc2nc[nH]c2cn1,FG:imidazole_like,19
+bio,RING:c1cc2nc[nH]c2cn1,FG:NH_heteroaromatic,19
+bio,RING:c1cc2nc[nH]c2cn1,BREADTH:selective(1),19
+bio,RING:C1Cc2c(ccc3ncsc23)N1,FG:amide,25
+bio,RING:C1Cc2c(ccc3ncsc23)N1,FG:lactam,25
+bio,RING:C1Nc2cccc3cccc1c23,FG:amide,25
+bio,RING:C1Nc2cccc3cccc1c23,FG:lactam,25
+bio,RING:C1Nc2cccc3cccc1c23,PROP:hba<=4,25
+bio,RING:C1Nc2cccc3cccc1c23,PROP:aromatic_rings=3,25
+bio,RING:c1ccc2c(c1)CSN2,FG:sulfonamide,25
+bio,RING:c1ccc2c(c1)CSN2,FG:pyridine_N,25
+bio,RING:C1NCc2c1c1c3ccccc3n3c1c1c2c2ccccc2n1C1CCC3O1,FG:amide,21
+bio,RING:C1NCc2c1c1c3ccccc3n3c1c1c2c2ccccc2n1C1CCC3O1,FG:lactam,21
+bio,RING:C1NCc2c1c1c3ccccc3n3c1c1c2c2ccccc2n1C1CCC3O1,PROP:aromatic_rings>=5,21
+bio,RING:c1ccc2c(c1)sc1nccn12,FG:imidazole_like,19
+bio,RING:c1ccc2c[nH]ccc2c1,FG:NH_heteroaromatic,8
+bio,RING:c1ccc2c[nH]ccc2c1,PROP:hba<=4,8
+bio,RING:C1CCOc2ccccc21,FG:aryl_ether,20
+bio,RING:C1Nc2cncc(n2)OCC=CCOc2ccccc2N1,FG:lactam,21
+bio,RING:C1Nc2cncc(n2)OCC=CCOc2ccccc2N1,FG:urea,21
+bio,RING:C1Nc2cncc(n2)OCC=CCOc2ccccc2N1,FG:diaryl_urea,21
+bio,RING:C1Nc2cncc(n2)OCC=CCOc2ccccc2N1,FG:nitrile,21
+bio,RING:C1Nc2cncc(n2)OCC=CCOc2ccccc2N1,FG:aryl_ether,21
+bio,RING:C1Nc2cncc(n2)OCC=CCOc2ccccc2N1,FG:pyridine_N,21
+bio,RING:C1Nc2cncc(n2)OCC=CCOc2ccccc2N1,TARGET:Serine/threonine-protein kinase Chk1,21
+bio,RING:C1Nc2cncc(n2)OCC=CCOc2ccccc2N1,POTENCY:best_pchembl>=8,21
+bio,RING:C1Nc2cncc(n2)OCC=CCOc2ccccc2N1,BREADTH:selective(1),21
+bio,RING:c1cnc2[nH]ncc2n1,FG:pyridine_N,12
+bio,RING:c1cnc2[nH]ncc2n1,FG:NH_heteroaromatic,12
+bio,RING:c1cnc2[nH]ncc2n1,FG:biaryl,12
+bio,RING:c1cnc2[nH]ncc2n1,PROP:psa>120,12
+bio,RING:c1cnc2[nH]ncc2n1,PROP:hbd>=3,12
+bio,RING:c1cc2cc3c(nc2s1)CCCCCC3,FG:amide,20
+bio,RING:c1cc2cc3c(nc2s1)CCCCCC3,FG:aniline_NH2,20
+bio,RING:c1cc2cc3c(nc2s1)CCCCCC3,FG:pyridine_N,20
+bio,RING:c1ncn2c1CNCC2,FG:amide,9
+bio,RING:c1ncn2c1CNCC2,FG:tertiary_amide,9
+bio,RING:c1ncn2c1CNCC2,FG:fluorine,9
+bio,RING:c1ncn2c1CNCC2,FG:aryl_fluoride,9
+bio,RING:c1ncn2c1CNCC2,FG:imidazole_like,9
+bio,RING:c1ncn2c1CNCC2,FG:biaryl,9
+bio,RING:c1ncn2c1CNCC2,RING:c1ccccc1,9
+bio,RING:c1ncn2c1CNCC2,TARGET:Mitogen-activated protein kinase 14,9
+bio,RING:c1ncn2c1CNCC2,POTENCY:best_pchembl=6-8,9
+bio,RING:c1ncn2c1CNCC2,BREADTH:selective(1),9
+bio,RING:C1CNc2ccccc2CCN1,FG:amide,20
+bio,RING:C1CNc2ccccc2CCN1,FG:lactam,20
+bio,RING:C1CNc2ccccc2CCN1,FG:aliphatic_hydroxyl,20
+bio,RING:C1CNc2ccccc2CCN1,PROP:aromatic_rings<=2,20
+bio,RING:C1NCc2c1c1c3ccccc3[nH]c1c1nc3ccccc3c21,FG:amide,17
+bio,RING:C1NCc2c1c1c3ccccc3[nH]c1c1nc3ccccc3c21,FG:lactam,17
+bio,RING:C1NCc2c1c1c3ccccc3[nH]c1c1nc3ccccc3c21,FG:NH_heteroaromatic,17
+bio,RING:C1NCc2c1c1c3ccccc3[nH]c1c1nc3ccccc3c21,PROP:aromatic_rings>=5,17
+bio,RING:c1ccc2cc3ncccc3cc2c1,FG:nitrile,23
+bio,RING:c1ccc2cc3ncccc3cc2c1,FG:aryl_methyl_ether,23
+bio,RING:c1ccc2cc3ncccc3cc2c1,FG:aryl_ether,23
+bio,RING:c1ccc2cc3ncccc3cc2c1,FG:diarylamine_NH,23
+bio,RING:c1ccc2cc3ncccc3cc2c1,FG:pyridine_N,23
+bio,RING:c1ccc2cc3ncccc3cc2c1,RING:c1ccccc1,23
+bio,RING:c1ccc2c(c1)nc1cnccc12,FG:pyridine_N,18
+bio,RING:c1ccc2c(c1)nc1cnccc12,PROP:aromatic_rings=3,18
+bio,RING:c1ncc2ncoc2n1,FG:aminopyridine_like,23
+bio,RING:c1ncc2ncoc2n1,FG:pyridine_N,23
+bio,RING:c1ncc2ncoc2n1,FG:biaryl,23
+bio,RING:c1ncc2ncoc2n1,RING:c1ccccc1,23
+bio,RING:c1ncc2ncoc2n1,PROP:hbd=0-1,23
+bio,RING:c1ncc2ncoc2n1,TARGET:Adenosine kinase,23
+bio,RING:c1ncc2ncoc2n1,BREADTH:selective(1),23
+bio,RING:C1Nc2cncc(n2)OCCCCOc2ccccc2N1,FG:lactam,20
+bio,RING:C1Nc2cncc(n2)OCCCCOc2ccccc2N1,FG:urea,20
+bio,RING:C1Nc2cncc(n2)OCCCCOc2ccccc2N1,FG:diaryl_urea,20
+bio,RING:C1Nc2cncc(n2)OCCCCOc2ccccc2N1,FG:aryl_ether,20
+bio,RING:C1Nc2cncc(n2)OCCCCOc2ccccc2N1,FG:pyridine_N,20
+bio,RING:C1Nc2cncc(n2)OCCCCOc2ccccc2N1,TARGET:Serine/threonine-protein kinase Chk1,20
+bio,RING:c1nncc2nncc12,FG:amide,19
+bio,RING:c1nncc2nncc12,FG:pyridine_N,19
+bio,RING:c1nncc2nncc12,FG:biaryl,19
+bio,RING:c1nncc2nncc12,RING:c1ccccc1,19
+bio,RING:c1nncc2nncc12,PROP:alogp=3.5-5,19
+bio,RING:c1nncc2nncc12,PROP:psa=60-90,19
+bio,RING:c1nncc2nncc12,PROP:hba=5-6,19
+bio,RING:c1nncc2nncc12,PROP:aromatic_rings=4,19
+bio,RING:c1nncc2nncc12,TARGET:Mitogen-activated protein kinase 14,19
+bio,RING:c1ccc2c(c1)Cc1ccccc1O2,FG:aryl_ether,19
+bio,RING:c1ccc2nc[nH]cc2c1,FG:pyridine_N,8
+bio,RING:c1ccc2nc[nH]cc2c1,FG:NH_heteroaromatic,8
+bio,RING:c1nc2ncncc2[nH]1,FG:fluorine,22
+bio,RING:c1nc2ncncc2[nH]1,FG:imidazole_like,22
+bio,RING:c1nc2ncncc2[nH]1,FG:NH_heteroaromatic,22
+bio,RING:c1nc2ncncc2[nH]1,RING:c1ccccc1,22
+bio,RING:c1ncc2c(n1)CSC2,FG:aminopyridine_like,22
+bio,RING:c1ncc2c(n1)CSC2,FG:pyridine_N,22
+bio,RING:c1ccc2c(c1)CNc1cncnc1O2,FG:aryl_ether,13
+bio,RING:c1ccc2c(c1)CNc1cncnc1O2,FG:pyridine_N,13
+bio,RING:c1ccc2c(c1)CNc1cncnc1O2,RING:c1ccccc1,13
+bio,RING:c1ccc2c(c1)CNc1cncnc1O2,PROP:hbd>=3,13
+bio,RING:C1Cc2ccccc2C1,FG:phenol,19
+bio,RING:C1Cc2ccccc2C1,FG:michael_acceptor,19
+bio,RING:C1Cc2ccccc2C1,RING:c1ccccc1,19
+bio,RING:C1Cc2ccccc2C1,PROP:rtb<=3,19
+bio,RING:C1NCCc2ncsc21,FG:amide,12
+bio,RING:C1NCCc2ncsc21,FG:lactam,12
+bio,RING:C1NCCc2ncsc21,FG:aminopyridine_like,12
+bio,RING:c1ccc2[nH]ccnc2c1,FG:pyridine_N,18
+bio,RING:c1ccc2[nH]ccnc2c1,FG:NH_heteroaromatic,18
+bio,RING:c1ccc2[nH]ccnc2c1,PROP:psa=60-90,18
+bio,RING:c1ccc2[nH]ccnc2c1,PROP:hbd=2,18
+bio,RING:c1cc2c(cn1)ncc1ncnc12,FG:pyridine_N,20
+bio,RING:c1cc2c(cn1)ncc1ncnc12,FG:imidazole_like,20
+bio,RING:c1cc2c(cn1)ncc1ncnc12,FG:biaryl,20
+bio,RING:c1cc2c(cn1)ncc1ncnc12,PROP:aromatic_rings>=5,20
+bio,RING:C1NCc2c1c1c3ccccc3n3c1c1c2c2ccccc2n1CCC3,FG:amide,21
+bio,RING:C1NCc2c1c1c3ccccc3n3c1c1c2c2ccccc2n1CCC3,FG:lactam,21
+bio,RING:C1NCc2c1c1c3ccccc3n3c1c1c2c2ccccc2n1CCC3,FG:aliphatic_hydroxyl,21
+bio,RING:C1NCc2c1c1c3ccccc3n3c1c1c2c2ccccc2n1CCC3,PROP:aromatic_rings>=5,21
+bio,RING:c1cnc2ncccc2c1,FG:pyridine_N,8
+bio,RING:c1cnc2ncccc2c1,FG:biaryl,8
+bio,RING:c1cnc2ncccc2c1,RING:c1ccccc1,8
+bio,RING:c1ncc2[nH]ccc2n1,FG:pyridine_N,10
+bio,RING:c1ncc2[nH]ccc2n1,FG:NH_heteroaromatic,10
+bio,RING:c1nc2[nH]ccc2c[nH]1,FG:pyridine_N,18
+bio,RING:c1nc2[nH]ccc2c[nH]1,FG:NH_heteroaromatic,18
+bio,RING:c1nc2[nH]ccc2c[nH]1,FG:biaryl,18
+bio,RING:C1C=CCC=C1,FG:michael_acceptor,14
+bio,RING:C1C=CCC=C1,PROP:aromatic_rings<=2,14
+bio,RING:C1C=CCC=C1,POTENCY:best_pchembl<6,14
+bio,RING:c1c[nH]c2ccnc-2n1,FG:pyridine_N,21
+bio,RING:c1c[nH]c2ccnc-2n1,FG:NH_heteroaromatic,21
+bio,RING:c1c[nH]c2ccnc-2n1,PROP:mol_weight<=350,21
+bio,RING:c1c[nH]c2ccnc-2n1,PROP:aromatic_rings<=2,21
+bio,RING:C1NCc2c1c1c3ccccc3n3c1c1c2c2ccccc2n1C1CCCC3O1,FG:amide,15
+bio,RING:C1NCc2c1c1c3ccccc3n3c1c1c2c2ccccc2n1C1CCCC3O1,FG:lactam,15
+bio,RING:C1NCc2c1c1c3ccccc3n3c1c1c2c2ccccc2n1C1CCCC3O1,PROP:aromatic_rings>=5,15
+bio,RING:C1NCCc2ccccc21,BREADTH:selective(1),10
+bio,RING:C1CN2CCC1CC2,FG:basic_aliphatic_amine,15
+bio,RING:C1CN2CCC1CC2,FG:piperidine,15
+bio,RING:c1nc2ccsc2c[nH]1,FG:pyridine_N,12
+bio,RING:c1nc2ccsc2c[nH]1,FG:NH_heteroaromatic,12
+bio,RING:C1NCCNc2c1sc1ccc3ncccc3c21,FG:amide,12
+bio,RING:C1NCCNc2c1sc1ccc3ncccc3c21,FG:lactam,12
+bio,RING:C1NCCNc2c1sc1ccc3ncccc3c21,FG:pyridine_N,12
+bio,RING:C1NCCNc2c1sc1ccc3ncccc3c21,PROP:hbd=2,12
+bio,RING:C1NCCNc2c1sc1ccc3ncccc3c21,PROP:rtb<=3,12
+bio,RING:c1ccc2c(c1)nc1ncc3cncnc3n12,FG:diarylamine_NH,17
+bio,RING:c1ccc2c(c1)nc1ncc3cncnc3n12,FG:anilino_heteroaryl,17
+bio,RING:c1ccc2c(c1)nc1ncc3cncnc3n12,FG:aminopyrimidine,17
+bio,RING:c1ccc2c(c1)nc1ncc3cncnc3n12,FG:aminopyridine_like,17
+bio,RING:c1ccc2c(c1)nc1ncc3cncnc3n12,FG:pyridine_N,17
+bio,RING:c1ccc2c(c1)nc1ncc3cncnc3n12,FG:imidazole_like,17
+bio,RING:c1ccc2c(c1)nc1ncc3cncnc3n12,FG:biaryl,17
+bio,RING:c1ccc2c(c1)nc1ncc3cncnc3n12,RING:c1ccccc1,17
+bio,RING:c1ccc2c(c1)nc1ncc3cncnc3n12,PROP:hbd=0-1,17
+bio,RING:c1ccc2c(c1)nc1ncc3cncnc3n12,PROP:aromatic_rings>=5,17
+bio,RING:C1Nc2cncc(n2)OCCC=CCOc2ccccc2N1,FG:lactam,19
+bio,RING:C1Nc2cncc(n2)OCCC=CCOc2ccccc2N1,FG:urea,19
+bio,RING:C1Nc2cncc(n2)OCCC=CCOc2ccccc2N1,FG:diaryl_urea,19
+bio,RING:C1Nc2cncc(n2)OCCC=CCOc2ccccc2N1,FG:aryl_ether,19
+bio,RING:C1Nc2cncc(n2)OCCC=CCOc2ccccc2N1,FG:pyridine_N,19
+bio,RING:C1Nc2cncc(n2)OCCC=CCOc2ccccc2N1,PROP:aromatic_rings<=2,19
+bio,RING:C1Nc2cncc(n2)OCCC=CCOc2ccccc2N1,TARGET:Serine/threonine-protein kinase Chk1,19
+bio,RING:C1Nc2cncc(n2)OCCC=CCOc2ccccc2N1,BREADTH:selective(1),19
+bio,RING:C1NCCNc2c1sc1ccccc21,FG:amide,15
+bio,RING:C1NCCNc2c1sc1ccccc21,FG:lactam,15
+bio,RING:c1cc2nccnc2cn1,FG:pyridine_N,12
+bio,RING:c1cc2nccnc2cn1,FG:biaryl,12
+bio,RING:c1cc2nccnc2cn1,RING:c1ccccc1,12
+bio,RING:C1CC2OCC3=C(Cc4ccccc4C3)C2O1,FG:ester,15
+bio,RING:C1CC2OCC3=C(Cc4ccccc4C3)C2O1,FG:michael_acceptor,15
+bio,RING:C1CC2OCC3=C(Cc4ccccc4C3)C2O1,PROP:aromatic_rings<=2,15
+bio,RING:c1cc2ccnc2cn1,FG:pyridine_N,8
+bio,RING:c1cc2ccnc2cn1,FG:biaryl,8
+bio,RING:c1ccc2cccc-2cc1,FG:amide,18
+bio,RING:c1ccc2cccc-2cc1,FG:lactam,18
+bio,RING:c1ccc2cccc-2cc1,FG:michael_acceptor,18
+bio,RING:c1ccc2cccc-2cc1,PROP:aromatic_rings<=2,18
+bio,RING:c1nnc2c1CNCC2,FG:amide,12
+bio,RING:c1nnc2c1CNCC2,FG:tertiary_amide,12
+bio,RING:c1nnc2c1CNCC2,FG:chlorine,12
+bio,RING:c1nnc2c1CNCC2,FG:aryl_chloride,12
+bio,RING:c1nnc2c1CNCC2,FG:biaryl,12
+bio,RING:c1nnc2c1CNCC2,RING:c1ccccc1,12
+bio,RING:c1nnc2c1CNCC2,PROP:hbd=0-1,12
+bio,RING:c1nnc2c1CNCC2,TARGET:Mitogen-activated protein kinase 14,12
+bio,RING:c1nnc2c1CNCC2,POTENCY:best_pchembl=6-8,12
+bio,RING:c1nnc2c1CNCC2,BREADTH:selective(1),12
+bio,RING:C1CCCc2cscc21,FG:biaryl,16
+bio,RING:c1cc[nH]nc1,FG:pyridine_N,10
+bio,RING:c1cc[nH]nc1,FG:NH_heteroaromatic,10
+bio,RING:c1cc[nH]nc1,FG:biaryl,10
+bio,RING:c1cc2c3c(c1)ccn3CCNC2,FG:amide,16
+bio,RING:c1cc2c3c(c1)ccn3CCNC2,FG:lactam,16
+bio,RING:c1cc2c3c(c1)ccn3CCNC2,FG:michael_acceptor,16
+bio,RING:c1cc2c3c(c1)ccn3CCNC2,RING:C1C=CCN1,16
+bio,RING:c1cc2c3c(c1)ccn3CCNC2,PROP:hbd=0-1,16
+bio,RING:c1cc2c3c(c1)ccn3CCNC2,PROP:rtb<=3,16
+bio,RING:c1cc2c3c(c1)ccn3CCNC2,TARGET:Glycogen synthase kinase-3 beta,16
+bio,RING:c1c[nH]ccn1,FG:basic_aliphatic_amine,8
+bio,RING:c1c[nH]ccn1,FG:piperidine,8
+bio,RING:c1c[nH]ccn1,FG:pyridine_N,8
+bio,RING:c1c[nH]ccn1,FG:NH_heteroaromatic,8
+bio,RING:c1c[nH]ccn1,FG:biaryl,8
+bio,RING:c1c[nH]ccn1,RING:c1ccccc1,8
+bio,RING:c1c[nH]ccn1,RING:C1CCNCC1,8
+bio,RING:c1c[nH]ccn1,RING:c1ccc2nc[nH]c2c1,8
+bio,RING:c1c[nH]ccn1,PROP:aromatic_rings>=5,8
+bio,RING:c1cnc2nnnc2c1,FG:pyridine_N,12
+bio,RING:c1cnc2nnnc2c1,FG:biaryl,12
+bio,RING:c1cnc2nnnc2c1,RING:c1ccccc1,12
+bio,RING:C1Cc2cncnc2-c2ccccc2N1,FG:chlorine,11
+bio,RING:C1Cc2cncnc2-c2ccccc2N1,FG:aryl_chloride,11
+bio,RING:C1Cc2cncnc2-c2ccccc2N1,FG:basic_aliphatic_amine,11
+bio,RING:C1Cc2cncnc2-c2ccccc2N1,FG:diarylamine_NH,11
+bio,RING:C1Cc2cncnc2-c2ccccc2N1,FG:anilino_heteroaryl,11
+bio,RING:C1Cc2cncnc2-c2ccccc2N1,FG:aminopyrimidine,11
+bio,RING:C1Cc2cncnc2-c2ccccc2N1,FG:aminopyridine_like,11
+bio,RING:C1Cc2cncnc2-c2ccccc2N1,FG:pyridine_N,11
+bio,RING:C1Cc2cncnc2-c2ccccc2N1,PROP:hbd=2,11
+bio,RING:C1Cc2cncnc2-c2ccccc2N1,PROP:hba=5-6,11
+bio,RING:C1Cc2cncnc2-c2ccccc2N1,PROP:rtb=6-7,11
+bio,RING:C1Cc2cncnc2-c2ccccc2N1,PROP:aromatic_rings=3,11
+bio,RING:c1cc2ncsc2cn1,FG:pyridine_N,15
+bio,RING:c1cc2ncsc2cn1,FG:biaryl,15
+bio,RING:c1cc2ncsc2cn1,BREADTH:selective(1),15
+bio,RING:C1CCCCN2CCCCN12,FG:amide,17
+bio,RING:C1CCCCN2CCCCN12,FG:lactam,17
+bio,RING:C1CCCCN2CCCCN12,FG:phosphorus,17
+bio,RING:C1CCCCN2CCCCN12,RING:c1ccccc1,17
+bio,RING:C1CCCCN2CCCCN12,PROP:mol_weight>550,17
+bio,RING:C1CCCCN2CCCCN12,PROP:psa>120,17
+bio,RING:C1CCCCN2CCCCN12,PROP:hbd>=3,17
+bio,RING:C1CCCCN2CCCCN12,PROP:hba=7-8,17
+bio,RING:C1CCCCN2CCCCN12,PROP:rtb>=8,17
+bio,RING:c1c[nH]cnc1,FG:NH_heteroaromatic,14
+bio,RING:C1CCSCCN1,FG:amide,16
+bio,RING:C1CCSCCN1,FG:tertiary_amide,16
+bio,RING:C1CCSCCN1,FG:lactam,16
+bio,RING:C1CCSCCN1,FG:thioether,16
+bio,RING:C1CCSCCN1,FG:phosphorus,16
+bio,RING:C1CCSCCN1,RING:c1ccccc1,16
+bio,RING:C1CCSCCN1,PROP:hbd>=3,16
+bio,RING:c1cc2n(n1)CCOC2,FG:fluorine,10
+bio,RING:c1cc2n(n1)CCOC2,FG:trifluoromethyl,10
+bio,RING:c1cc2n(n1)CCOC2,FG:diarylamine_NH,10
+bio,RING:c1cc2n(n1)CCOC2,FG:aminopyrimidine,10
+bio,RING:c1cc2n(n1)CCOC2,FG:aminopyridine_like,10
+bio,RING:c1cc2n(n1)CCOC2,FG:pyridine_N,10
+bio,RING:c1cc2n(n1)CCOC2,RING:c1cncnc1,10
+bio,RING:c1cc2n(n1)CCOC2,PROP:psa=60-90,10
+bio,RING:c1cc2n(n1)CCOC2,PROP:hbd=2,10
+bio,RING:c1cc2n(n1)CCOC2,PROP:aromatic_rings<=2,10
+bio,RING:c1cc2n(n1)CCOC2,TARGET:Leucine-rich repeat serine/threonine-protein kinase 2,10
+bio,RING:c1cc2n(n1)CCOC2,BREADTH:selective(1),10
+bio,RING:C1CCN2c3ncncc3C=CN12,FG:amide,14
+bio,RING:C1CCN2c3ncncc3C=CN12,FG:lactam,14
+bio,RING:C1CCN2c3ncncc3C=CN12,FG:chlorine,14
+bio,RING:C1CCN2c3ncncc3C=CN12,FG:aryl_chloride,14
+bio,RING:C1CCN2c3ncncc3C=CN12,FG:aminopyrimidine,14
+bio,RING:C1CCN2c3ncncc3C=CN12,FG:aminopyridine_like,14
+bio,RING:C1CCN2c3ncncc3C=CN12,FG:pyridine_N,14
+bio,RING:C1CCN2c3ncncc3C=CN12,RING:c1ccccc1,14
+bio,RING:C1CCN2c3ncncc3C=CN12,PROP:psa=60-90,14
+bio,RING:c1cnc2scnc2c1,FG:pyridine_N,10
+bio,RING:c1ccc2c(c1)-c1ncnc1C1CC2C1,FG:amide,14
+bio,RING:c1ccc2c(c1)-c1ncnc1C1CC2C1,FG:aliphatic_hydroxyl,14
+bio,RING:c1ccc2c(c1)-c1ncnc1C1CC2C1,FG:imidazole_like,14
+bio,RING:c1ccc2c(c1)-c1ncnc1C1CC2C1,FG:alkyne,14
+bio,RING:c1ccc2c(c1)-c1ncnc1C1CC2C1,PROP:hbd=2,14
+bio,RING:c1ccc2c(c1)-c1ncnc1C1CC2C1,PROP:rtb<=3,14
+bio,RING:c1ccc2c(c1)-c1ncnc1C1CC2C1,TARGET:Mitogen-activated protein kinase kinase kinase 14,14
+bio,RING:c1ccc2c(c1)-c1ncnc1C1CC2C1,BREADTH:selective(1),14
+bio,RING:C1C[S+]CCN1,FG:pyridine_N,11
+bio,RING:c1cnc2occc2c1,FG:pyridine_N,10
+bio,RING:c1cnc2occc2c1,FG:biaryl,10
+bio,RING:c1cnc2occc2c1,RING:c1ccccc1,10
+bio,RING:c1cnc2occc2c1,TARGET:Activated CDC42 kinase 1,10
+bio,RING:c1cnc2occc2c1,POTENCY:best_pchembl=6-8,10
+bio,RING:c1cnc2occc2c1,BREADTH:few(2-4),10
+bio,RING:c1cnc2c(c1)NCCN2,FG:aminopyridine_like,13
+bio,RING:c1cnc2c(c1)NCCN2,FG:pyridine_N,13
+bio,RING:c1cnc2c(c1)NCCN2,FG:biaryl,13
+bio,RING:c1cnc2c(c1)NCCN2,RING:c1ccccc1,13
+bio,RING:c1cnc2c(c1)NCCN2,PROP:aromatic_rings=3,13
+bio,RING:c1cnc2c(c1)NCCN2,TARGET:ALK tyrosine kinase receptor,13
+bio,RING:c1ccc2c(c1)[nH]c1c2ccc2cc[nH]c21,FG:NH_heteroaromatic,13
+bio,RING:c1ccc2c(c1)[nH]c1c2ccc2cc[nH]c21,PROP:mol_weight<=350,13
+bio,RING:c1ccc2c(c1)[nH]c1c2ccc2cc[nH]c21,PROP:hba<=4,13
+bio,RING:c1ccc2c(c1)[nH]c1c2ccc2cc[nH]c21,PROP:rtb<=3,13
+bio,RING:c1ccc2c(c1)[nH]c1c2ccc2cc[nH]c21,TARGET:Serine/threonine-protein kinase pim-3,13
+bio,RING:c1ccc2c3c(coc2c1)CNCC3,FG:phenol,13
+bio,RING:c1cc2cn[nH]c2nn1,FG:pyridine_N,14
+bio,RING:c1cc2cn[nH]c2nn1,FG:NH_heteroaromatic,14
+bio,RING:c1cc2cn[nH]c2nn1,FG:biaryl,14
+bio,RING:c1cc2cn[nH]c2nn1,RING:c1ccccc1,14
+bio,RING:c1cc2cn[nH]c2nn1,PROP:hbd=2,14
+bio,RING:C1NCCCc2c1[nH]c1ccsc21,FG:amide,14
+bio,RING:C1NCCCc2c1[nH]c1ccsc21,FG:lactam,14
+bio,RING:C1NCCCc2c1[nH]c1ccsc21,FG:NH_heteroaromatic,14
+bio,RING:C1NCCCc2c1[nH]c1ccsc21,FG:michael_acceptor,14
+bio,RING:C1NCCCc2c1[nH]c1ccsc21,PROP:hbd>=3,14
+bio,RING:C1NCCCc2c1[nH]c1ccsc21,PROP:hba=5-6,14
+bio,RING:C1NCCCc2c1[nH]c1ccsc21,PROP:rtb<=3,14
+bio,RING:c1ccc2c(c1)ncc1cnc3ccccc3c12,FG:aryl_ether,14
+bio,RING:c1ccc2c(c1)ncc1cnc3ccccc3c12,FG:pyridine_N,14
+bio,RING:c1ccc2c(c1)ncc1cnc3ccccc3c12,PROP:aromatic_rings=4,14
+bio,RING:c1cc2c(ncc3ncnc32)n1,FG:amide,10
+bio,RING:c1cc2c(ncc3ncnc32)n1,FG:tertiary_amide,10
+bio,RING:c1cc2c(ncc3ncnc32)n1,FG:pyridine_N,10
+bio,RING:c1cc2c(ncc3ncnc32)n1,FG:imidazole_like,10
+bio,RING:c1cc2c(ncc3ncnc32)n1,RING:C1CC1,10
+bio,RING:c1cc2c(ncc3ncnc32)n1,PROP:mol_weight=350-450,10
+bio,RING:c1cc2cn[nH]c2s1,FG:amide,12
+bio,RING:c1cc2cn[nH]c2s1,FG:NH_heteroaromatic,12
+bio,RING:C1NCc2c1c1c3ccccc3nc1c1nc3ccccc3c21,FG:amide,11
+bio,RING:C1NCc2c1c1c3ccccc3nc1c1nc3ccccc3c21,FG:lactam,11
+bio,RING:C1NCc2c1c1c3ccccc3nc1c1nc3ccccc3c21,PROP:aromatic_rings>=5,11
+bio,RING:c1cnc2nn3cccnc3c2c1,FG:amide,14
+bio,RING:c1cnc2nn3cccnc3c2c1,FG:pyridine_N,14
+bio,RING:c1cn[nH]n1,FG:NH_heteroaromatic,9
+bio,RING:c1cn[nH]n1,FG:biaryl,9
+bio,RING:c1cnc2oc3cncnc3c2c1,FG:morpholine,11
+bio,RING:c1cnc2oc3cncnc3c2c1,FG:aminopyridine_like,11
+bio,RING:c1cnc2oc3cncnc3c2c1,FG:pyridine_N,11
+bio,RING:c1cnc2oc3cncnc3c2c1,RING:C1COCCN1,11
+bio,RING:c1cnc2oc3cncnc3c2c1,PROP:hbd=0-1,11
+bio,RING:c1cnc2oc3cncnc3c2c1,"TARGET:Phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit alpha isoform",11
+bio,RING:c1cn2c(n1)ncc1cncnc12,FG:chlorine,12
+bio,RING:c1cn2c(n1)ncc1cncnc12,FG:aryl_chloride,12
+bio,RING:c1cn2c(n1)ncc1cncnc12,FG:diarylamine_NH,12
+bio,RING:c1cn2c(n1)ncc1cncnc12,FG:anilino_heteroaryl,12
+bio,RING:c1cn2c(n1)ncc1cncnc12,FG:aminopyrimidine,12
+bio,RING:c1cn2c(n1)ncc1cncnc12,FG:aminopyridine_like,12
+bio,RING:c1cn2c(n1)ncc1cncnc12,FG:pyridine_N,12
+bio,RING:c1cn2c(n1)ncc1cncnc12,FG:imidazole_like,12
+bio,RING:c1cn2c(n1)ncc1cncnc12,FG:biaryl,12
+bio,RING:c1cn2c(n1)ncc1cncnc12,RING:c1ccccc1,12
+bio,RING:c1cn2c(n1)ncc1cncnc12,PROP:hbd=0-1,12
+bio,RING:c1cn2c(n1)ncc1cncnc12,PROP:aromatic_rings>=5,12
+bio,RING:c1cn2c(n1)ncc1cncnc12,TARGET:Wee1-like protein kinase,12
+bio,RING:c1cn2c(n1)ncc1cncnc12,BREADTH:selective(1),12
+bio,RING:C1=Nc2cncnc2NCC1,FG:aminopyridine_like,14
+bio,RING:C1=Nc2cncnc2NCC1,FG:pyridine_N,14
+bio,RING:C1=Nc2cncnc2NCC1,RING:c1ccccc1,14
+bio,RING:c1ccc2c3cc[nH]cc-3nc2c1,FG:chlorine,12
+bio,RING:c1ccc2c3cc[nH]cc-3nc2c1,FG:aryl_chloride,12
+bio,RING:c1ccc2c3cc[nH]cc-3nc2c1,FG:NH_heteroaromatic,12
+bio,RING:c1ccc2c3cc[nH]cc-3nc2c1,PROP:hba<=4,12
+bio,RING:c1ccc2c3cc[nH]cc-3nc2c1,PROP:rtb<=3,12
+bio,RING:c1ccc2c3cc[nH]cc-3nc2c1,PROP:aromatic_rings<=2,12
+bio,RING:C1OCCc2c[nH]cc21,FG:amide,14
+bio,RING:C1OCCc2c[nH]cc21,FG:lactam,14
+bio,RING:C1OCCc2c[nH]cc21,FG:ester,14
+bio,RING:C1OCCc2c[nH]cc21,FG:NH_heteroaromatic,14
+bio,RING:C1OCCc2c[nH]cc21,FG:michael_acceptor,14
+bio,RING:C1OCCc2c[nH]cc21,RING:C1Cc2ccccc2N1,14
+bio,RING:c1ccc2c(c1)CCc1cncnc1-2,FG:sulfonamide,13
+bio,RING:c1ccc2c(c1)CCc1cncnc1-2,FG:diarylamine_NH,13
+bio,RING:c1ccc2c(c1)CCc1cncnc1-2,FG:anilino_heteroaryl,13
+bio,RING:c1ccc2c(c1)CCc1cncnc1-2,FG:aminopyrimidine,13
+bio,RING:c1ccc2c(c1)CCc1cncnc1-2,FG:aminopyridine_like,13
+bio,RING:c1ccc2c(c1)CCc1cncnc1-2,FG:pyridine_N,13
+bio,RING:c1ccc2c(c1)CCc1cncnc1-2,RING:c1ccccc1,13
+bio,RING:c1cc2ncnn2cn1,FG:amide,8
+bio,RING:c1cc2ncnn2cn1,FG:aryl_methyl_ether,8
+bio,RING:c1cc2ncnn2cn1,FG:aryl_ether,8
+bio,RING:c1cc2ncnn2cn1,FG:basic_aliphatic_amine,8
+bio,RING:c1cc2ncnn2cn1,FG:diarylamine_NH,8
+bio,RING:c1cc2ncnn2cn1,FG:anilino_heteroaryl,8
+bio,RING:c1cc2ncnn2cn1,FG:aminopyrimidine,8
+bio,RING:c1cc2ncnn2cn1,FG:aminopyridine_like,8
+bio,RING:c1cc2ncnn2cn1,FG:pyridine_N,8
+bio,RING:c1cc2ncnn2cn1,FG:imidazole_like,8
+bio,RING:c1cc2ncnn2cn1,RING:c1ccccc1,8
+bio,RING:c1cc2ncnn2cn1,RING:C1CCCCC1,8
+bio,RING:c1cc2ncnn2cn1,PROP:psa>120,8
+bio,RING:c1cc2ncnn2cn1,PROP:hbd>=3,8
+bio,RING:c1cc2ncnn2cn1,PROP:hba>=9,8
+bio,RING:c1cc2ncnn2cn1,TARGET:Tyrosine-protein kinase SYK,8
+bio,RING:C1CCNCc2[nH]ccc21,FG:amide,9
+bio,RING:C1CCNCc2[nH]ccc21,FG:lactam,9
+bio,RING:C1CCNCc2[nH]ccc21,FG:NH_heteroaromatic,9
+bio,RING:C1CCNCc2[nH]ccc21,PROP:rtb<=3,9
+bio,RING:C1Cc2cccnc2N1,FG:amide,10
+bio,RING:C1Cc2cccnc2N1,FG:pyridine_N,10
+bio,RING:C1CC2CCCC3(CC(CCO3)OCCCO1)O2,FG:ester,9
+bio,RING:C1CC2CCCC3(CC(CCO3)OCCCO1)O2,FG:aliphatic_hydroxyl,9
+bio,RING:C1CC2CCCC3(CC(CCO3)OCCCO1)O2,RING:c1ccccc1,9
+bio,RING:C1CC2CCCC3(CC(CCO3)OCCCO1)O2,PROP:rtb=6-7,9
+bio,RING:C1CC2CCCC3(CC(CCO3)OCCCO1)O2,PROP:aromatic_rings<=2,9
+bio,RING:c1nc2nncc2c[nH]1,FG:pyridine_N,11
+bio,RING:c1nc2nncc2c[nH]1,FG:NH_heteroaromatic,11
+bio,RING:c1nc2nncc2c[nH]1,FG:biaryl,11
+bio,RING:c1nc2nncc2c[nH]1,RING:c1ccccc1,11
+bio,RING:c1nc2nc[nH]cc2n1,FG:imidazole_like,11
+bio,RING:c1nc2nc[nH]cc2n1,FG:NH_heteroaromatic,11
+bio,RING:c1nc2nc[nH]cc2n1,RING:c1ccccc1,11
+bio,RING:c1nc2nc[nH]cc2n1,POTENCY:best_pchembl<6,11
+bio,RING:c1ccc2c(c1)OCCCO2,FG:aryl_ether,12
+bio,RING:C1=NC=NC2N=CC=C12,FG:carbamate,11
+bio,RING:C1=NC=NC2N=CC=C12,RING:c1ccccc1,11
+bio,RING:C1=NC=NC2N=CC=C12,RING:c1ccc2nncc2c1,11
+bio,RING:C1=NC=NC2N=CC=C12,PROP:mol_weight=450-550,11
+bio,RING:C1=NC=NC2N=CC=C12,TARGET:Receptor tyrosine-protein kinase erbB-2,11
+bio,RING:C1=NC=NC2N=CC=C12,POTENCY:best_pchembl=6-8,11
+bio,RING:C1=NC=NC2N=CC=C12,BREADTH:selective(1),11
+bio,RING:C1=c2cncnc2=CCC1,FG:amide,9
+bio,RING:C1=c2cncnc2=CCC1,FG:aminopyridine_like,9
+bio,RING:C1=c2cncnc2=CCC1,FG:pyridine_N,9
+bio,RING:C1=c2cncnc2=CCC1,TARGET:Ribosomal protein S6 kinase beta-1,9
+bio,RING:C1=c2cncnc2=CCC1,BREADTH:selective(1),9
+bio,RING:c1ncc2occc2n1,FG:aminopyridine_like,8
+bio,RING:c1ncc2occc2n1,FG:pyridine_N,8
+bio,RING:c1c[nH]nn1,FG:imidazole_like,8
+bio,RING:c1c[nH]nn1,FG:NH_heteroaromatic,8
+bio,RING:c1cc2nncn2cn1,FG:pyridine_N,10
+bio,RING:c1cc2nncn2cn1,FG:imidazole_like,10
+bio,RING:c1cc2nncn2cn1,RING:c1ccccc1,10
+bio,RING:C1NCCc2[nH]c3c(c21)CCc1cncnc1-3,FG:amide,12
+bio,RING:C1NCCc2[nH]c3c(c21)CCc1cncnc1-3,FG:lactam,12
+bio,RING:C1NCCc2[nH]c3c(c21)CCc1cncnc1-3,FG:pyridine_N,12
+bio,RING:C1NCCc2[nH]c3c(c21)CCc1cncnc1-3,FG:NH_heteroaromatic,12
+bio,RING:C1NCCc2[nH]c3c(c21)CCc1cncnc1-3,FG:biaryl,12
+bio,RING:C1NCCc2[nH]c3c(c21)CCc1cncnc1-3,PROP:hbd=2,12
+bio,RING:C1NCCc2[nH]c3c(c21)CCc1cncnc1-3,PROP:aromatic_rings=3,12
+bio,RING:c1cn2c(n1)CCC2,FG:fluorine,10
+bio,RING:c1cn2c(n1)CCC2,FG:aryl_fluoride,10
+bio,RING:c1cn2c(n1)CCC2,FG:pyridine_N,10
+bio,RING:c1cn2c(n1)CCC2,FG:imidazole_like,10
+bio,RING:c1cn2c(n1)CCC2,FG:biaryl,10
+bio,RING:c1cn2c(n1)CCC2,RING:c1ccccc1,10
+bio,RING:c1cn2c(n1)CCC2,PROP:psa=60-90,10
+bio,RING:C1NCC2=C1c1cn(c3ccccc13)CCCOCCn1cc2c2ccccc21,FG:amide,10
+bio,RING:C1NCC2=C1c1cn(c3ccccc13)CCCOCCn1cc2c2ccccc21,FG:lactam,10
+bio,RING:C1NCC2=C1c1cn(c3ccccc13)CCCOCCn1cc2c2ccccc21,FG:michael_acceptor,10
+bio,RING:c1ccc2c(c1)cnc1ccccc12,FG:phenol,9
+bio,RING:c1ccc2c(c1)cnc1ccccc12,PROP:hbd>=3,9
+bio,RING:C1Cc2ccc3[nH]cnc3c2CN1,FG:amide,11
+bio,RING:C1Cc2ccc3[nH]cnc3c2CN1,FG:lactam,11
+bio,RING:C1Cc2ccc3[nH]cnc3c2CN1,FG:imidazole_like,11
+bio,RING:C1Cc2ccc3[nH]cnc3c2CN1,FG:NH_heteroaromatic,11
+bio,RING:C1Cc2ccc3[nH]cnc3c2CN1,RING:c1ccccc1,11
+bio,RING:C1Cc2ccc3[nH]cnc3c2CN1,PROP:psa=60-90,11
+bio,RING:C1Cc2ccc3[nH]cnc3c2CN1,PROP:hba<=4,11
+bio,RING:C1Cc2ccc3[nH]cnc3c2CN1,PROP:aromatic_rings=3,11
+bio,RING:c1ccc2c(c1)ncc1c3ccccc3[nH]c21,FG:carboxylic_acid,9
+bio,RING:c1ccc2c(c1)ncc1c3ccccc3[nH]c21,FG:pyridine_N,9
+bio,RING:c1ccc2c(c1)ncc1c3ccccc3[nH]c21,FG:NH_heteroaromatic,9
+bio,RING:c1ccc2c(c1)ncc1c3ccccc3[nH]c21,PROP:psa=60-90,9
+bio,RING:c1ccc2c(c1)ncc1c3ccccc3[nH]c21,PROP:hbd=2,9
+bio,RING:c1ccc2c(c1)ncc1c3ccccc3[nH]c21,PROP:hba<=4,9
+bio,RING:c1ccc2c(c1)ncc1c3ccccc3[nH]c21,PROP:rtb<=3,9
+bio,RING:C1CC=NN1,FG:amide,11
+bio,RING:C1CC=NN1,FG:lactam,11
+bio,RING:C1NCc2[nH]c3c(ccc4cnccc43)c21,FG:amide,11
+bio,RING:C1NCc2[nH]c3c(ccc4cnccc43)c21,FG:lactam,11
+bio,RING:C1NCc2[nH]c3c(ccc4cnccc43)c21,FG:pyridine_N,11
+bio,RING:C1NCc2[nH]c3c(ccc4cnccc43)c21,FG:NH_heteroaromatic,11
+bio,RING:C1NCc2[nH]c3c(ccc4cnccc43)c21,PROP:aromatic_rings=4,11
+bio,RING:c1cc2c([nH]1)CCNC2,FG:amide,11
+bio,RING:c1cc2c([nH]1)CCNC2,FG:lactam,11
+bio,RING:c1cc2c([nH]1)CCNC2,FG:NH_heteroaromatic,11
+bio,RING:c1cc2c([nH]1)CCNC2,FG:michael_acceptor,11
+bio,RING:c1cc2c([nH]1)CCNC2,RING:C1Cc2ccccc2N1,11
+bio,RING:c1cc2c([nH]1)CCNC2,TARGET:Leucine-rich repeat serine/threonine-protein kinase 2,11
+bio,RING:c1cc2c([nH]1)CCNC2,BREADTH:selective(1),11
+bio,RING:c1ccc2c(c1)ncc1c[nH]nc12,FG:basic_aliphatic_amine,10
+bio,RING:c1ccc2c(c1)ncc1c[nH]nc12,FG:NH_heteroaromatic,10
+bio,RING:c1ccc2c(c1)ncc1c[nH]nc12,PROP:psa=60-90,10
+bio,RING:c1ccc2c(c1)ncc1c[nH]nc12,PROP:hba<=4,10
+bio,RING:c1ccc2c(c1)ncc1c[nH]nc12,PROP:aromatic_rings=3,10
+bio,RING:c1ccc2c(c1)ncc1c[nH]nc12,TARGET:Serine/threonine-protein kinase Chk1,10
+bio,RING:c1ccc2c(c1)ncc1c[nH]nc12,BREADTH:selective(1),10
+bio,RING:c1ccc2c(c1)Cc1cncnc1N2,FG:diarylamine_NH,10
+bio,RING:c1ccc2c(c1)Cc1cncnc1N2,FG:anilino_heteroaryl,10
+bio,RING:c1ccc2c(c1)Cc1cncnc1N2,FG:aminopyridine_like,10
+bio,RING:c1ccc2c(c1)Cc1cncnc1N2,FG:pyridine_N,10
+bio,RING:c1cn2ccoc2n1,FG:imidazole_like,10
+bio,RING:c1cn2ccoc2n1,FG:biaryl,10
+bio,RING:c1cn2ccoc2n1,RING:c1ccccc1,10
+bio,RING:c1ccc2[n+]cccc2c1,PROP:psa<=60,9
+bio,RING:c1ccc2[n+]cccc2c1,PROP:hba<=4,9
+bio,RING:c1ccc2[n+]cccc2c1,POTENCY:best_pchembl<6,9
+bio,RING:c1ccc2snnc2c1,FG:aniline_NH2,8
+bio,RING:c1ccc2snnc2c1,FG:aminopyridine_like,8
+bio,RING:c1ccc2snnc2c1,FG:pyridine_N,8
+bio,RING:c1ccc2snnc2c1,FG:biaryl,8
+bio,RING:c1ccc2snnc2c1,RING:c1cnnc1,8
+bio,RING:c1ccc2snnc2c1,RING:c1cc2ccoc2cn1,8
+bio,RING:c1ccc2snnc2c1,PROP:aromatic_rings>=5,8
+bio,RING:c1ccc2snnc2c1,TARGET:Mitogen-activated protein kinase kinase kinase 7,8
+bio,RING:c1ccc2snnc2c1,POTENCY:best_pchembl=6-8,8
+bio,RING:c1ccc2snnc2c1,BREADTH:selective(1),8
+bio,RING:C1=C2CCCCC2C2CCC3CCCC3C2C1,PROP:mol_weight=350-450,8
+bio,RING:C1=C2CCCCC2C2CCC3CCCC3C2C1,PROP:alogp>5,8
+bio,RING:C1=C2CCCCC2C2CCC3CCCC3C2C1,PROP:hba<=4,8
+bio,RING:C1=C2CCCCC2C2CCC3CCCC3C2C1,PROP:rtb<=3,8
+bio,RING:C1=C2CCCCC2C2CCC3CCCC3C2C1,PROP:aromatic_rings<=2,8
+bio,RING:c1cc2cc(c1)Nc1ccnc(n1)Nc1cccc(c1)CC2,FG:chlorine,8
+bio,RING:c1cc2cc(c1)Nc1ccnc(n1)Nc1cccc(c1)CC2,FG:aryl_chloride,8
+bio,RING:c1cc2cc(c1)Nc1ccnc(n1)Nc1cccc(c1)CC2,FG:diarylamine_NH,8
+bio,RING:c1cc2cc(c1)Nc1ccnc(n1)Nc1cccc(c1)CC2,FG:anilino_heteroaryl,8
+bio,RING:c1cc2cc(c1)Nc1ccnc(n1)Nc1cccc(c1)CC2,FG:aminopyrimidine,8
+bio,RING:c1cc2cc(c1)Nc1ccnc(n1)Nc1cccc(c1)CC2,FG:aminopyridine_like,8
+bio,RING:c1cc2cc(c1)Nc1ccnc(n1)Nc1cccc(c1)CC2,FG:pyridine_N,8
+bio,RING:c1cc2cc(c1)Nc1ccnc(n1)Nc1cccc(c1)CC2,PROP:aromatic_rings=3,8
+bio,RING:c1cc2cc(c1)Nc1ccnc(n1)Nc1cccc(c1)CC2,TARGET:ALK tyrosine kinase receptor,8
+bio,RING:c1cc2cc(c1)Nc1ccnc(n1)Nc1cccc(c1)CC2,BREADTH:selective(1),8
+bio,RING:C1NCC2CC=CCNc3cnc4cccc(c4n3)-c3cc1c2[nH]3,FG:amide,9
+bio,RING:C1NCC2CC=CCNc3cnc4cccc(c4n3)-c3cc1c2[nH]3,FG:lactam,9
+bio,RING:C1NCC2CC=CCNc3cnc4cccc(c4n3)-c3cc1c2[nH]3,FG:aminopyridine_like,9
+bio,RING:C1NCC2CC=CCNc3cnc4cccc(c4n3)-c3cc1c2[nH]3,FG:pyridine_N,9
+bio,RING:C1NCC2CC=CCNc3cnc4cccc(c4n3)-c3cc1c2[nH]3,FG:NH_heteroaromatic,9
+bio,RING:C1NCC2CC=CCNc3cnc4cccc(c4n3)-c3cc1c2[nH]3,PROP:psa=60-90,9
+bio,RING:C1NCC2CC=CCNc3cnc4cccc(c4n3)-c3cc1c2[nH]3,PROP:hbd>=3,9
+bio,RING:C1NCC2CC=CCNc3cnc4cccc(c4n3)-c3cc1c2[nH]3,PROP:hba<=4,9
+bio,RING:C1NCC2CC=CCNc3cnc4cccc(c4n3)-c3cc1c2[nH]3,PROP:rtb<=3,9
+bio,RING:C1NCC2CC=CCNc3cnc4cccc(c4n3)-c3cc1c2[nH]3,PROP:aromatic_rings=3,9
+bio,RING:C1NCC2CC=CCNc3cnc4cccc(c4n3)-c3cc1c2[nH]3,TARGET:Serine/threonine-protein kinase pim-2,9
+bio,RING:C1NCC2CC=CCNc3cnc4cccc(c4n3)-c3cc1c2[nH]3,POTENCY:best_pchembl>=8,9
+bio,RING:C1NCC2CC=CCNc3cnc4cccc(c4n3)-c3cc1c2[nH]3,BREADTH:selective(1),9
+bio,RING:c1cnc2ccc3ccncc3c2c1,FG:pyridine_N,8
+bio,RING:c1cnc2ccc3ccncc3c2c1,FG:biaryl,8
+bio,RING:c1cnc2ccc3ccncc3c2c1,RING:c1ccccc1,8
+bio,RING:c1cnc2ccc3ccncc3c2c1,PROP:hbd=0-1,8
+bio,RING:c1cnc2c(c1)CCCC2,FG:nitrile,8
+bio,RING:c1cnc2c(c1)CCCC2,FG:pyridine_N,8
+bio,RING:c1cc2nc[nH]cc2cn1,FG:basic_aliphatic_amine,8
+bio,RING:c1cc2nc[nH]cc2cn1,FG:diarylamine_NH,8
+bio,RING:c1cc2nc[nH]cc2cn1,FG:anilino_heteroaryl,8
+bio,RING:c1cc2nc[nH]cc2cn1,FG:aminopyridine_like,8
+bio,RING:c1cc2nc[nH]cc2cn1,FG:pyridine_N,8
+bio,RING:c1cc2nc[nH]cc2cn1,FG:NH_heteroaromatic,8
+bio,RING:c1cc2nc[nH]cc2cn1,RING:c1ccc2[nH]ccc2c1,8
+bio,RING:c1cc2nc[nH]cc2cn1,PROP:hbd>=3,8
+bio,RING:c1cc2nc[nH]cc2cn1,PROP:rtb=4-5,8
+bio,RING:c1cc2nc[nH]cc2cn1,PROP:aromatic_rings=4,8
+bio,RING:c1cc2nc[nH]cc2cn1,TARGET:Tyrosine-protein kinase Lyn,8
+bio,RING:c1cc2nc[nH]cc2cn1,POTENCY:best_pchembl=6-8,8
+bio,RING:c1cc2nc[nH]cc2cn1,BREADTH:selective(1),8
+bio,RING:c1ccc2c(c1)[nH]cc1c[nH]nc12,FG:NH_heteroaromatic,8
+bio,RING:c1ccc2c(c1)[nH]cc1c[nH]nc12,PROP:hba<=4,8
+bio,RING:c1ccc2c(c1)[nH]cc1c[nH]nc12,PROP:aromatic_rings=3,8
+bio,RING:C1C=CSCN1,FG:amide,9
+bio,RING:C1C=CSCN1,FG:lactam,9
+bio,RING:C1C=CSCN1,FG:thioether,9
+bio,RING:C1C=CSCN1,FG:nitrile,9
+bio,RING:C1C=CSCN1,FG:michael_acceptor,9
+bio,RING:C1C=CSCN1,RING:c1ccccc1,9
+bio,RING:C1C=CSCN1,PROP:rtb=4-5,9
+bio,RING:C1C=CSCN1,PROP:aromatic_rings<=2,9
+bio,RING:c1ccc2c(c1)[nH]c1c3ccncc3ccc21,FG:pyridine_N,8
+bio,RING:c1ccc2c(c1)[nH]c1c3ccncc3ccc21,FG:NH_heteroaromatic,8
+bio,RING:c1ccc2c(c1)[nH]c1c3ccncc3ccc21,PROP:mol_weight<=350,8
+bio,RING:c1ccc2c(c1)[nH]c1c3ccncc3ccc21,PROP:hba<=4,8
+bio,RING:c1ccc2c(c1)[nH]c1c3ccncc3ccc21,PROP:rtb<=3,8
+bio,RING:c1ccc2c(c1)[nH]c1c3ccncc3ccc21,PROP:aromatic_rings=4,8
+bio,RING:c1ccc2c(c1)[nH]c1c3ccncc3ccc21,TARGET:Dual specificity tyrosine-phosphorylation-regulated kinase 1B,8
+bio,RING:c1ccc2c(c1)[nH]c1c3ccncc3ccc21,POTENCY:best_pchembl=6-8,8
+bio,RING:c1ccc2c(c1)[nH]c1c3ccncc3ccc21,BREADTH:selective(1),8
+bio,RING:C1NCCc2c[nH]cc21,FG:amide,9
+bio,RING:C1NCCc2c[nH]cc21,FG:lactam,9
+bio,RING:C1NCCc2c[nH]cc21,FG:NH_heteroaromatic,9
+bio,RING:C1NCCc2c[nH]cc21,FG:michael_acceptor,9
+bio,RING:C1NCCc2c[nH]cc21,RING:C1Cc2ccccc2N1,9
+bio,RING:C1NCCc2c[nH]cc21,PROP:hbd>=3,9
+bio,RING:C1NCCc2c[nH]cc21,PROP:hba<=4,9
+bio,RING:C1NCCc2c[nH]cc21,PROP:rtb<=3,9
+bio,RING:C1CCCc2ccnc21,FG:amide,8
+bio,RING:C1CCCc2ccnc21,FG:fluorine,8
+bio,RING:C1CCCc2ccnc21,FG:aryl_fluoride,8
+bio,RING:C1CCCc2ccnc21,FG:aliphatic_hydroxyl,8
+bio,RING:C1CCCc2ccnc21,FG:diarylamine_NH,8
+bio,RING:C1CCCc2ccnc21,FG:anilino_heteroaryl,8
+bio,RING:C1CCCc2ccnc21,FG:aminopyridine_like,8
+bio,RING:C1CCCc2ccnc21,RING:c1ccccc1,8
+bio,RING:C1CCCc2ccnc21,PROP:psa=90-120,8
+bio,RING:C1CCCc2ccnc21,PROP:hbd>=3,8
+bio,RING:C1CCCc2ccnc21,PROP:hba=5-6,8
+bio,RING:C1CCCc2ccnc21,PROP:rtb=6-7,8
+bio,RING:C1CCCc2ccnc21,PROP:aromatic_rings<=2,8
+bio,RING:C1CCCc2ccnc21,TARGET:Dual specificity mitogen-activated protein kinase kinase 1,8
+bio,RING:C1CCCc2ccnc21,POTENCY:best_pchembl=6-8,8
+bio,RING:C1CCCc2ccnc21,BREADTH:selective(1),8
+bio,RING:c1nc2cc3c(cc2[nH]1)OCO3,FG:amide,8
+bio,RING:c1nc2cc3c(cc2[nH]1)OCO3,FG:fluorine,8
+bio,RING:c1nc2cc3c(cc2[nH]1)OCO3,FG:aryl_ether,8
+bio,RING:c1nc2cc3c(cc2[nH]1)OCO3,FG:imidazole_like,8
+bio,RING:c1nc2cc3c(cc2[nH]1)OCO3,FG:NH_heteroaromatic,8
+bio,RING:c1nc2cc3c(cc2[nH]1)OCO3,TARGET:Casein kinase I isoform epsilon,8
+bio,RING:c1nc2cc3c(cc2[nH]1)OCO3,POTENCY:best_pchembl=6-8,8
+bio,TARGET:5'-AMP-activated protein kinase catalytic subunit alpha-2,TARGET:AP2-associated protein kinase 1,9
+bio,TARGET:5'-AMP-activated protein kinase catalytic subunit alpha-2,TARGET:Aurora kinase B,9
+bio,TARGET:5'-AMP-activated protein kinase catalytic subunit alpha-2,TARGET:G protein-coupled receptor kinase 4,9
+bio,TARGET:5'-AMP-activated protein kinase catalytic subunit alpha-2,TARGET:Leucine-rich repeat serine/threonine-protein kinase 2,9
+bio,TARGET:5'-AMP-activated protein kinase catalytic subunit alpha-2,TARGET:Mitogen-activated protein kinase kinase kinase 19,9
+bio,TARGET:5'-AMP-activated protein kinase catalytic subunit alpha-2,TARGET:NUAK family SNF1-like kinase 2,9
+bio,TARGET:5'-AMP-activated protein kinase catalytic subunit alpha-2,TARGET:Proto-oncogene tyrosine-protein kinase receptor Ret,9
+bio,TARGET:5'-AMP-activated protein kinase catalytic subunit alpha-2,TARGET:Receptor-type tyrosine-protein kinase FLT3,9
+bio,TARGET:5'-AMP-activated protein kinase catalytic subunit alpha-2,TARGET:SRSF protein kinase 3,9
+bio,TARGET:5'-AMP-activated protein kinase catalytic subunit alpha-2,TARGET:STE20-like serine/threonine-protein kinase,9
+bio,TARGET:5'-AMP-activated protein kinase catalytic subunit alpha-2,TARGET:Serine/threonine-protein kinase 10,9
+bio,TARGET:5'-AMP-activated protein kinase catalytic subunit alpha-2,TARGET:Serine/threonine-protein kinase MARK2,9
+bio,TARGET:5'-AMP-activated protein kinase catalytic subunit alpha-2,TARGET:Serine/threonine-protein kinase SIK2,9
+bio,TARGET:5'-AMP-activated protein kinase catalytic subunit alpha-2,TARGET:Serine/threonine-protein kinase TBK1,9
+bio,TARGET:5'-AMP-activated protein kinase catalytic subunit alpha-2,TARGET:Tyrosine-protein kinase Fgr,9
+bio,TARGET:5'-AMP-activated protein kinase catalytic subunit alpha-2,TARGET:Tyrosine-protein kinase Yes,9
+bio,TARGET:5'-AMP-activated protein kinase catalytic subunit alpha-2,TARGET:Tyrosine-protein kinase receptor UFO,9
+bio,TARGET:5'-AMP-activated protein kinase catalytic subunit alpha-2,POTENCY:best_pchembl>=8,9
+bio,TARGET:5'-AMP-activated protein kinase catalytic subunit alpha-2,BREADTH:multi(>=5),9
+bio,TARGET:5'-AMP-activated protein kinase catalytic subunit alpha-2,ASSAY:broad_panel(>=50_kinases_tested),9
+bio,"TARGET:6-phosphofructo-2-kinase/fructose-2,6-bisphosphatase 2",FG:amide,11
+bio,"TARGET:6-phosphofructo-2-kinase/fructose-2,6-bisphosphatase 2",FG:basic_aliphatic_amine,11
+bio,"TARGET:6-phosphofructo-2-kinase/fructose-2,6-bisphosphatase 2",FG:pyrrolidine,11
+bio,"TARGET:6-phosphofructo-2-kinase/fructose-2,6-bisphosphatase 2",RING:c1ccccc1,11
+bio,"TARGET:6-phosphofructo-2-kinase/fructose-2,6-bisphosphatase 2",RING:C1CCNC1,11
+bio,"TARGET:6-phosphofructo-2-kinase/fructose-2,6-bisphosphatase 2",PROP:hbd=2,11
+bio,"TARGET:6-phosphofructo-2-kinase/fructose-2,6-bisphosphatase 2",POTENCY:best_pchembl=6-8,11
+bio,TARGET:AP2-associated protein kinase 1,BREADTH:multi(>=5),33
 bio,TARGET:AarF domain-containing protein kinase 1,BREADTH:multi(>=5),10
-bio,TARGET:Activated CDC42 kinase 1,BREADTH:multi(>=5),23
-bio,TARGET:Ankyrin repeat and protein kinase domain-containing protein 1,TARGET:STE20-like serine/threonine-protein kinase,9
-bio,TARGET:Ankyrin repeat and protein kinase domain-containing protein 1,TARGET:Serine/threonine-protein kinase 10,9
-bio,TARGET:Ankyrin repeat and protein kinase domain-containing protein 1,POTENCY:best_pchembl>=8,9
-bio,TARGET:Ankyrin repeat and protein kinase domain-containing protein 1,BREADTH:multi(>=5),9
-bio,TARGET:Ankyrin repeat and protein kinase domain-containing protein 1,ASSAY:broad_panel(>=50_kinases_tested),9
-bio,TARGET:Aurora kinase C,POTENCY:best_pchembl>=8,14
-bio,TARGET:Aurora kinase C,BREADTH:multi(>=5),14
-bio,TARGET:BMP-2-inducible protein kinase,BREADTH:multi(>=5),23
-bio,TARGET:Calcium/calmodulin-dependent protein kinase kinase 1,POTENCY:best_pchembl>=8,9
-bio,TARGET:Calcium/calmodulin-dependent protein kinase kinase 1,BREADTH:multi(>=5),9
-bio,TARGET:Calcium/calmodulin-dependent protein kinase kinase 1,ASSAY:broad_panel(>=50_kinases_tested),9
-bio,TARGET:Calcium/calmodulin-dependent protein kinase kinase 2,POTENCY:best_pchembl>=8,12
-bio,TARGET:Calcium/calmodulin-dependent protein kinase kinase 2,BREADTH:multi(>=5),12
-bio,TARGET:Calcium/calmodulin-dependent protein kinase type 1D,TARGET:ALK tyrosine kinase receptor,8
-bio,TARGET:Calcium/calmodulin-dependent protein kinase type 1D,TARGET:Cyclin-G-associated kinase,8
-bio,TARGET:Calcium/calmodulin-dependent protein kinase type 1D,TARGET:Inhibitor of nuclear factor kappa-B kinase subunit epsilon,8
-bio,TARGET:Calcium/calmodulin-dependent protein kinase type 1D,TARGET:Leucine-rich repeat serine/threonine-protein kinase 2,8
-bio,TARGET:Calcium/calmodulin-dependent protein kinase type 1D,TARGET:Mitogen-activated protein kinase kinase kinase 19,8
-bio,TARGET:Calcium/calmodulin-dependent protein kinase type 1D,TARGET:Mitogen-activated protein kinase kinase kinase 2,8
-bio,TARGET:Calcium/calmodulin-dependent protein kinase type 1D,TARGET:NUAK family SNF1-like kinase 2,8
-bio,TARGET:Calcium/calmodulin-dependent protein kinase type 1D,TARGET:Protein-tyrosine kinase 2-beta,8
-bio,TARGET:Calcium/calmodulin-dependent protein kinase type 1D,TARGET:STE20-like serine/threonine-protein kinase,8
-bio,TARGET:Calcium/calmodulin-dependent protein kinase type 1D,TARGET:Serine/threonine-protein kinase 33,8
-bio,TARGET:Calcium/calmodulin-dependent protein kinase type 1D,TARGET:Serine/threonine-protein kinase SIK2,8
-bio,TARGET:Calcium/calmodulin-dependent protein kinase type 1D,TARGET:Serine/threonine-protein kinase TBK1,8
-bio,TARGET:Calcium/calmodulin-dependent protein kinase type 1D,TARGET:Tyrosine-protein kinase Fgr,8
-bio,TARGET:Calcium/calmodulin-dependent protein kinase type 1D,TARGET:Tyrosine-protein kinase Yes,8
-bio,TARGET:Calcium/calmodulin-dependent protein kinase type 1D,TARGET:Tyrosine-protein kinase receptor UFO,8
-bio,TARGET:Calcium/calmodulin-dependent protein kinase type 1D,TARGET:eIF-2-alpha kinase GCN2,8
-bio,TARGET:Calcium/calmodulin-dependent protein kinase type 1D,POTENCY:best_pchembl>=8,8
-bio,TARGET:Calcium/calmodulin-dependent protein kinase type 1D,BREADTH:multi(>=5),8
-bio,TARGET:Calcium/calmodulin-dependent protein kinase type 1D,ASSAY:broad_panel(>=50_kinases_tested),8
-bio,TARGET:Calcium/calmodulin-dependent protein kinase type II subunit delta,POTENCY:best_pchembl>=8,18
-bio,TARGET:Calcium/calmodulin-dependent protein kinase type II subunit delta,BREADTH:multi(>=5),18
-bio,TARGET:Calcium/calmodulin-dependent protein kinase type II subunit gamma,POTENCY:best_pchembl>=8,17
-bio,TARGET:Calcium/calmodulin-dependent protein kinase type II subunit gamma,BREADTH:multi(>=5),17
-bio,TARGET:Casein kinase I isoform epsilon,BREADTH:multi(>=5),11
-bio,TARGET:Casein kinase II subunit alpha',POTENCY:best_pchembl>=8,18
-bio,TARGET:Casein kinase II subunit alpha',BREADTH:multi(>=5),18
-bio,TARGET:Citron Rho-interacting kinase,BREADTH:multi(>=5),12
-bio,TARGET:Cyclin-dependent kinase 1,BREADTH:multi(>=5),17
-bio,TARGET:Cyclin-dependent kinase 13,POTENCY:best_pchembl>=8,9
-bio,TARGET:Cyclin-dependent kinase 13,BREADTH:multi(>=5),9
-bio,TARGET:Cyclin-dependent kinase 14,TARGET:Cyclin-dependent kinase 16,8
-bio,TARGET:Cyclin-dependent kinase 14,TARGET:Cyclin-dependent kinase 7,8
-bio,TARGET:Cyclin-dependent kinase 14,POTENCY:best_pchembl>=8,8
-bio,TARGET:Cyclin-dependent kinase 14,BREADTH:multi(>=5),8
-bio,TARGET:Cyclin-dependent kinase 14,ASSAY:broad_panel(>=50_kinases_tested),8
-bio,TARGET:Cyclin-dependent kinase 16,BREADTH:multi(>=5),18
-bio,TARGET:Cyclin-dependent kinase 17,POTENCY:best_pchembl>=8,16
-bio,TARGET:Cyclin-dependent kinase 17,BREADTH:multi(>=5),16
-bio,TARGET:Cyclin-dependent kinase 3,POTENCY:best_pchembl>=8,8
-bio,TARGET:Cyclin-dependent kinase 3,BREADTH:multi(>=5),8
+bio,TARGET:AarF domain-containing protein kinase 1,ACTION:INHIBITOR,10
+bio,TARGET:Ankyrin repeat and protein kinase domain-containing protein 1,POTENCY:best_pchembl>=8,12
+bio,TARGET:Ankyrin repeat and protein kinase domain-containing protein 1,BREADTH:multi(>=5),12
+bio,TARGET:Ankyrin repeat and protein kinase domain-containing protein 1,ASSAY:broad_panel(>=50_kinases_tested),12
+bio,TARGET:BMP-2-inducible protein kinase,BREADTH:multi(>=5),32
+bio,TARGET:Calcium/calmodulin-dependent protein kinase kinase 1,BREADTH:multi(>=5),16
+bio,TARGET:Calcium/calmodulin-dependent protein kinase type 1G,TARGET:AP2-associated protein kinase 1,8
+bio,TARGET:Calcium/calmodulin-dependent protein kinase type 1G,POTENCY:best_pchembl>=8,8
+bio,TARGET:Calcium/calmodulin-dependent protein kinase type 1G,BREADTH:multi(>=5),8
+bio,TARGET:Calcium/calmodulin-dependent protein kinase type II subunit alpha,BREADTH:multi(>=5),35
+bio,TARGET:Calcium/calmodulin-dependent protein kinase type II subunit gamma,BREADTH:multi(>=5),77
+bio,TARGET:Casein kinase I isoform alpha,POTENCY:best_pchembl>=8,8
+bio,TARGET:Casein kinase I isoform gamma-2,TARGET:Dual specificity protein kinase CLK1,8
+bio,TARGET:Casein kinase I isoform gamma-2,BREADTH:multi(>=5),8
+bio,TARGET:Cyclin-dependent kinase 11A,BREADTH:multi(>=5),8
+bio,TARGET:Cyclin-dependent kinase 14,BREADTH:multi(>=5),14
+bio,TARGET:Cyclin-dependent kinase 15,TARGET:Cyclin-dependent kinase 17,8
+bio,TARGET:Cyclin-dependent kinase 15,BREADTH:multi(>=5),8
+bio,TARGET:Cyclin-dependent kinase 16,BREADTH:multi(>=5),26
+bio,TARGET:Cyclin-dependent kinase 17,BREADTH:multi(>=5),28
+bio,TARGET:Cyclin-dependent kinase 18,TARGET:Cyclin-dependent kinase 17,9
+bio,TARGET:Cyclin-dependent kinase 18,TARGET:Dual specificity protein kinase CLK1,9
+bio,TARGET:Cyclin-dependent kinase 18,POTENCY:best_pchembl>=8,9
+bio,TARGET:Cyclin-dependent kinase 18,BREADTH:multi(>=5),9
 bio,TARGET:Cyclin-dependent kinase 4,BREADTH:multi(>=5),15
-bio,TARGET:Cyclin-dependent kinase 5,BREADTH:multi(>=5),18
-bio,TARGET:Cyclin-dependent kinase 7,BREADTH:multi(>=5),23
-bio,TARGET:Cyclin-dependent kinase 8,BREADTH:multi(>=5),8
-bio,TARGET:Cytoplasmic tyrosine-protein kinase BMX,TARGET:Tyrosine-protein kinase BTK,14
-bio,TARGET:Death-associated protein kinase 1,TARGET:Mitogen-activated protein kinase kinase kinase 19,8
-bio,TARGET:Death-associated protein kinase 1,POTENCY:best_pchembl>=8,8
-bio,TARGET:Death-associated protein kinase 1,BREADTH:multi(>=5),8
-bio,TARGET:Death-associated protein kinase 1,ASSAY:broad_panel(>=50_kinases_tested),8
-bio,TARGET:Death-associated protein kinase 3,POTENCY:best_pchembl>=8,9
-bio,TARGET:Death-associated protein kinase 3,BREADTH:multi(>=5),9
+bio,TARGET:Cyclin-dependent kinase 4,ACTION:INHIBITOR,15
+bio,TARGET:Cyclin-dependent kinase 9,ACTION:INHIBITOR,16
+bio,TARGET:Death-associated protein kinase 1,TARGET:Mitogen-activated protein kinase kinase kinase 19,9
+bio,TARGET:Death-associated protein kinase 1,POTENCY:best_pchembl>=8,9
+bio,TARGET:Death-associated protein kinase 1,BREADTH:multi(>=5),9
+bio,TARGET:Death-associated protein kinase 1,ASSAY:broad_panel(>=50_kinases_tested),9
 bio,TARGET:Dual serine/threonine and tyrosine protein kinase,TARGET:STE20-like serine/threonine-protein kinase,8
 bio,TARGET:Dual serine/threonine and tyrosine protein kinase,TARGET:Serine/threonine-protein kinase 10,8
 bio,TARGET:Dual serine/threonine and tyrosine protein kinase,POTENCY:best_pchembl>=8,8
 bio,TARGET:Dual serine/threonine and tyrosine protein kinase,BREADTH:multi(>=5),8
 bio,TARGET:Dual serine/threonine and tyrosine protein kinase,ASSAY:broad_panel(>=50_kinases_tested),8
-bio,TARGET:Dual specificity mitogen-activated protein kinase kinase 5,BREADTH:multi(>=5),24
-bio,TARGET:Dual specificity protein kinase CLK1,BREADTH:multi(>=5),30
-bio,TARGET:Dual specificity protein kinase CLK2,BREADTH:multi(>=5),21
-bio,TARGET:Dual specificity protein kinase CLK4,BREADTH:multi(>=5),28
-bio,TARGET:Dual specificity protein kinase TTK,POTENCY:best_pchembl>=8,11
-bio,TARGET:Dual specificity tyrosine-phosphorylation-regulated kinase 1A,POTENCY:best_pchembl>=8,18
-bio,TARGET:Dual specificity tyrosine-phosphorylation-regulated kinase 1A,BREADTH:multi(>=5),18
-bio,TARGET:Dual specificity tyrosine-phosphorylation-regulated kinase 1B,POTENCY:best_pchembl>=8,13
-bio,TARGET:Dual specificity tyrosine-phosphorylation-regulated kinase 1B,BREADTH:multi(>=5),13
-bio,TARGET:Dual specificity tyrosine-phosphorylation-regulated kinase 2,POTENCY:best_pchembl>=8,9
-bio,TARGET:Dual specificity tyrosine-phosphorylation-regulated kinase 2,BREADTH:multi(>=5),9
-bio,TARGET:G protein-coupled receptor kinase 4,TARGET:AP2-associated protein kinase 1,9
-bio,TARGET:G protein-coupled receptor kinase 4,TARGET:Mitogen-activated protein kinase kinase kinase 19,9
-bio,TARGET:G protein-coupled receptor kinase 4,TARGET:Mitogen-activated protein kinase kinase kinase 2,9
-bio,TARGET:G protein-coupled receptor kinase 4,TARGET:NUAK family SNF1-like kinase 2,9
-bio,TARGET:G protein-coupled receptor kinase 4,TARGET:Receptor-type tyrosine-protein kinase FLT3,9
-bio,TARGET:G protein-coupled receptor kinase 4,TARGET:STE20-like serine/threonine-protein kinase,9
-bio,TARGET:G protein-coupled receptor kinase 4,TARGET:Serine/threonine-protein kinase TBK1,9
-bio,TARGET:G protein-coupled receptor kinase 4,POTENCY:best_pchembl>=8,9
-bio,TARGET:G protein-coupled receptor kinase 4,BREADTH:multi(>=5),9
-bio,TARGET:G protein-coupled receptor kinase 4,ASSAY:broad_panel(>=50_kinases_tested),9
-bio,TARGET:Glycogen synthase kinase-3 alpha,TARGET:Glycogen synthase kinase-3 beta,13
-bio,TARGET:Glycogen synthase kinase-3 alpha,POTENCY:best_pchembl>=8,13
-bio,TARGET:Glycogen synthase kinase-3 alpha,BREADTH:multi(>=5),13
-bio,TARGET:Homeodomain-interacting protein kinase 1,POTENCY:best_pchembl>=8,11
-bio,TARGET:Homeodomain-interacting protein kinase 1,BREADTH:multi(>=5),11
-bio,TARGET:Homeodomain-interacting protein kinase 1,ASSAY:broad_panel(>=50_kinases_tested),11
-bio,TARGET:Homeodomain-interacting protein kinase 2,POTENCY:best_pchembl>=8,13
-bio,TARGET:Homeodomain-interacting protein kinase 2,BREADTH:multi(>=5),13
-bio,TARGET:Homeodomain-interacting protein kinase 2,ASSAY:broad_panel(>=50_kinases_tested),13
-bio,TARGET:Homeodomain-interacting protein kinase 3,TARGET:Dual specificity protein kinase CLK1,8
-bio,TARGET:Homeodomain-interacting protein kinase 3,TARGET:Receptor-type tyrosine-protein kinase FLT3,8
-bio,TARGET:Homeodomain-interacting protein kinase 3,TARGET:STE20-like serine/threonine-protein kinase,8
-bio,TARGET:Homeodomain-interacting protein kinase 3,TARGET:Serine/threonine-protein kinase 10,8
-bio,TARGET:Homeodomain-interacting protein kinase 3,POTENCY:best_pchembl>=8,8
-bio,TARGET:Homeodomain-interacting protein kinase 3,BREADTH:multi(>=5),8
-bio,TARGET:Homeodomain-interacting protein kinase 4,BREADTH:multi(>=5),17
-bio,TARGET:Inhibitor of nuclear factor kappa-B kinase subunit alpha,TARGET:Receptor-type tyrosine-protein kinase FLT3,8
-bio,TARGET:Inhibitor of nuclear factor kappa-B kinase subunit epsilon,POTENCY:best_pchembl>=8,17
-bio,TARGET:Inhibitor of nuclear factor kappa-B kinase subunit epsilon,BREADTH:multi(>=5),17
+bio,TARGET:Dual serine/threonine and tyrosine protein kinase,ACTION:INHIBITOR,8
+bio,TARGET:Dual specificity protein kinase CLK3,TARGET:Dual specificity protein kinase CLK1,12
+bio,TARGET:Dual specificity protein kinase CLK3,BREADTH:multi(>=5),12
+bio,TARGET:Eukaryotic elongation factor 2 kinase,POTENCY:best_pchembl=6-8,27
+bio,TARGET:G protein-coupled receptor kinase 3,FG:amide,32
+bio,TARGET:G protein-coupled receptor kinase 4,BREADTH:multi(>=5),16
+bio,TARGET:Glucokinase regulatory protein,FG:sulfonamide,63
+bio,TARGET:Homeodomain-interacting protein kinase 3,BREADTH:multi(>=5),19
+bio,TARGET:Hormonally up-regulated neu tumor-associated kinase,TARGET:Cyclin-G-associated kinase,10
+bio,TARGET:Hormonally up-regulated neu tumor-associated kinase,TARGET:Mitogen-activated protein kinase kinase kinase 7,10
+bio,TARGET:Hormonally up-regulated neu tumor-associated kinase,TARGET:NUAK family SNF1-like kinase 2,10
+bio,TARGET:Hormonally up-regulated neu tumor-associated kinase,TARGET:Serine/threonine-protein kinase SIK2,10
+bio,TARGET:Hormonally up-regulated neu tumor-associated kinase,TARGET:Tyrosine-protein kinase Fgr,10
+bio,TARGET:Hormonally up-regulated neu tumor-associated kinase,BREADTH:multi(>=5),10
+bio,TARGET:Hormonally up-regulated neu tumor-associated kinase,ASSAY:broad_panel(>=50_kinases_tested),10
 bio,TARGET:Interleukin-1 receptor-associated kinase 1,POTENCY:best_pchembl>=8,20
 bio,TARGET:Interleukin-1 receptor-associated kinase 1,BREADTH:multi(>=5),20
-bio,TARGET:Interleukin-1 receptor-associated kinase 3,BREADTH:multi(>=5),16
-bio,TARGET:LIM domain kinase 1,RING:c1ccccc1,12
-bio,TARGET:LIM domain kinase 1,POTENCY:best_pchembl>=8,12
-bio,TARGET:LIM domain kinase 1,BREADTH:multi(>=5),12
-bio,TARGET:Leucine-rich repeat serine/threonine-protein kinase 2,POTENCY:best_pchembl>=8,18
-bio,TARGET:Leukocyte tyrosine kinase receptor,BREADTH:multi(>=5),17
-bio,TARGET:MAP kinase-activated protein kinase 2,POTENCY:best_pchembl>=8,10
-bio,TARGET:MAP/microtubule affinity-regulating kinase 3,POTENCY:best_pchembl>=8,17
-bio,TARGET:MAP/microtubule affinity-regulating kinase 3,BREADTH:multi(>=5),17
-bio,TARGET:MAP/microtubule affinity-regulating kinase 4,TARGET:Proto-oncogene tyrosine-protein kinase receptor Ret,12
-bio,TARGET:MAP/microtubule affinity-regulating kinase 4,POTENCY:best_pchembl>=8,12
-bio,TARGET:MAP/microtubule affinity-regulating kinase 4,BREADTH:multi(>=5),12
-bio,TARGET:MAP/microtubule affinity-regulating kinase 4,ASSAY:broad_panel(>=50_kinases_tested),12
-bio,TARGET:Maternal embryonic leucine zipper kinase,POTENCY:best_pchembl>=8,17
-bio,TARGET:Misshapen-like kinase 1,POTENCY:best_pchembl>=8,15
-bio,TARGET:Mitogen-activated protein kinase 11,RING:c1ccccc1,17
-bio,TARGET:Mitogen-activated protein kinase 14,RING:c1ccccc1,25
-bio,TARGET:Mitogen-activated protein kinase 15,POTENCY:best_pchembl>=8,13
-bio,TARGET:Mitogen-activated protein kinase 15,BREADTH:multi(>=5),13
-bio,TARGET:Mitogen-activated protein kinase 15,ASSAY:broad_panel(>=50_kinases_tested),13
-bio,TARGET:Mitogen-activated protein kinase 8,POTENCY:best_pchembl>=8,14
-bio,TARGET:Mitogen-activated protein kinase 8,BREADTH:multi(>=5),14
+bio,TARGET:Interleukin-1 receptor-associated kinase 1,ACTION:INHIBITOR,20
+bio,TARGET:Ketohexokinase,BREADTH:selective(1),123
+bio,TARGET:Microtubule-associated serine/threonine-protein kinase 1,TARGET:Cyclin-G-associated kinase,10
+bio,TARGET:Microtubule-associated serine/threonine-protein kinase 1,TARGET:Mitogen-activated protein kinase kinase kinase 7,10
+bio,TARGET:Microtubule-associated serine/threonine-protein kinase 1,TARGET:NUAK family SNF1-like kinase 2,10
+bio,TARGET:Microtubule-associated serine/threonine-protein kinase 1,BREADTH:multi(>=5),10
+bio,TARGET:Microtubule-associated serine/threonine-protein kinase 1,ASSAY:broad_panel(>=50_kinases_tested),10
+bio,TARGET:Mitogen-activated protein kinase kinase kinase 10,FG:amide,16
+bio,TARGET:Mitogen-activated protein kinase kinase kinase 10,TARGET:Mitogen-activated protein kinase kinase kinase 11,16
 bio,TARGET:Mitogen-activated protein kinase kinase kinase 12,TARGET:Mitogen-activated protein kinase kinase kinase 13,8
 bio,TARGET:Mitogen-activated protein kinase kinase kinase 12,TARGET:Mitogen-activated protein kinase kinase kinase 19,8
 bio,TARGET:Mitogen-activated protein kinase kinase kinase 12,TARGET:Mitogen-activated protein kinase kinase kinase kinase 1,8
@@ -302,269 +1508,261 @@ bio,TARGET:Mitogen-activated protein kinase kinase kinase 12,TARGET:Tyrosine-pro
 bio,TARGET:Mitogen-activated protein kinase kinase kinase 12,POTENCY:best_pchembl>=8,8
 bio,TARGET:Mitogen-activated protein kinase kinase kinase 12,BREADTH:multi(>=5),8
 bio,TARGET:Mitogen-activated protein kinase kinase kinase 12,ASSAY:broad_panel(>=50_kinases_tested),8
-bio,TARGET:Mitogen-activated protein kinase kinase kinase 13,TARGET:Mitogen-activated protein kinase kinase kinase 19,11
-bio,TARGET:Mitogen-activated protein kinase kinase kinase 13,TARGET:STE20-like serine/threonine-protein kinase,11
-bio,TARGET:Mitogen-activated protein kinase kinase kinase 13,TARGET:Tyrosine-protein kinase Yes,11
-bio,TARGET:Mitogen-activated protein kinase kinase kinase 13,TARGET:Tyrosine-protein kinase receptor UFO,11
-bio,TARGET:Mitogen-activated protein kinase kinase kinase 13,POTENCY:best_pchembl>=8,11
-bio,TARGET:Mitogen-activated protein kinase kinase kinase 13,BREADTH:multi(>=5),11
-bio,TARGET:Mitogen-activated protein kinase kinase kinase 13,ASSAY:broad_panel(>=50_kinases_tested),11
-bio,TARGET:Mitogen-activated protein kinase kinase kinase 19,BREADTH:multi(>=5),19
-bio,TARGET:Mitogen-activated protein kinase kinase kinase 2,TARGET:STE20-like serine/threonine-protein kinase,15
-bio,TARGET:Mitogen-activated protein kinase kinase kinase 2,POTENCY:best_pchembl>=8,15
-bio,TARGET:Mitogen-activated protein kinase kinase kinase 2,BREADTH:multi(>=5),15
-bio,TARGET:Mitogen-activated protein kinase kinase kinase 2,ASSAY:broad_panel(>=50_kinases_tested),15
-bio,TARGET:Mitogen-activated protein kinase kinase kinase 20,BREADTH:multi(>=5),18
-bio,TARGET:Mitogen-activated protein kinase kinase kinase 3,POTENCY:best_pchembl>=8,13
-bio,TARGET:Mitogen-activated protein kinase kinase kinase 3,BREADTH:multi(>=5),13
-bio,TARGET:Mitogen-activated protein kinase kinase kinase 7,TARGET:STE20-like serine/threonine-protein kinase,13
-bio,TARGET:Mitogen-activated protein kinase kinase kinase 7,TARGET:Serine/threonine-protein kinase 10,13
-bio,TARGET:Mitogen-activated protein kinase kinase kinase 7,BREADTH:multi(>=5),13
-bio,TARGET:Mitogen-activated protein kinase kinase kinase kinase 1,POTENCY:best_pchembl>=8,19
-bio,TARGET:Mitogen-activated protein kinase kinase kinase kinase 1,BREADTH:multi(>=5),19
-bio,TARGET:Mitogen-activated protein kinase kinase kinase kinase 2,POTENCY:best_pchembl>=8,20
-bio,TARGET:Mitogen-activated protein kinase kinase kinase kinase 2,BREADTH:multi(>=5),20
-bio,TARGET:Mitogen-activated protein kinase kinase kinase kinase 3,POTENCY:best_pchembl>=8,18
-bio,TARGET:Mitogen-activated protein kinase kinase kinase kinase 3,BREADTH:multi(>=5),18
-bio,TARGET:Mitogen-activated protein kinase kinase kinase kinase 4,BREADTH:multi(>=5),23
-bio,TARGET:Mitogen-activated protein kinase kinase kinase kinase 5,BREADTH:multi(>=5),27
-bio,"TARGET:Muscle, skeletal receptor tyrosine-protein kinase",TARGET:Receptor-type tyrosine-protein kinase FLT3,11
-bio,"TARGET:Muscle, skeletal receptor tyrosine-protein kinase",POTENCY:best_pchembl>=8,11
-bio,"TARGET:Muscle, skeletal receptor tyrosine-protein kinase",BREADTH:multi(>=5),11
-bio,"TARGET:Muscle, skeletal receptor tyrosine-protein kinase",ASSAY:broad_panel(>=50_kinases_tested),11
-bio,TARGET:Myosin light chain kinase,POTENCY:best_pchembl>=8,13
-bio,TARGET:Myosin light chain kinase,BREADTH:multi(>=5),13
-bio,TARGET:Myosin light chain kinase family member 4,TARGET:Receptor-type tyrosine-protein kinase FLT3,9
-bio,TARGET:Myosin light chain kinase family member 4,POTENCY:best_pchembl>=8,9
-bio,TARGET:Myosin light chain kinase family member 4,BREADTH:multi(>=5),9
-bio,TARGET:Myosin light chain kinase family member 4,ASSAY:broad_panel(>=50_kinases_tested),9
-bio,"TARGET:Myosin light chain kinase, smooth muscle",POTENCY:best_pchembl>=8,12
-bio,"TARGET:Myosin light chain kinase, smooth muscle",BREADTH:multi(>=5),12
-bio,TARGET:NUAK family SNF1-like kinase 1,TARGET:Receptor-type tyrosine-protein kinase FLT3,10
-bio,TARGET:NUAK family SNF1-like kinase 1,POTENCY:best_pchembl>=8,10
-bio,TARGET:NUAK family SNF1-like kinase 1,BREADTH:multi(>=5),10
-bio,TARGET:NUAK family SNF1-like kinase 2,BREADTH:multi(>=5),16
-bio,TARGET:Non-receptor tyrosine-protein kinase TNK1,BREADTH:multi(>=5),22
-bio,TARGET:Phosphatidylinositol 5-phosphate 4-kinase type-2 beta,TARGET:AP2-associated protein kinase 1,8
-bio,TARGET:Phosphatidylinositol 5-phosphate 4-kinase type-2 beta,TARGET:BMP-2-inducible protein kinase,8
-bio,TARGET:Phosphatidylinositol 5-phosphate 4-kinase type-2 beta,TARGET:G protein-coupled receptor kinase 4,8
-bio,TARGET:Phosphatidylinositol 5-phosphate 4-kinase type-2 beta,TARGET:Mitogen-activated protein kinase kinase kinase 19,8
-bio,TARGET:Phosphatidylinositol 5-phosphate 4-kinase type-2 beta,TARGET:Mitogen-activated protein kinase kinase kinase 2,8
-bio,TARGET:Phosphatidylinositol 5-phosphate 4-kinase type-2 beta,TARGET:NUAK family SNF1-like kinase 2,8
-bio,TARGET:Phosphatidylinositol 5-phosphate 4-kinase type-2 beta,TARGET:Receptor-type tyrosine-protein kinase FLT3,8
-bio,TARGET:Phosphatidylinositol 5-phosphate 4-kinase type-2 beta,TARGET:STE20-like serine/threonine-protein kinase,8
-bio,TARGET:Phosphatidylinositol 5-phosphate 4-kinase type-2 beta,TARGET:Serine/threonine-protein kinase TBK1,8
-bio,TARGET:Phosphatidylinositol 5-phosphate 4-kinase type-2 beta,POTENCY:best_pchembl>=8,8
-bio,TARGET:Phosphatidylinositol 5-phosphate 4-kinase type-2 beta,BREADTH:multi(>=5),8
-bio,TARGET:Phosphatidylinositol 5-phosphate 4-kinase type-2 beta,ASSAY:broad_panel(>=50_kinases_tested),8
-bio,"TARGET:Phosphorylase b kinase gamma catalytic chain, liver/testis isoform",POTENCY:best_pchembl>=8,11
-bio,"TARGET:Phosphorylase b kinase gamma catalytic chain, liver/testis isoform",BREADTH:multi(>=5),11
-bio,"TARGET:Phosphorylase b kinase gamma catalytic chain, skeletal muscle/heart isoform",TARGET:ALK tyrosine kinase receptor,8
-bio,"TARGET:Phosphorylase b kinase gamma catalytic chain, skeletal muscle/heart isoform",TARGET:BMP-2-inducible protein kinase,8
-bio,"TARGET:Phosphorylase b kinase gamma catalytic chain, skeletal muscle/heart isoform",TARGET:Cyclin-G-associated kinase,8
-bio,"TARGET:Phosphorylase b kinase gamma catalytic chain, skeletal muscle/heart isoform",TARGET:Inhibitor of nuclear factor kappa-B kinase subunit epsilon,8
-bio,"TARGET:Phosphorylase b kinase gamma catalytic chain, skeletal muscle/heart isoform",TARGET:Leucine-rich repeat serine/threonine-protein kinase 2,8
-bio,"TARGET:Phosphorylase b kinase gamma catalytic chain, skeletal muscle/heart isoform",TARGET:Mitogen-activated protein kinase kinase kinase 19,8
-bio,"TARGET:Phosphorylase b kinase gamma catalytic chain, skeletal muscle/heart isoform",TARGET:Mitogen-activated protein kinase kinase kinase 2,8
-bio,"TARGET:Phosphorylase b kinase gamma catalytic chain, skeletal muscle/heart isoform",TARGET:NUAK family SNF1-like kinase 2,8
-bio,"TARGET:Phosphorylase b kinase gamma catalytic chain, skeletal muscle/heart isoform",TARGET:STE20-like serine/threonine-protein kinase,8
-bio,"TARGET:Phosphorylase b kinase gamma catalytic chain, skeletal muscle/heart isoform",TARGET:Serine/threonine-protein kinase SIK2,8
-bio,"TARGET:Phosphorylase b kinase gamma catalytic chain, skeletal muscle/heart isoform",TARGET:Serine/threonine-protein kinase TBK1,8
-bio,"TARGET:Phosphorylase b kinase gamma catalytic chain, skeletal muscle/heart isoform",TARGET:Tyrosine-protein kinase Fgr,8
-bio,"TARGET:Phosphorylase b kinase gamma catalytic chain, skeletal muscle/heart isoform",TARGET:Tyrosine-protein kinase Yes,8
-bio,"TARGET:Phosphorylase b kinase gamma catalytic chain, skeletal muscle/heart isoform",TARGET:Tyrosine-protein kinase receptor UFO,8
-bio,"TARGET:Phosphorylase b kinase gamma catalytic chain, skeletal muscle/heart isoform",TARGET:eIF-2-alpha kinase GCN2,8
-bio,"TARGET:Phosphorylase b kinase gamma catalytic chain, skeletal muscle/heart isoform",POTENCY:best_pchembl>=8,8
-bio,"TARGET:Phosphorylase b kinase gamma catalytic chain, skeletal muscle/heart isoform",BREADTH:multi(>=5),8
-bio,"TARGET:Phosphorylase b kinase gamma catalytic chain, skeletal muscle/heart isoform",ASSAY:broad_panel(>=50_kinases_tested),8
-bio,TARGET:Protein kinase C alpha type,POTENCY:best_pchembl>=8,11
-bio,TARGET:Protein kinase C alpha type,BREADTH:multi(>=5),11
-bio,TARGET:Protein kinase C delta type,POTENCY:best_pchembl>=8,12
-bio,TARGET:Protein kinase C delta type,BREADTH:multi(>=5),12
-bio,TARGET:Protein kinase C theta type,POTENCY:best_pchembl>=8,10
-bio,TARGET:Protein-tyrosine kinase 6,BREADTH:multi(>=5),18
-bio,TARGET:Receptor tyrosine-protein kinase erbB-2,RING:c1ccccc1,24
-bio,TARGET:Receptor-interacting serine/threonine-protein kinase 1,POTENCY:best_pchembl>=8,9
-bio,TARGET:Receptor-interacting serine/threonine-protein kinase 2,BREADTH:multi(>=5),20
-bio,TARGET:Receptor-interacting serine/threonine-protein kinase 3,RING:c1ccccc1,11
-bio,TARGET:Receptor-interacting serine/threonine-protein kinase 3,POTENCY:best_pchembl>=8,11
-bio,TARGET:Receptor-interacting serine/threonine-protein kinase 3,BREADTH:multi(>=5),11
-bio,TARGET:Ribosomal protein S6 kinase alpha-1,BREADTH:multi(>=5),13
-bio,TARGET:Ribosomal protein S6 kinase alpha-2,POTENCY:best_pchembl>=8,11
-bio,TARGET:Ribosomal protein S6 kinase alpha-2,BREADTH:multi(>=5),11
-bio,TARGET:Ribosomal protein S6 kinase alpha-2,ASSAY:broad_panel(>=50_kinases_tested),11
-bio,TARGET:Ribosomal protein S6 kinase alpha-3,POTENCY:best_pchembl>=8,15
-bio,TARGET:Ribosomal protein S6 kinase alpha-3,BREADTH:multi(>=5),15
+bio,TARGET:Mitogen-activated protein kinase kinase kinase 12,ACTION:INHIBITOR,8
+bio,TARGET:Mitogen-activated protein kinase kinase kinase 3,POTENCY:best_pchembl>=8,22
+bio,TARGET:Mitogen-activated protein kinase kinase kinase 3,BREADTH:multi(>=5),22
+bio,TARGET:Myosin light chain kinase,POTENCY:best_pchembl>=8,19
+bio,TARGET:Myosin light chain kinase,BREADTH:multi(>=5),19
+bio,"TARGET:Myosin light chain kinase 2, skeletal/cardiac muscle",POTENCY:best_pchembl>=8,10
+bio,"TARGET:Myosin light chain kinase 2, skeletal/cardiac muscle",BREADTH:multi(>=5),10
+bio,"TARGET:Myosin light chain kinase 2, skeletal/cardiac muscle",ASSAY:broad_panel(>=50_kinases_tested),10
+bio,TARGET:Myosin light chain kinase family member 4,BREADTH:multi(>=5),15
+bio,TARGET:Myotonin-protein kinase,POTENCY:best_pchembl>=8,11
+bio,TARGET:Non-receptor tyrosine-protein kinase TNK1,BREADTH:multi(>=5),31
+bio,"TARGET:Phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit beta isoform",ACTION:INHIBITOR,21
+bio,"TARGET:Phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit delta isoform",ACTION:INHIBITOR,26
+bio,"TARGET:Phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit gamma isoform",ACTION:INHIBITOR,23
+bio,TARGET:Phosphatidylinositol 4-kinase alpha,FG:sulfonamide,24
+bio,TARGET:Phosphatidylinositol 4-kinase alpha,FG:aminopyridine_like,24
+bio,TARGET:Phosphatidylinositol 4-kinase alpha,FG:pyridine_N,24
+bio,TARGET:Phosphatidylinositol 4-kinase alpha,FG:biaryl,24
+bio,TARGET:Phosphatidylinositol 4-kinase alpha,RING:c1ccccc1,24
+bio,TARGET:Phosphatidylinositol 4-kinase alpha,BREADTH:selective(1),24
+bio,TARGET:Phosphatidylinositol 4-phosphate 3-kinase C2 domain-containing subunit alpha,PROP:hbd=0-1,9
+bio,TARGET:Phosphatidylinositol 4-phosphate 3-kinase C2 domain-containing subunit alpha,TARGET:Phosphatidylinositol 4-phosphate 3-kinase C2 domain-containing subunit beta,9
+bio,TARGET:Phosphatidylinositol 5-phosphate 4-kinase type-2 beta,TARGET:AP2-associated protein kinase 1,11
+bio,TARGET:Phosphatidylinositol 5-phosphate 4-kinase type-2 beta,TARGET:BMP-2-inducible protein kinase,11
+bio,TARGET:Phosphatidylinositol 5-phosphate 4-kinase type-2 beta,TARGET:G protein-coupled receptor kinase 4,11
+bio,TARGET:Phosphatidylinositol 5-phosphate 4-kinase type-2 beta,TARGET:Mitogen-activated protein kinase kinase kinase 19,11
+bio,TARGET:Phosphatidylinositol 5-phosphate 4-kinase type-2 beta,TARGET:NUAK family SNF1-like kinase 2,11
+bio,TARGET:Phosphatidylinositol 5-phosphate 4-kinase type-2 beta,TARGET:Receptor-type tyrosine-protein kinase FLT3,11
+bio,TARGET:Phosphatidylinositol 5-phosphate 4-kinase type-2 beta,TARGET:STE20-like serine/threonine-protein kinase,11
+bio,TARGET:Phosphatidylinositol 5-phosphate 4-kinase type-2 beta,TARGET:Serine/threonine-protein kinase TBK1,11
+bio,TARGET:Phosphatidylinositol 5-phosphate 4-kinase type-2 beta,POTENCY:best_pchembl>=8,11
+bio,TARGET:Phosphatidylinositol 5-phosphate 4-kinase type-2 beta,BREADTH:multi(>=5),11
+bio,TARGET:Phosphatidylinositol 5-phosphate 4-kinase type-2 beta,ASSAY:broad_panel(>=50_kinases_tested),11
+bio,"TARGET:Phosphoenolpyruvate carboxykinase, cytosolic [GTP]",FG:fluorine,11
+bio,"TARGET:Phosphoenolpyruvate carboxykinase, cytosolic [GTP]",FG:aryl_fluoride,11
+bio,"TARGET:Phosphoenolpyruvate carboxykinase, cytosolic [GTP]",FG:imidazole_like,11
+bio,"TARGET:Phosphoenolpyruvate carboxykinase, cytosolic [GTP]",FG:NH_heteroaromatic,11
+bio,"TARGET:Phosphoenolpyruvate carboxykinase, cytosolic [GTP]",RING:c1ccccc1,11
+bio,"TARGET:Phosphoenolpyruvate carboxykinase, cytosolic [GTP]",RING:c1nc2ncncc2[nH]1,11
+bio,"TARGET:Phosphoenolpyruvate carboxykinase, cytosolic [GTP]",POTENCY:best_pchembl=6-8,11
+bio,"TARGET:Phosphoenolpyruvate carboxykinase, cytosolic [GTP]",BREADTH:selective(1),11
+bio,"TARGET:Phosphorylase b kinase gamma catalytic chain, skeletal muscle/heart isoform",TARGET:ALK tyrosine kinase receptor,12
+bio,"TARGET:Phosphorylase b kinase gamma catalytic chain, skeletal muscle/heart isoform",TARGET:Leucine-rich repeat serine/threonine-protein kinase 2,12
+bio,"TARGET:Phosphorylase b kinase gamma catalytic chain, skeletal muscle/heart isoform",TARGET:Mitogen-activated protein kinase kinase kinase 2,12
+bio,"TARGET:Phosphorylase b kinase gamma catalytic chain, skeletal muscle/heart isoform",TARGET:NUAK family SNF1-like kinase 2,12
+bio,"TARGET:Phosphorylase b kinase gamma catalytic chain, skeletal muscle/heart isoform",TARGET:STE20-like serine/threonine-protein kinase,12
+bio,"TARGET:Phosphorylase b kinase gamma catalytic chain, skeletal muscle/heart isoform",TARGET:Serine/threonine-protein kinase SIK2,12
+bio,"TARGET:Phosphorylase b kinase gamma catalytic chain, skeletal muscle/heart isoform",TARGET:Serine/threonine-protein kinase TBK1,12
+bio,"TARGET:Phosphorylase b kinase gamma catalytic chain, skeletal muscle/heart isoform",TARGET:Tyrosine-protein kinase Fgr,12
+bio,"TARGET:Phosphorylase b kinase gamma catalytic chain, skeletal muscle/heart isoform",TARGET:Tyrosine-protein kinase receptor UFO,12
+bio,"TARGET:Phosphorylase b kinase gamma catalytic chain, skeletal muscle/heart isoform",POTENCY:best_pchembl>=8,12
+bio,"TARGET:Phosphorylase b kinase gamma catalytic chain, skeletal muscle/heart isoform",BREADTH:multi(>=5),12
+bio,"TARGET:Phosphorylase b kinase gamma catalytic chain, skeletal muscle/heart isoform",ASSAY:broad_panel(>=50_kinases_tested),12
+bio,TARGET:Receptor tyrosine-protein kinase erbB-3,FG:pyridine_N,37
+bio,TARGET:Rho-associated protein kinase 1,ACTION:INHIBITOR,11
+bio,TARGET:Rhodopsin kinase GRK7,BREADTH:multi(>=5),15
 bio,TARGET:Ribosomal protein S6 kinase alpha-4,POTENCY:best_pchembl>=8,15
 bio,TARGET:Ribosomal protein S6 kinase alpha-4,BREADTH:multi(>=5),15
-bio,TARGET:Ribosomal protein S6 kinase alpha-5,POTENCY:best_pchembl>=8,10
-bio,TARGET:Ribosomal protein S6 kinase alpha-5,BREADTH:multi(>=5),10
-bio,TARGET:Ribosomal protein S6 kinase alpha-5,ASSAY:broad_panel(>=50_kinases_tested),10
-bio,TARGET:Ribosomal protein S6 kinase alpha-6,BREADTH:multi(>=5),15
-bio,TARGET:Ribosomal protein S6 kinase beta-1,POTENCY:best_pchembl>=8,16
-bio,TARGET:SRSF protein kinase 3,TARGET:ALK tyrosine kinase receptor,8
-bio,TARGET:SRSF protein kinase 3,TARGET:AP2-associated protein kinase 1,8
-bio,TARGET:SRSF protein kinase 3,TARGET:Cyclin-G-associated kinase,8
-bio,TARGET:SRSF protein kinase 3,TARGET:G protein-coupled receptor kinase 4,8
-bio,TARGET:SRSF protein kinase 3,TARGET:Inhibitor of nuclear factor kappa-B kinase subunit epsilon,8
-bio,TARGET:SRSF protein kinase 3,TARGET:Leucine-rich repeat serine/threonine-protein kinase 2,8
-bio,TARGET:SRSF protein kinase 3,TARGET:Mitogen-activated protein kinase kinase kinase 19,8
-bio,TARGET:SRSF protein kinase 3,TARGET:Mitogen-activated protein kinase kinase kinase 2,8
-bio,TARGET:SRSF protein kinase 3,TARGET:Myosin light chain kinase family member 4,8
-bio,TARGET:SRSF protein kinase 3,TARGET:NUAK family SNF1-like kinase 2,8
-bio,TARGET:SRSF protein kinase 3,TARGET:Proto-oncogene tyrosine-protein kinase receptor Ret,8
-bio,TARGET:SRSF protein kinase 3,TARGET:Receptor-type tyrosine-protein kinase FLT3,8
-bio,TARGET:SRSF protein kinase 3,TARGET:STE20-like serine/threonine-protein kinase,8
-bio,TARGET:SRSF protein kinase 3,TARGET:Serine/threonine-protein kinase SIK2,8
-bio,TARGET:SRSF protein kinase 3,TARGET:Serine/threonine-protein kinase TBK1,8
-bio,TARGET:SRSF protein kinase 3,TARGET:Tyrosine-protein kinase Fgr,8
-bio,TARGET:SRSF protein kinase 3,TARGET:Tyrosine-protein kinase Yes,8
-bio,TARGET:SRSF protein kinase 3,TARGET:Tyrosine-protein kinase receptor UFO,8
-bio,TARGET:SRSF protein kinase 3,TARGET:eIF-2-alpha kinase GCN2,8
-bio,TARGET:SRSF protein kinase 3,POTENCY:best_pchembl>=8,8
-bio,TARGET:SRSF protein kinase 3,BREADTH:multi(>=5),8
-bio,TARGET:SRSF protein kinase 3,ASSAY:broad_panel(>=50_kinases_tested),8
-bio,TARGET:STE20-like serine/threonine-protein kinase,BREADTH:multi(>=5),31
-bio,TARGET:Serine/threonine-protein kinase 10,BREADTH:multi(>=5),31
-bio,TARGET:Serine/threonine-protein kinase 16,BREADTH:multi(>=5),15
-bio,TARGET:Serine/threonine-protein kinase 17A,POTENCY:best_pchembl>=8,14
-bio,TARGET:Serine/threonine-protein kinase 17A,BREADTH:multi(>=5),14
-bio,TARGET:Serine/threonine-protein kinase 24,POTENCY:best_pchembl>=8,11
-bio,TARGET:Serine/threonine-protein kinase 26,POTENCY:best_pchembl>=8,10
-bio,TARGET:Serine/threonine-protein kinase 26,BREADTH:multi(>=5),10
-bio,TARGET:Serine/threonine-protein kinase 3,POTENCY:best_pchembl>=8,19
-bio,TARGET:Serine/threonine-protein kinase 3,BREADTH:multi(>=5),19
-bio,TARGET:Serine/threonine-protein kinase 33,TARGET:Mitogen-activated protein kinase kinase kinase 19,10
-bio,TARGET:Serine/threonine-protein kinase 33,TARGET:STE20-like serine/threonine-protein kinase,10
-bio,TARGET:Serine/threonine-protein kinase 33,TARGET:Tyrosine-protein kinase Yes,10
-bio,TARGET:Serine/threonine-protein kinase 33,TARGET:Tyrosine-protein kinase receptor UFO,10
-bio,TARGET:Serine/threonine-protein kinase 33,POTENCY:best_pchembl>=8,10
-bio,TARGET:Serine/threonine-protein kinase 33,BREADTH:multi(>=5),10
-bio,TARGET:Serine/threonine-protein kinase 33,ASSAY:broad_panel(>=50_kinases_tested),10
-bio,TARGET:Serine/threonine-protein kinase 35,BREADTH:multi(>=5),9
-bio,TARGET:Serine/threonine-protein kinase 35,ASSAY:broad_panel(>=50_kinases_tested),9
-bio,TARGET:Serine/threonine-protein kinase 4,POTENCY:best_pchembl>=8,17
-bio,TARGET:Serine/threonine-protein kinase 4,BREADTH:multi(>=5),17
-bio,TARGET:Serine/threonine-protein kinase Chk2,POTENCY:best_pchembl>=8,14
-bio,TARGET:Serine/threonine-protein kinase Chk2,BREADTH:multi(>=5),14
-bio,TARGET:Serine/threonine-protein kinase D1,POTENCY:best_pchembl>=8,9
-bio,TARGET:Serine/threonine-protein kinase D1,BREADTH:multi(>=5),9
-bio,TARGET:Serine/threonine-protein kinase D1,ASSAY:broad_panel(>=50_kinases_tested),9
-bio,TARGET:Serine/threonine-protein kinase D2,POTENCY:best_pchembl>=8,16
-bio,TARGET:Serine/threonine-protein kinase D2,BREADTH:multi(>=5),16
-bio,TARGET:Serine/threonine-protein kinase D3,POTENCY:best_pchembl>=8,19
-bio,TARGET:Serine/threonine-protein kinase D3,BREADTH:multi(>=5),19
-bio,TARGET:Serine/threonine-protein kinase ICK,POTENCY:best_pchembl>=8,15
-bio,TARGET:Serine/threonine-protein kinase ICK,BREADTH:multi(>=5),15
-bio,TARGET:Serine/threonine-protein kinase LATS1,POTENCY:best_pchembl>=8,10
-bio,TARGET:Serine/threonine-protein kinase LATS1,BREADTH:multi(>=5),10
-bio,TARGET:Serine/threonine-protein kinase MARK1,TARGET:Receptor-type tyrosine-protein kinase FLT3,8
-bio,TARGET:Serine/threonine-protein kinase MARK1,TARGET:Tyrosine-protein kinase JAK2,8
-bio,TARGET:Serine/threonine-protein kinase MARK1,POTENCY:best_pchembl>=8,8
-bio,TARGET:Serine/threonine-protein kinase MARK1,BREADTH:multi(>=5),8
-bio,TARGET:Serine/threonine-protein kinase MARK2,POTENCY:best_pchembl>=8,18
-bio,TARGET:Serine/threonine-protein kinase MARK2,BREADTH:multi(>=5),18
+bio,TARGET:Ribosomal protein S6 kinase alpha-4,ACTION:INHIBITOR,15
+bio,TARGET:SRSF protein kinase 3,TARGET:AP2-associated protein kinase 1,11
+bio,TARGET:SRSF protein kinase 3,TARGET:G protein-coupled receptor kinase 4,11
+bio,TARGET:SRSF protein kinase 3,TARGET:Leucine-rich repeat serine/threonine-protein kinase 2,11
+bio,TARGET:SRSF protein kinase 3,TARGET:Mitogen-activated protein kinase kinase kinase 19,11
+bio,TARGET:SRSF protein kinase 3,TARGET:NUAK family SNF1-like kinase 2,11
+bio,TARGET:SRSF protein kinase 3,TARGET:Receptor-type tyrosine-protein kinase FLT3,11
+bio,TARGET:SRSF protein kinase 3,TARGET:STE20-like serine/threonine-protein kinase,11
+bio,TARGET:SRSF protein kinase 3,TARGET:Serine/threonine-protein kinase SIK2,11
+bio,TARGET:SRSF protein kinase 3,TARGET:Serine/threonine-protein kinase TBK1,11
+bio,TARGET:SRSF protein kinase 3,TARGET:Tyrosine-protein kinase Fgr,11
+bio,TARGET:SRSF protein kinase 3,TARGET:Tyrosine-protein kinase receptor UFO,11
+bio,TARGET:SRSF protein kinase 3,POTENCY:best_pchembl>=8,11
+bio,TARGET:SRSF protein kinase 3,BREADTH:multi(>=5),11
+bio,TARGET:SRSF protein kinase 3,ASSAY:broad_panel(>=50_kinases_tested),11
+bio,TARGET:STE20-like serine/threonine-protein kinase,BREADTH:multi(>=5),48
+bio,TARGET:STE20/SPS1-related proline-alanine-rich protein kinase,TARGET:Mitogen-activated protein kinase kinase kinase 13,8
+bio,TARGET:STE20/SPS1-related proline-alanine-rich protein kinase,TARGET:Mitogen-activated protein kinase kinase kinase 7,8
+bio,TARGET:STE20/SPS1-related proline-alanine-rich protein kinase,TARGET:Mitogen-activated protein kinase kinase kinase kinase 1,8
+bio,TARGET:STE20/SPS1-related proline-alanine-rich protein kinase,TARGET:Mitogen-activated protein kinase kinase kinase kinase 4,8
+bio,TARGET:STE20/SPS1-related proline-alanine-rich protein kinase,"TARGET:Muscle, skeletal receptor tyrosine-protein kinase",8
+bio,TARGET:STE20/SPS1-related proline-alanine-rich protein kinase,TARGET:NUAK family SNF1-like kinase 2,8
+bio,TARGET:STE20/SPS1-related proline-alanine-rich protein kinase,TARGET:Ribosomal protein S6 kinase beta-1,8
+bio,TARGET:STE20/SPS1-related proline-alanine-rich protein kinase,TARGET:Serine/threonine-protein kinase SIK2,8
+bio,TARGET:STE20/SPS1-related proline-alanine-rich protein kinase,TARGET:Serine/threonine-protein kinase ULK1,8
+bio,TARGET:STE20/SPS1-related proline-alanine-rich protein kinase,TARGET:Serine/threonine-protein kinase ULK3,8
+bio,TARGET:STE20/SPS1-related proline-alanine-rich protein kinase,TARGET:Tyrosine-protein kinase Fgr,8
+bio,TARGET:STE20/SPS1-related proline-alanine-rich protein kinase,BREADTH:multi(>=5),8
+bio,TARGET:STE20/SPS1-related proline-alanine-rich protein kinase,ASSAY:broad_panel(>=50_kinases_tested),8
+bio,TARGET:Serine/threonine-protein kinase 10,BREADTH:multi(>=5),44
+bio,TARGET:Serine/threonine-protein kinase 16,BREADTH:multi(>=5),25
+bio,TARGET:Serine/threonine-protein kinase 17B,BREADTH:multi(>=5),10
+bio,TARGET:Serine/threonine-protein kinase 25,POTENCY:best_pchembl>=8,9
+bio,TARGET:Serine/threonine-protein kinase 25,BREADTH:multi(>=5),9
+bio,TARGET:Serine/threonine-protein kinase 26,BREADTH:multi(>=5),22
+bio,TARGET:Serine/threonine-protein kinase 35,BREADTH:multi(>=5),16
+bio,TARGET:Serine/threonine-protein kinase 38,TARGET:Ribosomal protein S6 kinase beta-1,9
+bio,TARGET:Serine/threonine-protein kinase 38,TARGET:Serine/threonine-protein kinase ULK3,9
+bio,TARGET:Serine/threonine-protein kinase 38,TARGET:Tyrosine-protein kinase Fgr,9
+bio,TARGET:Serine/threonine-protein kinase 38,BREADTH:multi(>=5),9
+bio,TARGET:Serine/threonine-protein kinase 38,ASSAY:broad_panel(>=50_kinases_tested),9
+bio,TARGET:Serine/threonine-protein kinase BRSK2,BREADTH:multi(>=5),8
+bio,TARGET:Serine/threonine-protein kinase D3,POTENCY:best_pchembl>=8,20
+bio,TARGET:Serine/threonine-protein kinase D3,BREADTH:multi(>=5),20
+bio,TARGET:Serine/threonine-protein kinase DCLK2,BREADTH:multi(>=5),8
+bio,TARGET:Serine/threonine-protein kinase MRCK beta,BREADTH:multi(>=5),10
 bio,TARGET:Serine/threonine-protein kinase N1,POTENCY:best_pchembl>=8,13
 bio,TARGET:Serine/threonine-protein kinase N1,BREADTH:multi(>=5),13
-bio,TARGET:Serine/threonine-protein kinase N2,POTENCY:best_pchembl>=8,11
-bio,TARGET:Serine/threonine-protein kinase N2,BREADTH:multi(>=5),11
-bio,TARGET:Serine/threonine-protein kinase Nek9,RING:c1ccccc1,8
-bio,TARGET:Serine/threonine-protein kinase Nek9,BREADTH:multi(>=5),8
-bio,TARGET:Serine/threonine-protein kinase PAK 3,TARGET:Proto-oncogene tyrosine-protein kinase receptor Ret,9
-bio,TARGET:Serine/threonine-protein kinase PAK 3,TARGET:Tyrosine-protein kinase Yes,9
-bio,TARGET:Serine/threonine-protein kinase PAK 3,BREADTH:multi(>=5),9
-bio,TARGET:Serine/threonine-protein kinase PAK 4,POTENCY:best_pchembl>=8,11
-bio,TARGET:Serine/threonine-protein kinase PAK 4,BREADTH:multi(>=5),11
-bio,TARGET:Serine/threonine-protein kinase PLK1,POTENCY:best_pchembl>=8,11
-bio,TARGET:Serine/threonine-protein kinase RIO1,TARGET:AP2-associated protein kinase 1,8
-bio,TARGET:Serine/threonine-protein kinase RIO1,TARGET:G protein-coupled receptor kinase 4,8
-bio,TARGET:Serine/threonine-protein kinase RIO1,TARGET:Homeodomain-interacting protein kinase 2,8
-bio,TARGET:Serine/threonine-protein kinase RIO1,TARGET:Mitogen-activated protein kinase kinase kinase 19,8
-bio,TARGET:Serine/threonine-protein kinase RIO1,TARGET:Mitogen-activated protein kinase kinase kinase 2,8
-bio,TARGET:Serine/threonine-protein kinase RIO1,TARGET:NUAK family SNF1-like kinase 2,8
-bio,TARGET:Serine/threonine-protein kinase RIO1,TARGET:Receptor-type tyrosine-protein kinase FLT3,8
-bio,TARGET:Serine/threonine-protein kinase RIO1,TARGET:STE20-like serine/threonine-protein kinase,8
-bio,TARGET:Serine/threonine-protein kinase RIO1,TARGET:Serine/threonine-protein kinase TBK1,8
-bio,TARGET:Serine/threonine-protein kinase RIO1,POTENCY:best_pchembl>=8,8
-bio,TARGET:Serine/threonine-protein kinase RIO1,BREADTH:multi(>=5),8
-bio,TARGET:Serine/threonine-protein kinase RIO1,ASSAY:broad_panel(>=50_kinases_tested),8
-bio,TARGET:Serine/threonine-protein kinase SIK1,POTENCY:best_pchembl>=8,9
-bio,TARGET:Serine/threonine-protein kinase SIK1,BREADTH:multi(>=5),9
-bio,TARGET:Serine/threonine-protein kinase SIK2,BREADTH:multi(>=5),28
-bio,TARGET:Serine/threonine-protein kinase SIK3,TARGET:Serine/threonine-protein kinase SIK2,9
-bio,TARGET:Serine/threonine-protein kinase SIK3,POTENCY:best_pchembl>=8,9
-bio,TARGET:Serine/threonine-protein kinase SIK3,BREADTH:multi(>=5),9
-bio,TARGET:Serine/threonine-protein kinase STK11,POTENCY:best_pchembl>=8,11
-bio,TARGET:Serine/threonine-protein kinase STK11,BREADTH:multi(>=5),11
-bio,TARGET:Serine/threonine-protein kinase TAO1,POTENCY:best_pchembl>=8,16
-bio,TARGET:Serine/threonine-protein kinase TAO2,BREADTH:multi(>=5),8
-bio,TARGET:Serine/threonine-protein kinase TAO3,BREADTH:multi(>=5),13
-bio,TARGET:Serine/threonine-protein kinase TBK1,POTENCY:best_pchembl>=8,22
-bio,TARGET:Serine/threonine-protein kinase TBK1,BREADTH:multi(>=5),22
-bio,TARGET:Serine/threonine-protein kinase ULK1,POTENCY:best_pchembl>=8,12
-bio,TARGET:Serine/threonine-protein kinase ULK1,BREADTH:multi(>=5),12
-bio,TARGET:Serine/threonine-protein kinase ULK2,TARGET:Interleukin-1 receptor-associated kinase 1,11
-bio,TARGET:Serine/threonine-protein kinase ULK2,POTENCY:best_pchembl>=8,11
-bio,TARGET:Serine/threonine-protein kinase ULK2,BREADTH:multi(>=5),11
-bio,TARGET:Serine/threonine-protein kinase ULK2,ASSAY:broad_panel(>=50_kinases_tested),11
-bio,TARGET:Serine/threonine-protein kinase ULK3,POTENCY:best_pchembl>=8,19
-bio,TARGET:Serine/threonine-protein kinase ULK3,BREADTH:multi(>=5),19
-bio,TARGET:Serine/threonine-protein kinase mTOR,FG:pyridine_N,20
-bio,TARGET:Serine/threonine-protein kinase pim-1,POTENCY:best_pchembl>=8,9
-bio,TARGET:Serine/threonine-protein kinase pim-1,BREADTH:multi(>=5),9
-bio,TARGET:TRAF2 and NCK-interacting protein kinase,POTENCY:best_pchembl>=8,16
-bio,TARGET:TRAF2 and NCK-interacting protein kinase,BREADTH:multi(>=5),16
-bio,TARGET:Tyrosine-protein kinase ABL2,BREADTH:multi(>=5),24
-bio,TARGET:Tyrosine-protein kinase CSK,POTENCY:best_pchembl>=8,11
-bio,TARGET:Tyrosine-protein kinase CSK,BREADTH:multi(>=5),11
-bio,TARGET:Tyrosine-protein kinase FRK,BREADTH:multi(>=5),30
-bio,TARGET:Tyrosine-protein kinase Fer,BREADTH:multi(>=5),28
-bio,TARGET:Tyrosine-protein kinase Fes/Fps,POTENCY:best_pchembl>=8,15
-bio,TARGET:Tyrosine-protein kinase Fes/Fps,BREADTH:multi(>=5),15
-bio,TARGET:Tyrosine-protein kinase Fgr,BREADTH:multi(>=5),21
-bio,TARGET:Tyrosine-protein kinase Fyn,BREADTH:multi(>=5),24
+bio,TARGET:Serine/threonine-protein kinase N1,ACTION:INHIBITOR,13
+bio,TARGET:Serine/threonine-protein kinase Nek11,BREADTH:multi(>=5),8
+bio,TARGET:Serine/threonine-protein kinase Nek3,TARGET:Cyclin-G-associated kinase,10
+bio,TARGET:Serine/threonine-protein kinase Nek3,BREADTH:multi(>=5),10
+bio,TARGET:Serine/threonine-protein kinase Nek4,BREADTH:multi(>=5),61
+bio,TARGET:Serine/threonine-protein kinase Nek9,RING:c1ccccc1,9
+bio,TARGET:Serine/threonine-protein kinase Nek9,BREADTH:multi(>=5),9
+bio,TARGET:Serine/threonine-protein kinase PAK 1,BREADTH:multi(>=5),26
+bio,TARGET:Serine/threonine-protein kinase PAK 3,TARGET:Proto-oncogene tyrosine-protein kinase receptor Ret,10
+bio,TARGET:Serine/threonine-protein kinase PAK 3,TARGET:Tyrosine-protein kinase Yes,10
+bio,TARGET:Serine/threonine-protein kinase PAK 3,BREADTH:multi(>=5),10
+bio,TARGET:Serine/threonine-protein kinase PAK 6,TARGET:Serine/threonine-protein kinase PAK 4,14
+bio,TARGET:Serine/threonine-protein kinase RIO1,TARGET:AP2-associated protein kinase 1,13
+bio,TARGET:Serine/threonine-protein kinase RIO1,TARGET:Mitogen-activated protein kinase kinase kinase 19,13
+bio,TARGET:Serine/threonine-protein kinase RIO1,BREADTH:multi(>=5),13
+bio,TARGET:Serine/threonine-protein kinase RIO1,ASSAY:broad_panel(>=50_kinases_tested),13
+bio,TARGET:Serine/threonine-protein kinase RIO3,TARGET:Mitogen-activated protein kinase kinase kinase 19,13
+bio,TARGET:Serine/threonine-protein kinase RIO3,BREADTH:multi(>=5),13
+bio,TARGET:Serine/threonine-protein kinase RIO3,ASSAY:broad_panel(>=50_kinases_tested),13
+bio,TARGET:Serine/threonine-protein kinase SBK1,TARGET:NUAK family SNF1-like kinase 2,11
+bio,TARGET:Serine/threonine-protein kinase SBK1,TARGET:Serine/threonine-protein kinase SIK2,11
+bio,TARGET:Serine/threonine-protein kinase SBK1,TARGET:Serine/threonine-protein kinase ULK1,11
+bio,TARGET:Serine/threonine-protein kinase SBK1,TARGET:Serine/threonine-protein kinase ULK3,11
+bio,TARGET:Serine/threonine-protein kinase SBK1,TARGET:Tyrosine-protein kinase Fgr,11
+bio,TARGET:Serine/threonine-protein kinase SBK1,BREADTH:multi(>=5),11
+bio,TARGET:Serine/threonine-protein kinase SBK1,ASSAY:broad_panel(>=50_kinases_tested),11
+bio,TARGET:Serine/threonine-protein kinase SMG1,FG:diarylamine_NH,16
+bio,TARGET:Serine/threonine-protein kinase SMG1,FG:anilino_heteroaryl,16
+bio,TARGET:Serine/threonine-protein kinase SMG1,FG:aminopyrimidine,16
+bio,TARGET:Serine/threonine-protein kinase SMG1,FG:aminopyridine_like,16
+bio,TARGET:Serine/threonine-protein kinase SMG1,FG:pyridine_N,16
+bio,TARGET:Serine/threonine-protein kinase SMG1,FG:biaryl,16
+bio,TARGET:Serine/threonine-protein kinase SMG1,RING:c1ccccc1,16
+bio,TARGET:Serine/threonine-protein kinase SMG1,RING:c1cncnc1,16
+bio,TARGET:Serine/threonine-protein kinase STK11,BREADTH:multi(>=5),14
+bio,TARGET:Serine/threonine-protein kinase Sgk1,FG:pyridine_N,12
+bio,TARGET:Serine/threonine-protein kinase Sgk1,FG:NH_heteroaromatic,12
+bio,TARGET:Serine/threonine-protein kinase Sgk1,FG:biaryl,12
+bio,TARGET:Serine/threonine-protein kinase Sgk1,POTENCY:best_pchembl=6-8,12
+bio,TARGET:Serine/threonine-protein kinase TNNI3K,BREADTH:multi(>=5),13
+bio,TARGET:Serine/threonine-protein kinase ULK3,BREADTH:multi(>=5),33
+bio,TARGET:Serine/threonine-protein kinase WNK1,FG:biaryl,10
+bio,TARGET:Serine/threonine-protein kinase WNK1,RING:c1ccccc1,10
+bio,TARGET:Serine/threonine-protein kinase WNK1,PROP:hbd=0-1,10
+bio,TARGET:Serine/threonine-protein kinase WNK1,BREADTH:selective(1),10
+bio,TARGET:Testis-specific serine/threonine-protein kinase 2,BREADTH:multi(>=5),29
+bio,"TARGET:Thymidine kinase 2, mitochondrial",FG:NH_heteroaromatic,15
+bio,"TARGET:Thymidine kinase 2, mitochondrial",POTENCY:best_pchembl=6-8,15
+bio,"TARGET:Thymidine kinase 2, mitochondrial",BREADTH:selective(1),15
+bio,"TARGET:Thymidine kinase, cytosolic",FG:NH_heteroaromatic,10
+bio,"TARGET:Thymidine kinase, cytosolic",BREADTH:selective(1),10
 bio,TARGET:Tyrosine-protein kinase HCK,BREADTH:multi(>=5),21
-bio,TARGET:Tyrosine-protein kinase ITK/TSK,BREADTH:multi(>=5),18
-bio,TARGET:Tyrosine-protein kinase Mer,POTENCY:best_pchembl>=8,18
-bio,TARGET:Tyrosine-protein kinase Mer,BREADTH:multi(>=5),18
-bio,TARGET:Tyrosine-protein kinase TXK,BREADTH:multi(>=5),14
-bio,TARGET:Tyrosine-protein kinase Yes,BREADTH:multi(>=5),31
-bio,TARGET:Tyrosine-protein kinase receptor TYRO3,TARGET:Tyrosine-protein kinase receptor UFO,12
-bio,TARGET:Tyrosine-protein kinase receptor TYRO3,BREADTH:multi(>=5),12
-bio,TARGET:Tyrosine-protein kinase receptor Tie-1,TARGET:STE20-like serine/threonine-protein kinase,11
-bio,TARGET:Tyrosine-protein kinase receptor Tie-1,BREADTH:multi(>=5),11
-bio,TARGET:cAMP-dependent protein kinase catalytic subunit alpha,POTENCY:best_pchembl>=8,10
-bio,TARGET:cAMP-dependent protein kinase catalytic subunit alpha,BREADTH:multi(>=5),10
+bio,TARGET:Tyrosine-protein kinase HCK,ACTION:INHIBITOR,21
+bio,TARGET:Tyrosine-protein kinase receptor Tie-1,BREADTH:multi(>=5),22
 bio,TARGET:cAMP-dependent protein kinase catalytic subunit beta,POTENCY:best_pchembl>=8,8
 bio,TARGET:cAMP-dependent protein kinase catalytic subunit beta,BREADTH:multi(>=5),8
-bio,TARGET:eIF-2-alpha kinase GCN2,BREADTH:multi(>=5),12
-bio,ASSAY:broad_panel(>=50_kinases_tested),BREADTH:multi(>=5),41
+bio,TARGET:cAMP-dependent protein kinase catalytic subunit beta,ACTION:INHIBITOR,8
+bio,TARGET:eIF-2-alpha kinase GCN2,BREADTH:multi(>=5),16
+bio,ASSAY:broad_panel(>=50_kinases_tested),BREADTH:multi(>=5),82
+bio,MOA:ALK tyrosine kinase receptor inhibitor,ACTION:INHIBITOR,10
+bio,MOA:Cyclin-dependent kinase 1 inhibitor,ACTION:INHIBITOR,9
+bio,MOA:Cyclin-dependent kinase 2 inhibitor,ACTION:INHIBITOR,11
+bio,MOA:Cyclin-dependent kinase 4 inhibitor,ACTION:INHIBITOR,11
+bio,MOA:Dual specificity mitogen-activated protein kinase kinase 1 inhibitor,ACTION:INHIBITOR,14
 bio,MOA:Dual specificity mitogen-activated protein kinase kinase 2 inhibitor,MOA:Dual specificity mitogen-activated protein kinase kinase 1 inhibitor,13
+bio,MOA:Dual specificity mitogen-activated protein kinase kinase 2 inhibitor,ACTION:INHIBITOR,13
+bio,MOA:Epidermal growth factor receptor erbB1 inhibitor,FG:diarylamine_NH,8
+bio,MOA:Epidermal growth factor receptor erbB1 inhibitor,FG:pyridine_N,8
+bio,MOA:Epidermal growth factor receptor erbB1 inhibitor,ACTION:INHIBITOR,8
 bio,MOA:MAP kinase p38 alpha inhibitor,RING:c1ccccc1,25
+bio,MOA:MAP kinase p38 alpha inhibitor,ACTION:INHIBITOR,25
+bio,MOA:PI3-kinase class I inhibitor,ACTION:INHIBITOR,8
+bio,MOA:PI3-kinase p110-delta subunit inhibitor,ACTION:INHIBITOR,15
+bio,MOA:Receptor protein-tyrosine kinase erbB-2 inhibitor,ACTION:INHIBITOR,21
+bio,MOA:Serine/threonine-protein kinase AKT inhibitor,PROP:mol_weight=350-450,8
+bio,MOA:Serine/threonine-protein kinase AKT inhibitor,ACTION:INHIBITOR,8
+bio,MOA:Serine/threonine-protein kinase Aurora-A inhibitor,ACTION:INHIBITOR,10
+bio,MOA:Serine/threonine-protein kinase Aurora-B inhibitor,ACTION:INHIBITOR,8
+bio,MOA:Serine/threonine-protein kinase B-raf inhibitor,ACTION:INHIBITOR,12
+bio,MOA:Serine/threonine-protein kinase mTOR inhibitor,ACTION:INHIBITOR,22
+bio,MOA:Tyrosine-protein kinase ABL inhibitor,ACTION:INHIBITOR,18
 bio,MOA:Tyrosine-protein kinase BTK inhibitor,FG:amide,18
+bio,MOA:Tyrosine-protein kinase BTK inhibitor,ACTION:INHIBITOR,18
+bio,MOA:Tyrosine-protein kinase JAK1 inhibitor,ACTION:INHIBITOR,12
+bio,MOA:Tyrosine-protein kinase JAK2 inhibitor,ACTION:INHIBITOR,18
+bio,MOA:Tyrosine-protein kinase JAK3 inhibitor,ACTION:INHIBITOR,10
 bio,MOA:Tyrosine-protein kinase SRC inhibitor,FG:aryl_ether,8
 bio,MOA:Tyrosine-protein kinase SRC inhibitor,FG:basic_aliphatic_amine,8
 bio,MOA:Tyrosine-protein kinase SRC inhibitor,FG:pyridine_N,8
 bio,MOA:Tyrosine-protein kinase SRC inhibitor,PROP:hbd=0-1,8
+bio,MOA:Tyrosine-protein kinase SRC inhibitor,ACTION:INHIBITOR,8
 bio,MOA:Tyrosine-protein kinase SYK inhibitor,FG:pyridine_N,11
-bio,DIS:brain neoplasm,DIS:cancer,8
-bio,DIS:brain neoplasm,DIS:non-small cell lung carcinoma,8
-bio,DIS:carcinoma,DIS:non-small cell lung carcinoma,10
-bio,DIS:central nervous system neoplasm,FG:pyridine_N,8
-bio,DIS:chronic graft versus host disease,FG:pyridine_N,8
-bio,DIS:colorectal adenocarcinoma,DIS:neoplasm,11
-bio,DIS:endometrial cancer,DIS:neoplasm,15
-bio,DIS:kidney cancer,DIS:neoplasm,8
-bio,DIS:lymphoid leukemia,DIS:neoplasm,8
-bio,DIS:male breast carcinoma,DIS:breast cancer,9
-bio,DIS:male breast carcinoma,DIS:neoplasm,9
-bio,DIS:malignant colon neoplasm,DIS:neoplasm,9
-bio,DIS:myeloid leukemia,RING:c1ccccc1,8
-bio,DIS:paraganglioma,FG:pyridine_N,10
-bio,DIS:peritoneum cancer,DIS:breast cancer,12
-bio,DIS:prostate adenocarcinoma,DIS:neoplasm,10
-bio,DIS:sarcoma,DIS:neoplasm,9
-bio,DIS:squamous cell carcinoma,FG:pyridine_N,10
-bio,DIS:squamous cell carcinoma,DIS:neoplasm,10
-bio,DIS:thyroid carcinoma,FG:fluorine,13
-bio,DIS:urinary bladder cancer,DIS:breast cancer,13
+bio,MOA:Tyrosine-protein kinase SYK inhibitor,ACTION:INHIBITOR,11
+bio,MOA:Tyrosine-protein kinase receptor FLT3 inhibitor,ACTION:INHIBITOR,34
+bio,MOA:Tyrosine-protein kinase receptor RET inhibitor,ACTION:INHIBITOR,13
+bio,MOA:Vascular endothelial growth factor receptor inhibitor,ACTION:INHIBITOR,13
+bio,DIS:adenocarcinoma,DIS:cancer,13
+bio,DIS:adenocarcinoma,DIS:neoplasm,13
+bio,DIS:adenocarcinoma,DIS:non-small cell lung carcinoma,13
+bio,DIS:adrenal cortex carcinoma,DIS:hepatocellular carcinoma,8
+bio,DIS:adrenal cortex carcinoma,DIS:neoplasm,8
+bio,DIS:adrenal cortex carcinoma,DIS:non-small cell lung carcinoma,8
+bio,DIS:anaplastic astrocytoma,DIS:glioblastoma multiforme,11
+bio,DIS:anaplastic large cell lymphoma,DIS:neoplasm,11
+bio,DIS:angiosarcoma,STATUS:approved,8
+bio,DIS:biliary tract cancer,DIS:neoplasm,11
+bio,"DIS:blast phase chronic myelogenous leukemia, bcr-abl1 positive",DIS:neoplasm,9
+bio,DIS:cervical cancer,DIS:neoplasm,21
+bio,DIS:colorectal adenocarcinoma,DIS:neoplasm,20
+bio,DIS:colorectal carcinoma,ACTION:INHIBITOR,10
+bio,DIS:colorectal carcinoma,DIS:neoplasm,10
+bio,DIS:diffuse intrinsic pontine glioma,FG:pyridine_N,8
+bio,DIS:diffuse intrinsic pontine glioma,ACTION:INHIBITOR,8
+bio,DIS:endometrial cancer,DIS:neoplasm,30
+bio,DIS:esophageal squamous cell carcinoma,DIS:breast cancer,9
+bio,DIS:esophageal squamous cell carcinoma,DIS:neoplasm,9
+bio,DIS:fallopian tube carcinoma,DIS:breast cancer,8
+bio,DIS:fallopian tube carcinoma,DIS:cancer,8
+bio,DIS:fallopian tube carcinoma,DIS:ovarian cancer,8
+bio,DIS:follicular thyroid carcinoma,DIS:neoplasm,9
+bio,DIS:follicular thyroid carcinoma,DIS:papillary thyroid carcinoma,9
+bio,DIS:head and neck malignant neoplasia,DIS:breast cancer,16
+bio,DIS:head and neck malignant neoplasia,DIS:neoplasm,16
+bio,DIS:idiopathic pulmonary fibrosis,RING:c1ccccc1,8
+bio,DIS:kidney cancer,DIS:neoplasm,21
+bio,DIS:liver cancer,DIS:neoplasm,12
+bio,DIS:low grade glioma,ACTION:INHIBITOR,9
+bio,DIS:lung adenocarcinoma,DIS:neoplasm,10
+bio,DIS:lung adenocarcinoma,DIS:non-small cell lung carcinoma,10
+bio,DIS:lymphoblastic lymphoma,DIS:leukemia,8
+bio,DIS:lymphoblastic lymphoma,DIS:lymphoma,8
+bio,DIS:lymphoblastic lymphoma,DIS:neoplasm,8
+bio,DIS:lymphoblastic lymphoma,DIS:prostate cancer,8
+bio,DIS:lymphoid leukemia,DIS:neoplasm,15
+bio,DIS:male breast carcinoma,DIS:breast cancer,11
+bio,DIS:male breast carcinoma,DIS:neoplasm,11
+bio,DIS:malignant glioma,DIS:neoplasm,11
+bio,DIS:marginal zone b-cell lymphoma,DIS:chronic lymphocytic leukemia,8
+bio,DIS:marginal zone b-cell lymphoma,DIS:mantle cell lymphoma,8
+bio,DIS:medullary thyroid gland carcinoma,DIS:neoplasm,10
+bio,DIS:nasopharyngeal carcinoma,DIS:neoplasm,8
+bio,DIS:neuroendocrine neoplasm,DIS:non-small cell lung carcinoma,12
+bio,DIS:osteoarthritis,RING:c1ccccc1,8
+bio,DIS:squamous cell lung carcinoma,DIS:breast cancer,12
+bio,DIS:stomach neoplasm,DIS:cancer,8
+bio,DIS:stomach neoplasm,DIS:neoplasm,8
+bio,DIS:upper aerodigestive tract neoplasm,DIS:neoplasm,10
+bio,DIS:urinary bladder carcinoma,DIS:breast cancer,9
+bio,DIS:urinary bladder carcinoma,DIS:neoplasm,9
+bio,DIS:urinary bladder carcinoma,DIS:prostate cancer,9
+bio,DIS:urinary bladder carcinoma,DIS:renal cell carcinoma,9
+bio,DIS:uveal melanoma,ACTION:INHIBITOR,11

@@ -1,16 +1,18 @@
 metric,value
-structure DB: transactions,20275
-structure DB: items,179
-structure DB: items per transaction (mean / median),16.7 / 17
-structure DB: distinct transactions,19103
-structure DB: items with support >= 1% / 5% / 10%,116 / 67 / 54
-biology DB: transactions,321
-biology DB: items,397
-biology DB: items per transaction (mean / median),36.5 / 28
-biology DB: distinct transactions,321
-biology DB: items with support >= 1% / 5% / 10%,397 / 201 / 89
-records in molecules_cleaned,20316
-parents (population),20275
-records merged into a parent,35
-records held out,6
-false structural items prevented (raw SMILES of salts),40
+structure DB: transactions,54949
+structure DB: items,276
+structure DB: items per transaction (mean / median),16.3 / 16
+structure DB: distinct transactions,43225
+structure DB: items with support >= 1% / 5% / 10%,110 / 67 / 50
+biology DB: transactions,35263
+biology DB: items,981
+biology DB: items per transaction (mean / median),19.2 / 19
+biology DB: distinct transactions,29198
+biology DB: items with support >= 1% / 5% / 10%,145 / 71 / 54
+records in molecules_cleaned,55460
+parents (population),54949
+records merged into a parent,500
+records held out,11
+parent connectivity differs from teammate,2
+teammate groups split,0
+false structural items prevented (raw SMILES of salts),330

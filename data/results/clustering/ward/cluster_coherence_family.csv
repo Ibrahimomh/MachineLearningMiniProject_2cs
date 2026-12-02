@@ -1,0 +1,31 @@
+cluster,n_molecules,mean_intra_tanimoto,tanimoto_vs_random,activity_share,n_scaffolds,scaffolds_per_100_molecules,mcs_atoms,likely_leftover,why,kinase_vs_disease
+0,6044,0.152,1.23,0.569,3239,53.6,5.0,True,loose chemistry + no common core,yes
+1,5913,0.129,1.04,0.604,3354,56.7,1.0,True,loose chemistry + no common core,no expectation
+2,5228,0.15,1.22,0.419,3293,63.0,2.0,True,loose chemistry + few molecules with kinase data,no expectation
+3,3183,0.149,1.21,0.711,1433,45.0,2.0,True,loose chemistry + no common core,no expectation
+4,3047,0.143,1.16,0.741,1309,43.0,6.0,False,,no expectation
+5,2932,0.21,1.71,0.523,1457,49.7,20.0,False,,no expectation
+6,2872,0.13,1.05,0.717,1345,46.8,6.0,False,,no expectation
+7,2504,0.162,1.32,0.627,1412,56.4,5.0,True,loose chemistry + no common core,yes
+8,2154,0.205,1.66,0.558,1241,57.6,9.0,False,,yes
+9,1723,0.163,1.32,0.468,949,55.1,6.0,True,loose chemistry + few molecules with kinase data,yes
+10,1684,0.237,1.92,0.542,838,49.8,12.0,False,,yes
+11,1681,0.162,1.31,0.593,1019,60.6,10.0,False,,no expectation
+12,1618,0.185,1.5,0.726,760,47.0,8.0,False,,
+13,1387,0.225,1.83,0.686,571,41.2,11.0,False,,yes
+14,1343,0.149,1.21,0.852,592,44.1,7.0,False,,no expectation
+15,1328,0.172,1.4,0.674,690,52.0,7.0,False,,no
+16,1094,0.256,2.08,0.697,492,45.0,7.0,False,,no expectation
+17,1061,0.233,1.89,0.756,372,35.1,10.0,False,,
+18,1017,0.301,2.44,0.801,500,49.2,19.0,False,,no expectation
+19,988,0.215,1.75,0.872,367,37.1,12.0,False,,no expectation
+20,884,0.303,2.45,0.671,407,46.0,13.0,False,,yes
+21,871,0.262,2.12,0.679,399,45.8,14.0,False,,no expectation
+22,745,0.425,3.45,0.893,165,22.1,22.0,False,,
+23,735,0.284,2.3,0.894,356,48.4,26.0,False,,
+24,638,0.32,2.6,0.893,233,36.5,8.0,False,,
+25,612,0.407,3.3,0.858,189,30.9,21.0,False,,
+26,448,0.458,3.72,0.862,71,15.8,32.0,False,,
+27,435,0.389,3.16,0.66,161,37.0,24.0,False,,no expectation
+28,401,0.522,4.23,0.87,66,16.5,28.0,False,,
+29,379,0.463,3.75,0.995,100,26.4,20.0,False,,

@@ -1,0 +1,30 @@
+{
+  "model": "HDBSCAN",
+  "techniques": {
+    "input_features": "fingerprints_ecfp4_2048.npz (2048-bit ECFP4)",
+    "weighting": "TfidfTransformer(sublinear_tf=True)",
+    "dim_reduction": "UMAP(n_components=15, n_neighbors=20, min_dist=0.0, metric='jaccard')",
+    "explained_variance_pct": null,
+    "normalization": "L2 normalize"
+  },
+  "parameters": {
+    "min_cluster_size": 15,
+    "min_samples": 3,
+    "cluster_selection_epsilon": 0.05,
+    "cluster_selection_method": "leaf",
+    "metric": "euclidean"
+  },
+  "results": {
+    "n_molecules": 54949,
+    "n_clusters": 1090,
+    "noise_pct": 6.03,
+    "median_cluster_size": 35,
+    "max_cluster_size": 311,
+    "mean_scaffold_purity": 0.3213,
+    "silhouette_euclidean": 0.7527,
+    "silhouette_cosine": 0.8442,
+    "n_hypotheses_generated": 257129,
+    "n_high_conf_hypotheses_tanimoto_05": 61189,
+    "holdout_20pct_recall_pct": 12.68
+  }
+}

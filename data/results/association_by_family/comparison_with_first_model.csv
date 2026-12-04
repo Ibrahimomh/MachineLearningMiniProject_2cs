@@ -1,0 +1,9 @@
+Measure,First model (global rules),This model (per-family rules)
+Rules mined,over all molecules at once,inside each of the 24 good families
+Potency rules,314,877 (train only)
+Mean lift of potency rules,1.63,1.89
+Kinase-target rules (many overlap),8014,5585
+Different kinases with a rule,116,50
+Different kinases with a strong rule (lift >= 3),4,43
+"Potency ROC-AUC, rule score (global rules re-run on the same split)",0.706,0.617
+"Potency ROC-AUC, own split (reference)",0.6832,see Part 13

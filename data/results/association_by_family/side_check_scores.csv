@@ -1,0 +1,6 @@
+model,ROC-AUC,PR-AUC
+"Rule score, per-family rules",0.617,0.376
+"Rule score, global rules",0.706,0.404
+Random Forest on per-family rules,0.752,0.5
+Random Forest on global rules,0.791,0.579
+Random Forest on raw chemistry (reference),0.861,0.66

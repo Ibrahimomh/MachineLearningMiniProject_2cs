@@ -84,7 +84,7 @@ so the lead is a prediction to test. Hypotheses where the candidate was measured
   sides: 17,038 training and 4,358 test molecules;
 - rules are mined **on the training molecules only**, with the consequent `POTENCY:best_pchembl>=8`;
 - each rule becomes a yes/no column (does the molecule match it?);
-- compared: a simple rule score (sum of log(lift) x confidence), Random Forest and XGBoost on the rule columns, the same
+- compared: a simple rule score (sum of log(lift) x confidence), Random Forest (and XGBoost, when it can load) on the rule columns, the same
   with global rules (no families), and Random Forest on the raw chemistry facts as a reference.
 
 ---
@@ -118,15 +118,18 @@ Strong, specific links appear that global mining hides, for example B-raf in fam
 | :--- | ---: | ---: |
 | Rule score, per-family rules (877 rules) | 0.617 | 0.376 |
 | Rule score, global rules (166 rules) | 0.706 | 0.404 |
-| Random Forest on per-family rules | 0.754 | 0.501 |
-| XGBoost on per-family rules | 0.745 | 0.504 |
-| Random Forest on global rules | 0.792 | 0.579 |
-| XGBoost on global rules | 0.796 | 0.584 |
-| Random Forest on raw chemistry (reference) | 0.861 | 0.661 |
+| Random Forest on per-family rules | 0.752 | 0.500 |
+| Random Forest on global rules | 0.791 | 0.579 |
+| Random Forest on raw chemistry (reference) | 0.861 | 0.660 |
+
+These are the values in `side_check_scores.csv`. XGBoost is part of the notebook but was skipped in this run
+because its system library (`libomp`) was not installed; when it runs it gives about the same scores as Random Forest
+(0.745 on per-family rules and 0.796 on global rules in a test run). Scores can differ by about 0.002 between machines
+because of library versions and thread order.
 
 ### 4.4 What to conclude
 - Mining inside families does **not** predict potency better than global rules.
-- The rules carry real information (Random Forest and XGBoost beat the plain score), but they compress the chemistry
+- The rules carry real information (Random Forest beats the plain score), but they compress the chemistry
   and lose some of it (raw chemistry is better). What the rules give in return is readability.
 - The value of per-family mining is different: it finds family-specific links between a chemical family and a kinase
   (strong in 43 different kinases, against 4 in the first model; the two use different lift measures, so this is

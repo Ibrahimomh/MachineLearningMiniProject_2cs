@@ -1,0 +1,318 @@
+family,family_size,then,n_rules,best_lift,best_conf,best_if,n_molecules
+10,918,TARGET:Serine/threonine-protein kinase B-raf,58,14.29120879120879,0.9807692307692307,FG:diaryl_urea + PROP:hbd=2,51
+19,864,TARGET:Proto-oncogene tyrosine-protein kinase Src,11,13.406896551724138,0.7758620689655172,RING:c1cc2c([nH]1)CCCC2,45
+4,2261,BREADTH:selective(1) + TARGET:Serine/threonine-protein kinase Nek1,9,11.535714285714285,1.0,RING:c1ccc2c(c1)[nH]cc1sccc12,194
+4,2261,TARGET:Serine/threonine-protein kinase Nek1,65,11.419191919191919,1.0,RING:c1ccc2c(c1)[nH]cc1sccc12,194
+10,918,BREADTH:selective(1) + TARGET:Serine/threonine-protein kinase B-raf,7,11.060240963855422,0.7349397590361447,FG:diaryl_urea,61
+10,918,POTENCY:best_pchembl=6-8 + TARGET:Serine/threonine-protein kinase B-raf,8,10.881849980567432,0.7349397590361447,FG:diaryl_urea,61
+4,2261,TARGET:Wee1-like protein kinase,21,10.501773448935932,0.7710280373831776,FG:lactam + FG:phenol,165
+15,895,BREADTH:selective(1) + TARGET:Casein kinase I isoform epsilon,7,9.728260869565217,1.0,RING:c1cc2n(c1)CCNC2,92
+18,817,TARGET:Receptor tyrosine-protein kinase erbB-2,146,9.65106769650159,0.8387096774193549,FG:michael_acceptor + PROP:mol_weight>550,52
+15,895,TARGET:Casein kinase I isoform epsilon,60,9.623655913978494,1.0,RING:C1CC1 + RING:c1cc2n(c1)CCNC2,49
+15,895,POTENCY:best_pchembl=6-8 + TARGET:Casein kinase I isoform epsilon,4,9.541178929765886,0.5543478260869565,RING:c1cc2n(c1)CCNC2,51
+4,2261,TARGET:Cell division cycle 7-related protein kinase,18,8.99018462907352,0.8827160493827161,RING:c1cnc2[nH]ccc2c1,143
+18,817,TARGET:Mitogen-activated protein kinase kinase kinase 8,76,8.78494623655914,0.935483870967742,FG:fluorine + FG:imidazole_like,58
+20,593,TARGET:Tyrosine-protein kinase JAK3,18,8.091617933723198,0.6140350877192983,FG:aminopyridine_like + PROP:hbd=0-1,35
+15,895,BREADTH:selective(1) + TARGET:Serine/threonine-protein kinase Chk1,10,8.053105151729005,0.9807692307692308,RING:c1cc2sccc2cn1,51
+15,895,TARGET:Serine/threonine-protein kinase Chk1,112,7.991071428571428,1.0,RING:C1CCNCC1 + RING:c1cc2sccc2cn1,45
+11,999,TARGET:Focal adhesion kinase 1,27,7.836970474967908,0.44715447154471544,FG:aminopyrimidine + FG:anilino_heteroaryl,55
+8,1204,POTENCY:best_pchembl>=8 + TARGET:Serine/threonine-protein kinase mTOR,7,7.7953216374269,0.8157894736842105,RING:C1CC2CNCC1O2,62
+19,864,TARGET:Cyclin-dependent kinase 1,19,7.55225048923679,0.638095238095238,FG:sulfonamide + RING:c1ccccc1,67
+21,593,TARGET:Glycogen synthase kinase-3 beta,66,6.911421911421911,0.7692307692307693,PROP:mol_weight=350-450 + RING:c1cnn2nccc2c1,30
+6,2063,TARGET:Mitogen-activated protein kinase 14,37,6.7652141010279365,0.6624203821656051,PROP:alogp>5 + PROP:aromatic_rings=3,104
+11,999,POTENCY:best_pchembl=6-8 + TARGET:Focal adhesion kinase 1,4,6.66,0.35333333333333333,FG:aminopyrimidine,53
+11,999,BREADTH:selective(1) + TARGET:Focal adhesion kinase 1,4,6.66,0.36000000000000004,FG:aminopyrimidine,54
+21,593,BREADTH:few(2-4) + TARGET:Glycogen synthase kinase-3 beta,2,6.588888888888889,0.3555555555555555,RING:c1cnn2nccc2c1,32
+19,864,TARGET:Serine/threonine-protein kinase Chk1,82,6.57519309404816,0.9436619718309859,FG:aryl_methyl_ether + FG:diarylamine_NH,67
+12,1175,TARGET:Serine/threonine-protein kinase B-raf,50,6.564245810055866,1.0,FG:pyrrolidine + RING:c1cnc2ccnn2c1,61
+18,817,BREADTH:selective(1) + TARGET:Mitogen-activated protein kinase kinase kinase 8,6,6.5360000000000005,0.672,FG:aryl_fluoride,84
+18,817,POTENCY:best_pchembl=6-8 + TARGET:Mitogen-activated protein kinase kinase kinase 8,6,6.5360000000000005,0.544,FG:aryl_fluoride,68
+12,1175,TARGET:Casein kinase I isoform epsilon,123,6.420765027322404,1.0,PROP:mol_weight=450-550 + RING:c1cnnc1,66
+21,593,TARGET:Cyclin-dependent kinase 2 + TARGET:Glycogen synthase kinase-3 beta,2,6.389225589225588,0.3555555555555555,RING:c1cnn2nccc2c1,32
+12,1175,BREADTH:selective(1) + TARGET:Serine/threonine-protein kinase B-raf,5,6.373421476396305,0.927536231884058,RING:c1cnc2ccnn2c1,64
+8,1204,TARGET:Serine/threonine-protein kinase mTOR,86,6.314054540005993,0.9859154929577465,RING:C1CC2CNCC1O2 + RING:c1ccccc1,70
+12,1175,BREADTH:selective(1) + TARGET:Casein kinase I isoform epsilon,9,6.238424496851463,0.945054945054945,RING:c1cnn2ccnc2c1,172
+6,2063,TARGET:Serine/threonine-protein kinase/endoribonuclease IRE1,25,6.237339380196523,0.4897959183673469,FG:phenol + PROP:hbd=0-1,120
+12,1175,POTENCY:best_pchembl>=8 + TARGET:Casein kinase I isoform epsilon,7,6.194312444312444,0.3901098901098901,RING:c1cnn2ccnc2c1,71
+17,803,TARGET:RAC-alpha serine/threonine-protein kinase,115,6.071833648393195,0.8695652173913043,FG:tertiary_amide + PROP:hba=5-6,60
+16,763,TARGET:Tyrosine-protein kinase ABL1,82,6.069318181818181,0.7,FG:phenol + RING:c1ncc2cnnc2n1,49
+21,593,TARGET:Serine/threonine-protein kinase B-raf,14,6.0020242914979764,0.38461538461538464,PROP:mol_weight>550 + RING:c1ccccc1,30
+12,1175,POTENCY:best_pchembl=6-8 + TARGET:Casein kinase I isoform epsilon,10,5.982205867526968,0.554945054945055,RING:c1cnn2ccnc2c1,101
+18,817,BREADTH:selective(1) + TARGET:Receptor tyrosine-protein kinase erbB-2,11,5.910460151802657,0.4919354838709678,FG:michael_acceptor,61
+18,817,POTENCY:best_pchembl=6-8 + TARGET:Receptor tyrosine-protein kinase erbB-2,11,5.889907135874878,0.4758064516129032,FG:michael_acceptor,59
+19,864,BREADTH:selective(1) + TARGET:Serine/threonine-protein kinase Chk1,9,5.713628522139161,0.7340425531914894,RING:C1Nc2ccccc2Nc2ccccc21,69
+21,593,BREADTH:few(2-4) + TARGET:Cyclin-dependent kinase 2,3,5.698498498498497,0.3555555555555555,RING:c1cnn2nccc2c1,32
+17,803,BREADTH:selective(1) + TARGET:RAC-alpha serine/threonine-protein kinase,10,5.614707655213984,0.7341772151898733,FG:tertiary_amide,58
+21,593,POTENCY:best_pchembl=6-8 + TARGET:Glycogen synthase kinase-3 beta,5,5.56395061728395,0.4222222222222222,RING:c1cnn2nccc2c1,38
+17,803,POTENCY:best_pchembl=6-8 + TARGET:RAC-alpha serine/threonine-protein kinase,9,5.544303797468355,0.6835443037974683,FG:tertiary_amide,54
+10,918,TARGET:Aurora kinase A,63,5.484155844155844,0.6571428571428571,FG:amide + PROP:hba>=9,46
+15,895,POTENCY:best_pchembl>=8 + TARGET:Serine/threonine-protein kinase Chk1,7,5.410882221227048,0.3506493506493506,RING:C1CCNCC1,54
+16,763,"TARGET:Phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit alpha isoform",82,5.385882352941176,0.6,FG:phenol + RING:c1ncc2cnnc2n1,42
+10,918,TARGET:Proto-oncogene tyrosine-protein kinase Src,101,5.275862068965518,0.5,FG:aryl_chloride + PROP:hbd=0-1,55
+8,1204,BREADTH:few(2-4) + TARGET:Serine/threonine-protein kinase mTOR,8,5.105844080399676,0.4834437086092716,RING:c1ncc2cnnc2n1,73
+19,864,TARGET:Cyclin-dependent kinase 2,39,5.09120128565689,0.7719298245614035,FG:sulfonamide + PROP:rtb=4-5,44
+16,763,TARGET:Tyrosine-protein kinase Lck,43,5.016070124178232,0.48648648648648646,FG:aryl_ether + PROP:aromatic_rings=4,54
+8,1204,BREADTH:few(2-4) + POTENCY:best_pchembl>=8,4,4.97357550324569,0.4172185430463577,RING:c1ncc2cnnc2n1,63
+8,1204,"BREADTH:few(2-4) + TARGET:Phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit alpha isoform",8,4.932764620047144,0.4834437086092716,RING:c1ncc2cnnc2n1,73
+13,951,TARGET:Mitogen-activated protein kinase kinase kinase kinase 2,34,4.912397216951296,0.3202614379084967,FG:aniline_NH2 + PROP:hba=5-6,49
+13,951,TARGET:RAF proto-oncogene serine/threonine-protein kinase,19,4.903033908387864,0.42276422764227645,FG:amide + RING:c1ccncc1,52
+13,951,TARGET:Serine/threonine-protein kinase 3,29,4.8910318225650915,0.3137254901960784,FG:aniline_NH2 + PROP:hba=5-6,48
+21,593,TARGET:Cyclin-dependent kinase 2,64,4.8351776354106,0.823529411764706,PROP:aromatic_rings=4 + RING:c1cnn2nccc2c1,42
+8,1204,"TARGET:Phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit alpha isoform + TARGET:Serine/threonine-protein kinase mTOR",7,4.810464670789776,0.4834437086092716,RING:c1ncc2cnnc2n1,73
+16,763,TARGET:Adenosine kinase,118,4.747555555555556,0.9333333333333335,FG:anilino_heteroaryl + PROP:aromatic_rings=4,42
+13,951,TARGET:Mitogen-activated protein kinase 14,40,4.730035921525284,0.7012987012987013,PROP:aromatic_rings<=2 + RING:c1ccccc1,54
+20,593,POTENCY:best_pchembl=6-8 + TARGET:Tyrosine-protein kinase JAK3,4,4.7063492063492065,0.30952380952380953,FG:aminopyridine_like,39
+20,593,BREADTH:selective(1) + TARGET:Tyrosine-protein kinase JAK3,4,4.7063492063492065,0.29365079365079366,FG:aminopyridine_like,37
+17,803,TARGET:LIM domain kinase 2,63,4.6953883495145625,0.6022727272727273,FG:NH_heteroaromatic + PROP:mol_weight=450-550,53
+13,951,TARGET:Serine/threonine-protein kinase PLK4,33,4.685671191553544,0.3202614379084967,FG:aniline_NH2 + PROP:hba=5-6,49
+4,2261,POTENCY:best_pchembl=6-8 + TARGET:Wee1-like protein kinase,5,4.640550599310382,0.3099173553719008,FG:phenol,150
+13,951,TARGET:Aurora kinase A,58,4.630052020808323,0.4771241830065359,FG:aniline_NH2 + PROP:hba=5-6,73
+19,864,BREADTH:few(2-4) + TARGET:Cyclin-dependent kinase 2,4,4.61695409278601,0.3687150837988827,FG:sulfonamide,66
+19,864,BREADTH:few(2-4),27,4.585387131952017,0.6952380952380952,FG:sulfonamide + RING:c1ccccc1,73
+19,864,TARGET:Cyclin-dependent kinase 1 + TARGET:Cyclin-dependent kinase 2,4,4.554882366826658,0.3743016759776536,FG:sulfonamide,67
+13,951,POTENCY:best_pchembl=6-8 + TARGET:Mitogen-activated protein kinase 14,7,4.530606741573034,0.5955056179775281,PROP:aromatic_rings<=2,53
+13,951,BREADTH:selective(1) + TARGET:Mitogen-activated protein kinase 14,7,4.507900280898877,0.6067415730337079,PROP:aromatic_rings<=2,54
+19,864,BREADTH:few(2-4) + TARGET:Cyclin-dependent kinase 1,4,4.486899047918797,0.3687150837988827,FG:sulfonamide,66
+14,1146,BREADTH:selective(1) + TARGET:Protein kinase C epsilon type,7,4.411869225302061,0.2579365079365079,RING:C1COCC1,65
+13,951,TARGET:Tyrosine-protein kinase receptor UFO,31,4.387543252595155,0.3137254901960784,FG:aniline_NH2 + PROP:hba=5-6,48
+23,657,BREADTH:selective(1) + TARGET:Serine/threonine-protein kinase pim-2,6,4.361604118683105,0.4049586776859504,RING:c1nnco1,49
+16,763,BREADTH:selective(1) + TARGET:Proto-oncogene tyrosine-protein kinase Src,6,4.296171171171171,0.5405405405405405,RING:C1CCNC1,40
+16,763,TARGET:Proto-oncogene tyrosine-protein kinase Src,78,4.281705948372615,0.7407407407407407,PROP:aromatic_rings=3 + RING:C1CCNC1,40
+13,951,TARGET:Homeodomain-interacting protein kinase 4,30,4.116883116883117,0.3333333333333333,FG:aniline_NH2 + PROP:hba=5-6,51
+14,1146,TARGET:Protein kinase C alpha type,64,4.07345971563981,0.7499999999999999,PROP:rtb>=8 + RING:C1COCC1,129
+13,951,TARGET:Tyrosine-protein kinase Blk,62,4.0550611790878754,0.39655172413793105,FG:aniline_NH2 + FG:pyridine_N,69
+13,951,TARGET:Ribosomal protein S6 kinase beta-1,25,4.0360742705570285,0.27586206896551724,FG:aniline_NH2 + FG:pyridine_N,48
+16,763,POTENCY:best_pchembl=6-8 + TARGET:Tyrosine-protein kinase ABL1,8,4.002508837951876,0.4144144144144144,FG:phenol,46
+6,2063,BREADTH:selective(1) + TARGET:Mitogen-activated protein kinase 14,7,3.9934185056136275,0.33875338753387535,PROP:alogp>5,125
+14,1146,TARGET:Protein kinase C epsilon type,34,3.9555012744265086,0.3037383177570094,PROP:psa=60-90 + RING:C1COCC1,65
+21,593,TARGET:Inhibitor of nuclear factor kappa-B kinase subunit beta,22,3.951075575861412,0.3398058252427184,FG:diarylamine_NH + FG:sulfonamide,35
+17,803,TARGET:Ribosomal protein S6 kinase beta-1,217,3.9157088122605366,0.9655172413793104,PROP:hba=5-6 + RING:c1cncnc1,84
+17,803,TARGET:Leucine-rich repeat serine/threonine-protein kinase 2,148,3.9081765087605453,0.9782608695652174,FG:morpholine + PROP:hbd=0-1,90
+13,951,TARGET:Tyrosine-protein kinase Lyn,58,3.837490829053558,0.3793103448275862,FG:aniline_NH2 + FG:pyridine_N,66
+13,951,TARGET:Receptor-type tyrosine-protein kinase FLT3,48,3.7652714932126696,0.4117647058823529,PROP:psa=90-120 + PROP:rtb<=3,49
+13,951,BREADTH:multi(>=5),44,3.7518106341635757,0.4379084967320262,FG:aniline_NH2 + PROP:hba=5-6,67
+16,763,BREADTH:selective(1) + TARGET:Tyrosine-protein kinase Lck,1,3.7219512195121953,0.1902439024390244,FG:aryl_ether,39
+8,1204,POTENCY:best_pchembl>=8,84,3.70829607550919,0.9393939393939393,FG:urea + RING:C1CC2CNCC1O2,62
+8,1204,BREADTH:few(2-4),43,3.6681273736488467,0.49659863945578236,RING:c1ccccc1 + RING:c1ncc2cnnc2n1,73
+17,803,BREADTH:selective(1) + TARGET:Leucine-rich repeat serine/threonine-protein kinase 2,9,3.63547811771162,0.8918918918918919,FG:morpholine,99
+16,763,BREADTH:few(2-4),60,3.6229819563152894,0.5128205128205128,FG:phenol + PROP:hba=5-6,40
+21,593,BREADTH:selective(1) + TARGET:Inhibitor of nuclear factor kappa-B kinase subunit beta,1,3.6202686202686207,0.2380952380952381,FG:sulfonamide,30
+13,951,TARGET:Aurora kinase A + TARGET:Mitogen-activated protein kinase kinase kinase kinase 2,3,3.6159695817490496,0.20152091254752852,FG:aniline_NH2,53
+5,1535,TARGET:Leucine-rich repeat serine/threonine-protein kinase 2,240,3.614315987756062,0.9677419354838708,FG:aryl_methyl_ether + FG:trifluoromethyl,120
+13,951,TARGET:Aurora kinase A + TARGET:Serine/threonine-protein kinase 3,2,3.545068217401029,0.19011406844106463,FG:aniline_NH2,50
+18,817,POTENCY:best_pchembl<6,22,3.5446560846560846,0.3904761904761905,FG:michael_acceptor + RING:c1ccc2ncccc2c1,41
+17,803,POTENCY:best_pchembl=6-8 + TARGET:Leucine-rich repeat serine/threonine-protein kinase 2,10,3.5253121141446013,0.8648648648648649,FG:morpholine,96
+18,817,TARGET:Protein kinase C theta type,175,3.506437768240343,1.0,PROP:aromatic_rings=3 + RING:c1ccc2[nH]ccc2c1,46
+13,951,POTENCY:best_pchembl>=8 + TARGET:Aurora kinase A,5,3.504708979233694,0.23954372623574147,FG:aniline_NH2,63
+18,817,POTENCY:best_pchembl>=8 + TARGET:Protein kinase C theta type,4,3.5043488621470273,0.4675324675324675,RING:c1ccc2[nH]ccc2c1,108
+16,763,POTENCY:best_pchembl=6-8 + TARGET:Tyrosine-protein kinase Lck,3,3.492908067542214,0.2975609756097561,FG:aryl_ether,61
+13,951,TARGET:Aurora kinase A + TARGET:Ribosomal protein S6 kinase beta-1,3,3.489093456073644,0.20912547528517111,FG:aniline_NH2,55
+21,593,BREADTH:selective(1) + TARGET:Cyclin-dependent kinase 2,4,3.486184597295709,0.3703703703703704,PROP:rtb<=3,30
+13,951,POTENCY:best_pchembl>=8 + TARGET:Mitogen-activated protein kinase kinase kinase kinase 2,3,3.4713307984790878,0.18250950570342206,FG:aniline_NH2,48
+19,864,POTENCY:best_pchembl=6-8 + TARGET:Serine/threonine-protein kinase Chk1,2,3.4683318465655666,0.2288135593220339,FG:biaryl,54
+13,951,TARGET:Aurora kinase A + TARGET:Tyrosine-protein kinase Lyn,4,3.451607328033184,0.23954372623574147,FG:aniline_NH2,63
+18,817,BREADTH:selective(1) + TARGET:Protein kinase C theta type,9,3.4513666687579727,0.8744588744588744,RING:c1ccc2[nH]ccc2c1,202
+13,951,TARGET:Aurora kinase A + TARGET:Tyrosine-protein kinase Blk,4,3.4437805540467132,0.22813688212927755,FG:aniline_NH2,60
+23,657,POTENCY:best_pchembl>=8 + TARGET:Serine/threonine-protein kinase pim-3,10,3.432601880877743,0.5172413793103449,RING:c1cnccn1,45
+13,951,TARGET:Aurora kinase A + TARGET:Homeodomain-interacting protein kinase 4,3,3.4289366723482364,0.20912547528517111,FG:aniline_NH2,55
+13,951,TARGET:Ribosomal protein S6 kinase beta-1 + TARGET:Tyrosine-protein kinase Lyn,3,3.422256925583922,0.20152091254752852,FG:aniline_NH2,53
+13,951,TARGET:Aurora kinase A + TARGET:Tyrosine-protein kinase receptor UFO,2,3.422256925583922,0.20152091254752852,FG:aniline_NH2,53
+13,951,TARGET:Serine/threonine-protein kinase PLK4 + TARGET:Tyrosine-protein kinase Lyn,4,3.415082382762991,0.19391634980988592,FG:aniline_NH2,51
+13,951,TARGET:Aurora kinase B,32,3.405969101123595,0.28651685393258425,FG:aniline_NH2 + PROP:aromatic_rings=4,51
+13,951,TARGET:Serine/threonine-protein kinase PLK4 + TARGET:Tyrosine-protein kinase Blk,2,3.403265488704988,0.18250950570342206,FG:aniline_NH2,48
+13,951,BREADTH:multi(>=5) + TARGET:Aurora kinase A,4,3.4007332971211297,0.30038022813688214,FG:aniline_NH2,79
+18,817,POTENCY:best_pchembl=6-8 + TARGET:Protein kinase C theta type,8,3.394183773216031,0.5151515151515151,RING:c1ccc2[nH]ccc2c1,119
+19,864,POTENCY:best_pchembl>=8 + TARGET:Serine/threonine-protein kinase Chk1,6,3.3878067290665324,0.2627118644067797,FG:biaryl,62
+14,1146,BREADTH:selective(1) + TARGET:Protein kinase C alpha type,9,3.3875121477162295,0.5793650793650794,RING:C1COCC1,146
+13,951,TARGET:Tyrosine-protein kinase Blk + TARGET:Tyrosine-protein kinase Lyn,3,3.387110747461135,0.2813688212927757,FG:aniline_NH2,74
+13,951,BREADTH:multi(>=5) + TARGET:Mitogen-activated protein kinase kinase kinase kinase 2,5,3.378856822290095,0.21673003802281368,FG:aniline_NH2,57
+13,951,TARGET:Aurora kinase A + TARGET:Serine/threonine-protein kinase PLK4,3,3.378856822290095,0.21673003802281368,FG:aniline_NH2,57
+12,1175,TARGET:Mitogen-activated protein kinase 14,152,3.3626857457347277,0.9873417721518987,FG:aminopyridine_like + FG:thioether,78
+17,803,BREADTH:selective(1) + TARGET:Ribosomal protein S6 kinase beta-1,12,3.350111028867506,0.8051948051948052,FG:trifluoromethyl,62
+19,864,BREADTH:few(2-4) + POTENCY:best_pchembl>=8,1,3.341641598624839,0.25139664804469275,FG:sulfonamide,45
+13,951,POTENCY:best_pchembl=6-8 + TARGET:Receptor-type tyrosine-protein kinase FLT3,2,3.3378180754606612,0.18250950570342206,FG:aniline_NH2,48
+13,951,BREADTH:multi(>=5) + TARGET:Serine/threonine-protein kinase PLK4,4,3.3378180754606603,0.22813688212927755,FG:aniline_NH2,60
+13,951,BREADTH:multi(>=5) + TARGET:Serine/threonine-protein kinase 3,4,3.314638783269962,0.20912547528517111,FG:aniline_NH2,55
+13,951,TARGET:Aurora kinase A + TARGET:Aurora kinase B,3,3.314638783269962,0.20912547528517111,FG:aniline_NH2,55
+13,951,POTENCY:best_pchembl>=8 + TARGET:Tyrosine-protein kinase Blk,3,3.29311515480717,0.19391634980988592,FG:aniline_NH2,51
+13,951,TARGET:Tyrosine-protein kinase Lyn + TARGET:Tyrosine-protein kinase receptor UFO,3,3.2811575834389517,0.18631178707224333,FG:aniline_NH2,49
+8,1204,"POTENCY:best_pchembl>=8 + TARGET:Phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit alpha isoform",7,3.2742812742812744,0.5384615384615384,FG:diaryl_urea,105
+13,951,BREADTH:multi(>=5) + TARGET:Ribosomal protein S6 kinase beta-1,3,3.2603004425606184,0.20912547528517111,FG:aniline_NH2,55
+14,1146,POTENCY:best_pchembl=6-8 + TARGET:Protein kinase C alpha type,9,3.2559876021414484,0.4801587301587302,RING:C1COCC1,121
+13,951,TARGET:Homeodomain-interacting protein kinase 4 + TARGET:Tyrosine-protein kinase Lyn,5,3.254372623574145,0.20532319391634982,FG:aniline_NH2,54
+15,895,POTENCY:best_pchembl=6-8 + TARGET:Serine/threonine-protein kinase Chk1,2,3.2485185185185186,0.196,FG:basic_aliphatic_amine,49
+16,763,POTENCY:best_pchembl>=8 + TARGET:Adenosine kinase,6,3.2450824029771397,0.24242424242424243,RING:C1CCOC1,56
+13,951,POTENCY:best_pchembl>=8 + TARGET:Tyrosine-protein kinase Lyn,5,3.2353412047228334,0.19391634980988592,FG:aniline_NH2,51
+21,593,POTENCY:best_pchembl=6-8 + TARGET:Inhibitor of nuclear factor kappa-B kinase subunit beta,2,3.229847494553377,0.2777777777777778,FG:sulfonamide,35
+13,951,BREADTH:multi(>=5) + TARGET:Tyrosine-protein kinase Blk,4,3.2196989426532636,0.24714828897338406,FG:aniline_NH2,65
+13,951,TARGET:Homeodomain-interacting protein kinase 4 + TARGET:Tyrosine-protein kinase Blk,2,3.214195183776933,0.18250950570342206,FG:aniline_NH2,48
+16,763,BREADTH:selective(1) + TARGET:Adenosine kinase,10,3.1882112375533427,0.618421052631579,FG:anilino_heteroaryl,47
+13,951,BREADTH:multi(>=5) + TARGET:Tyrosine-protein kinase Lyn,4,3.187762657594557,0.25475285171102663,FG:aniline_NH2,67
+13,951,TARGET:Homeodomain-interacting protein kinase 4 + TARGET:Tyrosine-protein kinase receptor UFO,2,3.186956241541535,0.19771863117870722,FG:aniline_NH2,52
+13,951,BREADTH:multi(>=5) + TARGET:Tyrosine-protein kinase receptor UFO,4,3.1639733840304185,0.2129277566539924,FG:aniline_NH2,56
+13,951,BREADTH:multi(>=5) + POTENCY:best_pchembl>=8,5,3.1510592069527434,0.23193916349809887,FG:aniline_NH2,61
+4,2261,TARGET:Serine/threonine-protein kinase Chk1,6,3.147119341563786,0.2839506172839506,FG:lactam + PROP:hbd>=3,115
+17,803,POTENCY:best_pchembl=6-8 + TARGET:Ribosomal protein S6 kinase beta-1,11,3.1333030852994552,0.5657894736842105,RING:c1cncnc1,129
+13,951,POTENCY:best_pchembl=6-8 + TARGET:Serine/threonine-protein kinase B-raf,8,3.1282894736842106,0.75,RING:c1cnc2[nH]c[nH]c2c1,48
+23,657,BREADTH:few(2-4) + POTENCY:best_pchembl>=8,9,3.1176842771274917,0.5172413793103449,RING:c1cnccn1,45
+23,657,POTENCY:best_pchembl=6-8 + TARGET:Serine/threonine-protein kinase pim-3,7,3.090116643672394,0.5597014925373134,RING:c1nncs1,75
+12,1175,POTENCY:best_pchembl=6-8 + TARGET:Mitogen-activated protein kinase 14,8,3.0767216548834777,0.746268656716418,RING:c1cncn1,100
+13,951,BREADTH:multi(>=5) + TARGET:Aurora kinase B,3,3.064381001482245,0.19011406844106463,FG:aniline_NH2,50
+18,817,TARGET:Dual specificity mitogen-activated protein kinase kinase 1,37,3.0601589970952454,0.23222748815165875,PROP:aromatic_rings=4 + PROP:hbd=0-1,49
+16,763,POTENCY:best_pchembl<6,29,3.0568910256410255,0.8333333333333334,PROP:hba>=9 + RING:C1CCOC1,40
+15,895,POTENCY:best_pchembl>=8,78,3.019634955752212,0.5398230088495575,FG:biaryl + RING:C1CCNCC1,61
+23,657,TARGET:Serine/threonine-protein kinase pim-3,162,3.0137614678899083,1.0,FG:aniline_NH2 + RING:c1nncs1,70
+13,951,BREADTH:selective(1) + TARGET:Serine/threonine-protein kinase B-raf,8,3.009493670886076,0.75,RING:c1cnc2[nH]c[nH]c2c1,48
+23,657,POTENCY:best_pchembl>=8 + TARGET:Serine/threonine-protein kinase pim-2,11,3.0078901227352426,0.5402298850574713,RING:c1cnccn1,47
+10,918,POTENCY:best_pchembl=6-8 + TARGET:Aurora kinase A,5,2.988742964352721,0.26696832579185525,PROP:hba>=9,59
+16,763,POTENCY:best_pchembl=6-8 + TARGET:Adenosine kinase,5,2.983382209188661,0.36363636363636365,RING:C1CCOC1,84
+13,951,BREADTH:multi(>=5) + TARGET:Homeodomain-interacting protein kinase 4,3,2.912864385297845,0.22053231939163498,FG:aniline_NH2,58
+10,918,BREADTH:selective(1) + TARGET:Proto-oncogene tyrosine-protein kinase Src,9,2.8847481632291756,0.24825174825174823,PROP:hbd=0-1,71
+17,803,POTENCY:best_pchembl>=8,77,2.8627450980392157,0.5454545454545455,FG:NH_heteroaromatic + PROP:mol_weight=450-550,48
+12,1175,BREADTH:selective(1) + TARGET:Mitogen-activated protein kinase 14,8,2.8593445814406233,0.7835820895522388,RING:c1cncn1,105
+13,951,TARGET:Tyrosine-protein kinase FRK,8,2.8494382022471916,0.17977528089887643,FG:aminopyridine_like + PROP:hbd>=3,48
+6,2063,POTENCY:best_pchembl>=8,7,2.8440084835630963,0.22608695652173913,FG:aryl_chloride + RING:c1ccccc1,104
+13,951,TARGET:Serine/threonine-protein kinase B-raf,157,2.8398117218341943,0.7972972972972974,FG:NH_heteroaromatic + PROP:psa>120,59
+8,1204,POTENCY:best_pchembl<6,30,2.8214579770726456,0.6491228070175439,PROP:aromatic_rings<=2 + RING:C1COCCN1,74
+23,657,BREADTH:few(2-4),156,2.8202266483516487,0.8928571428571429,RING:c1ccncc1 + RING:c1nncs1,50
+17,803,POTENCY:best_pchembl>=8 + TARGET:LIM domain kinase 2,3,2.8106634106634103,0.2275132275132275,PROP:mol_weight=450-550,43
+20,593,POTENCY:best_pchembl<6,3,2.8077651515151514,0.22727272727272727,RING:c1ncc2cc[nH]c2n1,30
+10,918,POTENCY:best_pchembl=6-8 + TARGET:Proto-oncogene tyrosine-protein kinase Src,9,2.7982786444324903,0.23776223776223773,PROP:hbd=0-1,68
+17,803,POTENCY:best_pchembl>=8 + TARGET:Ribosomal protein S6 kinase beta-1,4,2.7909632571996026,0.18421052631578946,RING:c1cncnc1,42
+23,657,BREADTH:few(2-4) + TARGET:Serine/threonine-protein kinase pim-3,11,2.7844345983432865,0.7586206896551724,RING:c1cnccn1,66
+23,657,BREADTH:few(2-4) + TARGET:Serine/threonine-protein kinase pim-2,11,2.768965517241379,0.7586206896551724,RING:c1cnccn1,66
+16,763,"TARGET:Phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit alpha isoform + TARGET:Tyrosine-protein kinase ABL1",7,2.748449069441665,0.2053231939163498,PROP:mol_weight<=350,54
+16,763,BREADTH:few(2-4) + TARGET:Tyrosine-protein kinase ABL1,7,2.745722433460076,0.20152091254752852,PROP:mol_weight<=350,53
+16,763,"BREADTH:few(2-4) + TARGET:Phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit alpha isoform",7,2.745722433460076,0.20152091254752852,PROP:mol_weight<=350,53
+4,2261,TARGET:Serine/threonine-protein kinase pim-2,2,2.7406884253972073,0.15879265091863518,FG:NH_heteroaromatic + FG:pyridine_N,121
+23,657,POTENCY:best_pchembl=6-8 + TARGET:Serine/threonine-protein kinase pim-2,9,2.7352886348101664,0.5537190082644629,RING:c1nnco1,67
+16,763,POTENCY:best_pchembl>=8,47,2.7190545454545454,0.4454545454545455,FG:biaryl + RING:C1CCOC1,49
+21,593,BREADTH:few(2-4),22,2.7101577473094496,0.6078431372549019,PROP:aromatic_rings=4 + RING:c1cnn2nccc2c1,31
+18,817,TARGET:Proto-oncogene tyrosine-protein kinase Src,159,2.6966713286713286,0.9076923076923077,FG:aryl_methyl_ether + FG:piperazine,59
+23,657,TARGET:Serine/threonine-protein kinase pim-2 + TARGET:Serine/threonine-protein kinase pim-3,11,2.6941286113699907,0.7586206896551724,RING:c1cnccn1,66
+12,1175,POTENCY:best_pchembl>=8,57,2.6818320146074255,0.6048387096774194,FG:basic_aliphatic_amine + PROP:aromatic_rings>=5,75
+5,1535,BREADTH:selective(1) + TARGET:Leucine-rich repeat serine/threonine-protein kinase 2,11,2.680334778420038,0.6705202312138727,FG:morpholine,116
+16,763,"POTENCY:best_pchembl=6-8 + TARGET:Phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit alpha isoform",8,2.675077773937089,0.26996197718631176,PROP:mol_weight<=350,71
+17,803,POTENCY:best_pchembl<6,14,2.6704742625795257,0.3026315789473684,FG:aminopyridine_like + PROP:alogp<=2,46
+5,1535,POTENCY:best_pchembl>=8 + TARGET:Leucine-rich repeat serine/threonine-protein kinase 2,11,2.655116616449057,0.5344827586206896,FG:trifluoromethyl,186
+19,864,POTENCY:best_pchembl=6-8 + TARGET:Cyclin-dependent kinase 2,1,2.6488622428123723,0.25139664804469275,FG:sulfonamide,45
+23,657,TARGET:Serine/threonine-protein kinase pim-2,184,2.617529880478088,1.0,PROP:rtb=4-5 + RING:c1cncnc1,38
+4,2261,BREADTH:selective(1) + TARGET:Cell division cycle 7-related protein kinase,2,2.6138728323699425,0.1791907514450867,FG:pyridine_N,155
+23,657,BREADTH:few(2-4) + POTENCY:best_pchembl=6-8,6,2.584070796460177,0.3893805309734513,PROP:rtb<=3,44
+10,918,POTENCY:best_pchembl>=8,9,2.557412790697674,0.35937499999999994,FG:amide + FG:aryl_fluoride,46
+13,951,BREADTH:selective(1) + TARGET:Receptor-type tyrosine-protein kinase FLT3,5,2.522769475638871,0.22813688212927755,FG:aniline_NH2,60
+25,525,POTENCY:best_pchembl>=8,23,2.483974358974359,0.5535714285714286,FG:basic_aliphatic_amine + PROP:rtb=6-7,31
+15,895,TARGET:Ribosomal protein S6 kinase beta-1,2,2.4732866617538685,0.1271186440677966,FG:amide + FG:pyridine_N,45
+16,763,POTENCY:best_pchembl=6-8 + TARGET:Proto-oncogene tyrosine-protein kinase Src,4,2.4688751926040062,0.3559322033898305,FG:aryl_methyl_ether,42
+6,2063,BREADTH:selective(1) + TARGET:Serine/threonine-protein kinase/endoribonuclease IRE1,6,2.4666304347826093,0.191304347826087,FG:biaryl,132
+13,951,BREADTH:multi(>=5) + TARGET:Tyrosine-protein kinase FRK,2,2.4258941121349364,0.14540059347181009,FG:aminopyridine_like,49
+6,2063,POTENCY:best_pchembl=6-8 + TARGET:Serine/threonine-protein kinase/endoribonuclease IRE1,6,2.4257314738856985,0.18695652173913044,FG:biaryl,129
+4,2261,POTENCY:best_pchembl>=8,21,2.421710015855345,0.516260162601626,FG:aminopyridine_like + FG:pyridine_N,127
+4,2261,POTENCY:best_pchembl<6,4,2.4110342952021067,0.6056910569105691,PROP:aromatic_rings<=2 + PROP:mol_weight<=350,149
+23,657,POTENCY:best_pchembl>=8 + TARGET:RAC-alpha serine/threonine-protein kinase,9,2.4091427640156455,0.4326923076923077,PROP:mol_weight=450-550,45
+8,1204,BREADTH:selective(1) + POTENCY:best_pchembl>=8,3,2.402993762993763,0.3891891891891892,PROP:psa>120,72
+15,895,BREADTH:selective(1) + POTENCY:best_pchembl>=8,7,2.3906235608363264,0.3766233766233766,RING:C1CCNCC1,58
+13,951,POTENCY:best_pchembl=6-8 + TARGET:RAF proto-oncogene serine/threonine-protein kinase,2,2.3884870403857748,0.15822784810126583,FG:amide,50
+19,864,POTENCY:best_pchembl<6,27,2.3793876026885736,0.5728155339805825,PROP:mol_weight<=350 + PROP:psa<=60,59
+22,665,POTENCY:best_pchembl=6-8,16,2.3784977908689253,0.6938775510204083,PROP:hba=5-6 + PROP:mol_weight=350-450,34
+10,918,TARGET:Receptor tyrosine-protein kinase erbB-2,178,2.3602281226626776,0.9821428571428571,FG:alkyne + PROP:alogp>5,55
+23,657,TARGET:RAC-alpha serine/threonine-protein kinase,168,2.3548387096774195,1.0,FG:fluorine + RING:c1ccc2[nH]ncc2c1,40
+13,951,POTENCY:best_pchembl>=8,36,2.348951208390333,0.4248366013071896,FG:aniline_NH2 + PROP:hba=5-6,65
+14,1146,POTENCY:best_pchembl=6-8 + TARGET:Protein kinase C epsilon type,2,2.348360655737705,0.11885245901639345,FG:ester,58
+23,657,BREADTH:selective(1) + TARGET:RAC-alpha serine/threonine-protein kinase,9,2.338633127669673,0.9183673469387755,RING:C1Cc2ccccc2N1,45
+10,918,POTENCY:best_pchembl=6-8 + TARGET:Receptor tyrosine-protein kinase erbB-2,7,2.3220551378446115,0.8195488721804511,FG:alkyne,109
+18,817,BREADTH:selective(1) + TARGET:Dual specificity mitogen-activated protein kinase kinase 1,2,2.3167639699749794,0.1559633027522936,PROP:hbd=0-1,51
+18,817,POTENCY:best_pchembl>=8 + TARGET:Proto-oncogene tyrosine-protein kinase Src,7,2.290654205607477,0.19626168224299068,PROP:aromatic_rings=3,42
+5,1535,POTENCY:best_pchembl>=8,105,2.2469503930604495,0.8709677419354838,FG:aryl_methyl_ether + FG:trifluoromethyl,108
+11,999,POTENCY:best_pchembl<6,17,2.234636213797975,0.9193548387096774,FG:aryl_methyl_ether + RING:c1cnccn1,57
+4,2261,BREADTH:few(2-4),7,2.22828656593689,0.38534278959810875,FG:lactam + PROP:aromatic_rings=4,163
+19,864,POTENCY:best_pchembl>=8,23,2.2268041237113403,0.5,PROP:psa>120 + RING:c1ccccc1,53
+23,657,BREADTH:selective(1) + POTENCY:best_pchembl>=8,4,2.183032873806999,0.3821138211382114,RING:c1ccc2[nH]ncc2c1,47
+18,817,POTENCY:best_pchembl=6-8 + TARGET:Proto-oncogene tyrosine-protein kinase Src,5,2.181591705825315,0.5474006116207951,PROP:hbd=0-1,179
+8,1204,"TARGET:Phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit alpha isoform",161,2.1717171717171717,0.974025974025974,FG:diaryl_urea + PROP:alogp=2-3.5,75
+17,803,BREADTH:selective(1) + TARGET:LIM domain kinase 2,5,2.1685956790123453,0.25925925925925924,PROP:mol_weight=450-550,49
+15,895,POTENCY:best_pchembl<6,31,2.164248511904762,0.6770833333333334,FG:aniline_NH2 + PROP:aromatic_rings<=2,65
+13,951,BREADTH:few(2-4),4,2.161363636363636,0.19999999999999998,FG:aminopyridine_like + PROP:aromatic_rings=4,49
+18,817,BREADTH:selective(1) + TARGET:Proto-oncogene tyrosine-protein kinase Src,4,2.1555435629909456,0.672782874617737,PROP:hbd=0-1,220
+19,864,BREADTH:selective(1) + POTENCY:best_pchembl>=8,3,2.1418632546981207,0.3024390243902439,FG:aryl_methyl_ether,62
+4,2261,TARGET:Glycogen synthase kinase-3 beta,3,2.1407697425661496,0.14770459081836326,FG:lactam,148
+5,1535,BREADTH:few(2-4),11,2.1192650807136793,0.29545454545454547,FG:aminopyridine_like + FG:piperazine,78
+8,1204,"BREADTH:selective(1) + TARGET:Phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit alpha isoform",8,2.1111468956879587,0.725925925925926,RING:c1ncncn1,98
+22,665,BREADTH:selective(1) + POTENCY:best_pchembl=6-8,1,2.0915603704350865,0.6101694915254237,PROP:mol_weight=350-450,36
+22,665,POTENCY:best_pchembl=6-8 + TARGET:Maternal embryonic leucine zipper kinase,1,2.0915603704350865,0.6101694915254237,PROP:mol_weight=350-450,36
+14,1146,POTENCY:best_pchembl>=8,9,2.0877001221629268,0.18763796909492272,FG:aliphatic_hydroxyl + FG:ester,85
+23,657,POTENCY:best_pchembl<6,13,2.087418300653595,0.22875816993464052,RING:c1ccccc1 + RING:c1ccncc1,35
+10,918,BREADTH:selective(1) + TARGET:Receptor tyrosine-protein kinase erbB-2,7,2.0809785658175284,0.7593984962406014,FG:alkyne,101
+18,817,POTENCY:best_pchembl>=8,55,2.077267830209006,0.5619047619047618,PROP:rtb=6-7 + RING:c1ccc2[nH]ccc2c1,59
+6,2063,BREADTH:selective(1),29,2.0757184933135755,0.802919708029197,FG:biaryl + FG:fluorine,110
+14,1146,BREADTH:selective(1) + POTENCY:best_pchembl>=8,2,2.073876942729402,0.13934426229508198,FG:ester,68
+23,657,POTENCY:best_pchembl=6-8 + TARGET:RAC-alpha serine/threonine-protein kinase,6,2.056961066505075,0.5040650406504065,RING:c1ccc2[nH]ncc2c1,62
+12,1175,BREADTH:selective(1) + POTENCY:best_pchembl>=8,5,2.055768179332969,0.4129032258064516,PROP:aromatic_rings>=5,128
+12,1175,POTENCY:best_pchembl>=8 + TARGET:Serine/threonine-protein kinase B-raf,3,2.037828327259017,0.18904109589041096,FG:basic_aliphatic_amine,69
+16,763,BREADTH:selective(1) + POTENCY:best_pchembl>=8,8,2.0326340326340326,0.24242424242424243,RING:C1CCOC1,56
+12,1175,POTENCY:best_pchembl<6,27,2.032381335478681,0.39090909090909093,PROP:hbd=0-1 + PROP:mol_weight<=350,86
+13,951,TARGET:Mitogen-activated protein kinase kinase kinase kinase 4,3,2.006858348720654,0.10762331838565022,FG:diaryl_urea + FG:pyridine_N,48
+14,1146,POTENCY:best_pchembl<6,51,1.987492116880387,0.9850746268656717,FG:phosphorus + RING:c1ncon1,66
+10,918,POTENCY:best_pchembl<6,18,1.9787093652399594,0.2737430167597765,PROP:rtb=4-5,49
+14,1146,BREADTH:selective(1),62,1.9756827874058616,0.8878504672897196,PROP:hba=5-6 + RING:C1COCC1,190
+8,1204,"POTENCY:best_pchembl=6-8 + TARGET:Phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit alpha isoform",4,1.946274901345505,0.5528455284552846,FG:phenol,68
+21,593,TARGET:Aurora kinase B,8,1.933695652173913,0.14347826086956522,FG:diarylamine_NH + PROP:hba=7-8,33
+5,1535,TARGET:Serine/threonine-protein kinase PLK2,3,1.9088339793281657,0.09948320413436694,FG:amide + FG:aminopyridine_like,77
+5,1535,BREADTH:selective(1) + POTENCY:best_pchembl>=8,7,1.902749605589362,0.5689655172413792,FG:trifluoromethyl,198
+13,951,BREADTH:selective(1) + TARGET:RAF proto-oncogene serine/threonine-protein kinase,1,1.902,0.09999999999999999,FG:aryl_ether,49
+29,377,POTENCY:best_pchembl=6-8,37,1.8922779922779924,0.9285714285714286,FG:aryl_fluoride + RING:c1cnnc1,26
+4,2261,BREADTH:selective(1),12,1.892050209205021,1.0,RING:c1ccc2c(c1)[nH]cc1sccc12,194
+21,593,POTENCY:best_pchembl=6-8 + TARGET:Cyclin-dependent kinase 2,3,1.8589341692789965,0.2068965517241379,PROP:mol_weight<=350,36
+4,2261,POTENCY:best_pchembl=6-8 + TARGET:Serine/threonine-protein kinase Chk1,2,1.850039052330122,0.13173652694610777,FG:lactam,132
+13,951,POTENCY:best_pchembl<6,11,1.8480373105324523,0.3225806451612903,FG:aryl_ether + PROP:hba<=4,50
+23,657,BREADTH:selective(1),55,1.8455056179775282,1.0,FG:fluorine + RING:c1ccc2[nH]ncc2c1,40
+16,763,BREADTH:few(2-4) + POTENCY:best_pchembl=6-8,4,1.8375478927203066,0.20952380952380953,RING:c1ncc2cnnc2n1,66
+17,803,BREADTH:selective(1) + POTENCY:best_pchembl>=8,5,1.829722318773414,0.3121693121693122,PROP:mol_weight=450-550,59
+11,999,POTENCY:best_pchembl=6-8,5,1.8250961538461536,0.8769230769230768,FG:aniline_NH2 + RING:c1ccncc1,57
+21,593,POTENCY:best_pchembl>=8,7,1.8020892687559351,0.3555555555555555,RING:c1ccccc1 + RING:c1cscn1,32
+14,1146,POTENCY:best_pchembl=6-8,34,1.7838440629138301,0.7362637362637362,FG:michael_acceptor + PROP:psa>120,67
+21,593,TARGET:Mitogen-activated protein kinase 8,5,1.766382978723404,0.14893617021276595,FG:aminopyrimidine + PROP:rtb=4-5,35
+5,1535,TARGET:Aurora kinase A,11,1.7589763177998474,0.1638655462184874,PROP:hba=5-6 + RING:c1ccccc1,78
+25,525,POTENCY:best_pchembl>=8 + TARGET:Ribosomal protein S6 kinase beta-1,2,1.746506986027944,0.38922155688622756,FG:basic_aliphatic_amine,65
+29,377,POTENCY:best_pchembl>=8,8,1.7369791666666667,0.8846153846153847,FG:aryl_fluoride + RING:C1CNCCN1,23
+25,525,BREADTH:selective(1) + POTENCY:best_pchembl>=8,2,1.7344621102622342,0.38323353293413176,FG:basic_aliphatic_amine,64
+11,999,BREADTH:selective(1),6,1.7328413033127,0.8360655737704918,RING:c1ncc2cnnc2n1,51
+14,1146,TARGET:Sphingosine kinase 1,1,1.715568862275449,0.08832335329341318,PROP:aromatic_rings<=2 + PROP:rtb>=8,59
+18,817,BREADTH:selective(1) + POTENCY:best_pchembl>=8,2,1.7131358225108224,0.40259740259740256,RING:c1ccc2[nH]ccc2c1,93
+24,570,POTENCY:best_pchembl=6-8 + TARGET:Mitogen-activated protein kinase kinase kinase 14,1,1.7061224489795916,0.673469387755102,FG:basic_aliphatic_amine,33
+23,657,POTENCY:best_pchembl>=8,14,1.7010932105868817,0.6136363636363636,FG:aniline_NH2 + PROP:hba=7-8,54
+26,386,POTENCY:best_pchembl=6-8,2,1.698027529445154,0.38271604938271603,PROP:hbd=2 + PROP:psa=90-120,31
+24,570,POTENCY:best_pchembl>=8,25,1.685725552050473,0.9374999999999999,RING:C1CCCN1 + RING:c1ccc2c(c1)OCCc1ccnn1-2,30
+14,1146,BREADTH:selective(1) + POTENCY:best_pchembl=6-8,2,1.6819960861056753,0.6428571428571429,RING:C1COCC1,162
+16,763,BREADTH:selective(1),14,1.6716744913928017,0.9333333333333335,FG:anilino_heteroaryl + PROP:aromatic_rings=4,42
+24,570,POTENCY:best_pchembl=6-8,4,1.6690328305235138,0.673469387755102,FG:basic_aliphatic_amine,33
+24,570,BREADTH:selective(1) + POTENCY:best_pchembl=6-8,1,1.6690328305235138,0.673469387755102,FG:basic_aliphatic_amine,33
+15,895,BREADTH:selective(1),36,1.6543438077634012,1.0,RING:C1CC1 + RING:c1cc2n(c1)CCNC2,49
+4,2261,BREADTH:selective(1) + POTENCY:best_pchembl>=8,1,1.637072196562429,0.20345744680851063,FG:basic_aliphatic_amine,153
+21,593,POTENCY:best_pchembl<6,6,1.630913091309131,0.2777777777777778,PROP:aromatic_rings=3 + PROP:mol_weight<=350,30
+29,377,POTENCY:best_pchembl=6-8 + TARGET:Leucine-rich repeat serine/threonine-protein kinase 2,3,1.63027027027027,0.7999999999999999,PROP:mol_weight<=350,28
+29,377,BREADTH:selective(1) + POTENCY:best_pchembl=6-8,3,1.63027027027027,0.7999999999999999,PROP:mol_weight<=350,28
+19,864,BREADTH:selective(1) + POTENCY:best_pchembl=6-8,1,1.6237970253718288,0.7160493827160495,FG:aryl_fluoride,58
+6,2063,POTENCY:best_pchembl=6-8,6,1.6002078210982322,0.6794871794871795,FG:biaryl + PROP:aromatic_rings<=2,159
+10,918,BREADTH:few(2-4),1,1.5961747446207346,0.18604651162790697,PROP:psa=60-90 + RING:c1ccccc1,56
+6,2063,POTENCY:best_pchembl=6-8 + TARGET:Mitogen-activated protein kinase 14,1,1.5895566619250827,0.08783783783783783,PROP:hba<=4,104
+26,386,BREADTH:few(2-4) + POTENCY:best_pchembl=6-8,1,1.5828133357104655,0.323943661971831,RING:c1cscn1,23
+8,1204,POTENCY:best_pchembl=6-8,6,1.5797697858889488,0.8148148148148149,FG:aniline_NH2 + RING:c1ccncc1,66
+28,349,POTENCY:best_pchembl=6-8,8,1.5763943440691277,0.3432835820895522,FG:amide + FG:basic_aliphatic_amine,23
+23,657,POTENCY:best_pchembl=6-8,2,1.5732758620689657,0.8333333333333334,PROP:mol_weight<=350 + PROP:rtb<=3,35
+5,1535,POTENCY:best_pchembl=6-8 + TARGET:Leucine-rich repeat serine/threonine-protein kinase 2,1,1.56650613461759,0.10409356725146199,RING:c1cncnc1,89
+12,1175,POTENCY:best_pchembl=6-8,3,1.5657130636484777,0.9101123595505619,FG:aryl_ether + RING:c1cncnc1,81
+11,999,TARGET:Glycogen synthase kinase-3 beta,1,1.5629726205997394,0.09230769230769231,FG:biaryl + RING:c1ccccc1,54
+26,386,POTENCY:best_pchembl=6-8 + TARGET:Serine/threonine-protein kinase pim-3,1,1.5533199195171026,0.3380281690140845,RING:c1cscn1,24
+28,349,BREADTH:selective(1) + POTENCY:best_pchembl=6-8,1,1.5522609340252038,0.3380281690140845,FG:amide,24
+28,349,POTENCY:best_pchembl=6-8 + TARGET:Ribosomal protein S6 kinase beta-1,1,1.5522609340252038,0.3380281690140845,FG:amide,24
+15,895,POTENCY:best_pchembl=6-8,1,1.5473992673992676,0.7866666666666667,PROP:aromatic_rings=4 + PROP:hba<=4,59
+4,2261,POTENCY:best_pchembl=6-8,1,1.5406081347900489,0.8224299065420562,FG:lactam + FG:phenol,176
+5,1535,POTENCY:best_pchembl<6,2,1.5268567639257293,0.2068965517241379,PROP:aromatic_rings=3 + RING:c1ccccc1,108
+26,386,POTENCY:best_pchembl=6-8 + TARGET:Serine/threonine-protein kinase pim-2,1,1.5249055307454482,0.323943661971831,RING:c1cscn1,23
+11,999,BREADTH:selective(1) + TARGET:Glycogen synthase kinase-3 beta,1,1.5240274599542334,0.08695652173913043,FG:biaryl,56
+4,2261,BREADTH:few(2-4) + POTENCY:best_pchembl=6-8,1,1.5184630738522955,0.17864271457085829,FG:lactam,179
+27,287,POTENCY:best_pchembl<6,1,1.5105263157894737,0.7105263157894738,PROP:alogp>5 + PROP:aromatic_rings>=5,27
+19,864,BREADTH:selective(1),1,1.51038596010146,0.8793103448275861,FG:aryl_methyl_ether + PROP:rtb=6-7,51
+16,763,BREADTH:selective(1) + POTENCY:best_pchembl=6-8,1,1.508148446954417,0.6621621621621622,RING:C1CCNC1,49
+12,1175,BREADTH:selective(1) + POTENCY:best_pchembl=6-8,1,1.5077990680985722,0.7686567164179104,RING:c1cncn1,103

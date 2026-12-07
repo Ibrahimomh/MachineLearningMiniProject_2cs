@@ -1,15 +1,9 @@
 import type { Metadata } from "next";
-import { Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 import { QueryProvider } from "@/components/providers/QueryProvider";
 import { ThemeProvider } from "@/components/providers/ThemeProvider";
 import { AppHeader } from "@/components/layout/AppHeader";
 import { ResearchDisclaimer } from "@/components/layout/ResearchDisclaimer";
-
-const jakarta = Plus_Jakarta_Sans({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
-});
 
 export const metadata: Metadata = {
   title: "DrugScope AI — Kinase Drug-Repurposing Hypothesis Platform",
@@ -20,9 +14,15 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className="dark" suppressHydrationWarning>
-      <body
-        className={`${jakarta.className} min-h-screen flex flex-col bg-slate-50 bg-lab-grid dark:bg-slate-950`}
-      >
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link
+          href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet"
+        />
+      </head>
+      <body className="font-sans min-h-screen flex flex-col bg-slate-50 bg-lab-grid dark:bg-slate-950">
         <ThemeProvider>
           <QueryProvider>
             <AppHeader />

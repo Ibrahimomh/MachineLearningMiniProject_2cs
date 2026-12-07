@@ -7,3 +7,24 @@ venv/
 env/
 *.egg-info/
 
+# Next.js / Node (drugscope-ai/frontend)
+node_modules/
+.next/
+out/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.tsbuildinfo
+next-env.d.ts
+.env
+.env*.local
+
+# FastAPI local SQLite database & structure caches
+drugscope-ai/backend/storage/*.db
+drugscope-ai/backend/storage/*.db-journal
+drugscope-ai/backend/storage/*.db-wal
+
+# Editor / OS
+.vscode/
+Thumbs.db

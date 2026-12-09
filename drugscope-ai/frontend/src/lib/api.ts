@@ -124,9 +124,12 @@ export const api = {
     min_lift?: number;
     min_confidence?: number;
     only_target_rules?: boolean;
+    sort_by?: "lift" | "confidence" | "n_molecules";
+    sort_dir?: "asc" | "desc";
     page?: number;
     page_size?: number;
   }) => request<PaginatedRulesResponse>(`/api/rules${toQuery(params)}`),
 
   getModelBenchmarks: () => request<ModelBenchmarksResponse>("/api/models/benchmarks"),
+
 };

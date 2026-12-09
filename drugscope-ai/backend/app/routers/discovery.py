@@ -94,6 +94,8 @@ def list_association_rules(
     min_lift: float = Query(default=1.0, ge=0.0),
     min_confidence: float = Query(default=0.0, ge=0.0, le=1.0),
     only_target_rules: bool = Query(default=False),
+    sort_by: str = Query(default="lift", description="lift | confidence | n_molecules"),
+    sort_dir: str = Query(default="desc", description="desc | asc"),
     page: int = Query(default=1, ge=1),
     page_size: int = Query(default=25, ge=1, le=100),
 ) -> dict:
@@ -127,6 +129,9 @@ def list_association_rules(
             if q not in hay:
                 continue
         matched.append(r)
+
+    sort_key = sort_by if sort_by in {"lift", "confidence", "n_molecules"} else "lift"
+    matched.sort(key=lambda r: r.get(sort_key) or 0, reverse=sort_dir != "asc")
 
     total = len(matched)
     start = (page - 1) * page_size
@@ -172,10 +177,10 @@ def get_model_benchmarks() -> dict:
         "comparison": disc.comparison_rows,
         "side_check_scores": disc.side_check_scores,
         "scientific_interpretation": [
-            "Per-family association rules achieve ROC-AUC 0.617 on held-out potency prediction compared to 0.706 for global rules and 0.861 for a black-box Random Forest on raw chemistry.",
-            "However, mining inside each of the 24 chemical families uncovers strong, interpretable target rules (lift >= 3) for 43 distinct kinases versus only 4 kinases in the global model.",
-            "Tier A leads (37) have candidates already measured and potent on the target; Tier B leads (22) have never been measured on the suggested kinase and represent novel wet-lab experiments to run.",
-            "Conclusion: All model outputs are prioritization hypotheses for laboratory testing — never standalone proof of efficacy or clinical recommendations.",
+            "Ranking potency with patterns found inside each compound group reaches 0.617 ranking accuracy on compounds that were not used to find the patterns, against 0.706 for patterns found across all compounds and 0.861 for a reference statistical model on the raw chemistry.",
+            "In exchange, searching inside each of the 24 compound groups finds strong, readable patterns (3× or more above chance) for 43 different kinases, against only 4 kinases when all compounds are pooled.",
+            "The 37 Measured (Tier A) leads have a potency already measured on the kinase; the 22 Untested (Tier B) leads have never been measured on the suggested kinase and are the new lab experiments to run.",
+            "Everything here is a shortlist of hypotheses for lab testing, never proof that a compound works and never a clinical recommendation.",
         ],
         "disclaimer": RESEARCH_DISCLAIMER,
     }

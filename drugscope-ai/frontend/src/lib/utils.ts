@@ -20,20 +20,43 @@ export function formatConfidencePercent(score: number): string {
 }
 
 export function getSourceLabel(source: HypothesisSource): string {
-  return source === "association_rule_lead"
-    ? "Association-Rule Model"
-    : "ChEMBL Bioactivity + Rules";
+  return source === "association_rule_lead" ? "Pattern-based lead" : "Measured ChEMBL activity";
+}
+
+/** Short tier label. Rule-lead tiers mean measured / untested; bioactivity tiers mean strength of evidence. */
+export function getTierLabel(
+  tier: EvidenceTier,
+  source?: HypothesisSource
+): string {
+  if (source === "association_rule_lead") {
+    if (tier === "Tier A") return "Measured (Tier A)";
+    if (tier === "Tier B") return "Untested (Tier B)";
+  }
+  if (tier === "Tier A") return "Strong evidence (Tier A)";
+  if (tier === "Tier B") return "Moderate evidence (Tier B)";
+  if (tier === "Tier C") return "Weaker evidence (Tier C)";
+  return tier;
 }
 
 export function getTierBadgeStyle(tier: EvidenceTier): string {
   switch (tier) {
     case "Tier A":
-      return "bg-gradient-to-r from-teal-500/15 to-cyan-500/15 text-teal-800 border-teal-300/80 dark:text-teal-300 dark:border-teal-500/40";
+      return "bg-brand-50 text-brand-800 border-brand-200 dark:bg-brand-500/10 dark:text-brand-300 dark:border-brand-500/30";
     case "Tier B":
-      return "bg-gradient-to-r from-sky-500/15 to-indigo-500/15 text-sky-800 border-sky-300/80 dark:text-sky-300 dark:border-sky-500/40";
+      return "bg-warm-50 text-warm-600 border-warm-200 dark:bg-warm-400/10 dark:text-warm-300 dark:border-warm-400/30";
     default:
       return "bg-slate-100 text-slate-700 border-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:border-slate-700";
   }
+}
+
+export function getTierDescription(
+  tier: EvidenceTier,
+  source?: HypothesisSource
+): string {
+  if (source && source !== "association_rule_lead") return getTierLabel(tier, source);
+  if (tier === "Tier A") return `${getTierLabel(tier, source)}: potency already measured on this kinase`;
+  if (tier === "Tier B") return `${getTierLabel(tier, source)}: never measured, needs a first lab test`;
+  return getTierLabel(tier, source);
 }
 
 export function getReviewStatusMeta(status: ReviewStatus): {
@@ -43,7 +66,7 @@ export function getReviewStatusMeta(status: ReviewStatus): {
   switch (status) {
     case "validate":
       return {
-        label: "Validated by Lab",
+        label: "Marked plausible",
         className:
           "bg-emerald-500/15 text-emerald-800 border-emerald-300/80 dark:text-emerald-300 dark:border-emerald-500/40",
       };
@@ -55,13 +78,13 @@ export function getReviewStatusMeta(status: ReviewStatus): {
       };
     case "needs_experiment":
       return {
-        label: "Needs Experiment",
+        label: "Needs experiment",
         className:
           "bg-amber-500/15 text-amber-800 border-amber-300/80 dark:text-amber-300 dark:border-amber-500/40",
       };
     default:
       return {
-        label: "Awaiting Review",
+        label: "Awaiting review",
         className:
           "bg-slate-100 text-slate-600 border-slate-200 dark:bg-slate-800/80 dark:text-slate-300 dark:border-slate-700",
       };

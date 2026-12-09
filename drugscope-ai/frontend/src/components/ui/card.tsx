@@ -5,7 +5,7 @@ export function Card({ className, ...props }: React.HTMLAttributes<HTMLDivElemen
   return (
     <div
       className={cn(
-        "rounded-2xl border border-slate-200/90 bg-white/95 text-card-foreground shadow-sm backdrop-blur-sm transition-colors dark:border-slate-800 dark:bg-slate-900/90 dark:shadow-black/20",
+        "rounded-xl border border-slate-200 bg-white text-card-foreground shadow-[0_1px_2px_rgba(15,23,42,0.04),0_1px_3px_rgba(15,23,42,0.06)] dark:border-slate-800 dark:bg-slate-900 dark:shadow-none",
         className
       )}
       {...props}
@@ -14,16 +14,17 @@ export function Card({ className, ...props }: React.HTMLAttributes<HTMLDivElemen
 }
 
 export function CardHeader({ className, ...props }: React.HTMLAttributes<HTMLDivElement>) {
-  return <div className={cn("flex flex-col space-y-1 p-5 pb-3", className)} {...props} />;
+  return <div className={cn("flex flex-col gap-1.5 px-5 py-4", className)} {...props} />;
 }
 
-export function CardTitle({ className, ...props }: React.HTMLAttributes<HTMLHeadingElement>) {
+export function CardTitle({
+  className,
+  as: Tag = "h2",
+  ...props
+}: React.HTMLAttributes<HTMLHeadingElement> & { as?: "h2" | "h3" | "h4" }) {
   return (
-    <h3
-      className={cn(
-        "text-base font-bold tracking-tight text-slate-900 dark:text-slate-50",
-        className
-      )}
+    <Tag
+      className={cn("flex items-center gap-2 text-[0.9375rem] font-semibold text-slate-900 dark:text-slate-50", className)}
       {...props}
     />
   );
@@ -31,10 +32,10 @@ export function CardTitle({ className, ...props }: React.HTMLAttributes<HTMLHead
 
 export function CardDescription({ className, ...props }: React.HTMLAttributes<HTMLParagraphElement>) {
   return (
-    <p className={cn("text-xs text-slate-500 dark:text-slate-400", className)} {...props} />
+    <p className={cn("text-sm leading-snug text-slate-500 dark:text-slate-400", className)} {...props} />
   );
 }
 
 export function CardContent({ className, ...props }: React.HTMLAttributes<HTMLDivElement>) {
-  return <div className={cn("p-5 pt-2", className)} {...props} />;
+  return <div className={cn("px-5 pb-5 pt-0", className)} {...props} />;
 }

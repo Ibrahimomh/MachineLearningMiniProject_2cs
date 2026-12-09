@@ -1,6 +1,6 @@
 # Association rules inside Ward families: method documentation
 
-**DrugScope AI, association model 2 of 2.** This document records what the notebook
+**DrugScope, association model 2 of 2.** This document records what the notebook
 `notebooks/09_association_clusters_and_repurposing.ipynb` does, why, what it produced, and what its limits are.
 Every number below comes from the real dataset (54,949 parent compounds, 35,263 with biology data).
 

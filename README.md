@@ -2,7 +2,7 @@
 
 ## About the project
 
-This project, also referred to as **DrugScope AI**, is an exploratory machine
+This project, also referred to as **DrugScope**, is an exploratory machine
 learning project built around kinase-inhibitor data from ChEMBL. It studies
 small-molecule compounds and connects their chemical properties with biological
 activity, protein targets, mechanisms of action, and therapeutic indications.

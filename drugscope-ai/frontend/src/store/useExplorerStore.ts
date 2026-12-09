@@ -37,8 +37,8 @@ const DEFAULT_FILTERS = {
 
 export const useExplorerStore = create<ExplorerState>((set) => ({
   ...DEFAULT_FILTERS,
-  reviewerName: "Dr. Lab Reviewer",
-  reviewerRole: "Oncology / Pharmacology Researcher",
+  reviewerName: "",
+  reviewerRole: "",
 
   setFilter: (key, value) =>
     set((state) => ({

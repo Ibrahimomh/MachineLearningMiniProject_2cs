@@ -1,1 +1,1 @@
-"""Domain services for DrugScope AI."""
+"""Domain services for DrugScope."""

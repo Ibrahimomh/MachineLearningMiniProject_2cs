@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowLeftRight, Sparkles } from "lucide-react";
+import { ArrowLeftRight } from "lucide-react";
 import { Molecule3DViewer } from "@/components/chemistry/Molecule3DViewer";
 import { Badge } from "@/components/ui/badge";
 
@@ -27,31 +27,30 @@ export function SideBySide3DLeadMap({
 }: SideBySide3DLeadMapProps) {
   return (
     <div className="space-y-4">
-      <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-teal-500/30 bg-gradient-to-r from-teal-500/10 via-cyan-500/10 to-indigo-500/10 px-4 py-2.5 text-xs">
+      <div className="flex flex-wrap items-center justify-between gap-2 rounded-lg border border-slate-200 bg-slate-50 px-4 py-2.5 text-xs dark:border-slate-800 dark:bg-slate-800/40">
         <div className="flex items-center gap-2 font-semibold text-slate-900 dark:text-white">
-          <ArrowLeftRight className="h-4 w-4 text-teal-600 dark:text-teal-400" />
+          <ArrowLeftRight className="h-4 w-4 text-brand-700 dark:text-brand-400" aria-hidden="true" />
           <span>
-            3D Scaffold Comparison for <span className="text-indigo-700 dark:text-indigo-300">{targetName}</span>
+            3D comparison for <span className="text-aqua-700 dark:text-aqua-300">{targetName}</span>
           </span>
         </div>
         <div className="flex flex-wrap items-center gap-2">
           {tanimotoSimilarity !== null && (
             <Badge variant="default">
-              <Sparkles className="h-3 w-3" />
-              2D Tanimoto: {tanimotoSimilarity.toFixed(3)}
+              {"Structural similarity"} {tanimotoSimilarity.toFixed(3)}
             </Badge>
           )}
           <span className="text-slate-600 dark:text-slate-300">
-            Compare hinge-binding core &amp; 3D substituent geometry side-by-side
+            Turn both shapes to see where they match and where they differ
           </span>
         </div>
       </div>
 
       <div className="grid grid-cols-1 gap-4 xl:grid-cols-2">
-        <div className="space-y-2 rounded-2xl border border-teal-500/30 bg-slate-50/50 p-3 dark:bg-slate-950/50">
+        <div className="space-y-2 rounded-xl border border-slate-200 p-3 dark:border-slate-800">
           <div className="flex items-center justify-between">
-            <span className="text-xs font-bold text-teal-800 dark:text-teal-300">
-              Candidate Lead: {candidateName}
+            <span className="text-sm font-semibold text-slate-900 dark:text-white">
+              Candidate: {candidateName}
             </span>
             <span className="font-mono text-[11px] text-slate-500">{candidateId}</span>
           </div>
@@ -63,13 +62,13 @@ export function SideBySide3DLeadMap({
           />
         </div>
 
-        <div className="space-y-2 rounded-2xl border border-indigo-500/30 bg-slate-50/50 p-3 dark:bg-slate-950/50">
+        <div className="space-y-2 rounded-xl border border-slate-200 p-3 dark:border-slate-800">
           <div className="flex items-center justify-between">
-            <span className="text-xs font-bold text-indigo-800 dark:text-indigo-300">
-              Known Reference Drug: {referenceName}
+            <span className="text-sm font-semibold text-slate-900 dark:text-white">
+              Reference drug: {referenceName}
             </span>
             <span className="font-mono text-[11px] text-slate-500">
-              {referenceId ?? "Not mapped in raw CSV"}
+              {referenceId ?? "No ChEMBL ID"}
             </span>
           </div>
           {referenceId ? (
@@ -81,8 +80,7 @@ export function SideBySide3DLeadMap({
             />
           ) : (
             <div className="flex h-[380px] items-center justify-center rounded-xl border border-dashed border-slate-300 p-6 text-center text-xs text-slate-500 dark:border-slate-700 dark:text-slate-400">
-              Reference drug {referenceName} does not have a matching small-molecule SMILES entry
-              in molecules_raw.csv for 3D rendering.
+              {referenceName} has no small-molecule structure in the dataset, so it cannot be shown in 3D.
             </div>
           )}
         </div>

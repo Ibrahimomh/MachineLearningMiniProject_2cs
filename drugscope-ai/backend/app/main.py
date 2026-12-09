@@ -1,4 +1,4 @@
-"""FastAPI application entrypoint for DrugScope AI."""
+"""FastAPI application entrypoint for DrugScope."""
 
 from __future__ import annotations
 
@@ -15,6 +15,7 @@ if _BACKEND_DIR not in sys.path:
 
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.middleware.gzip import GZipMiddleware
 
 from app.config import CORS_ORIGINS, RESEARCH_DISCLAIMER
 from app.models.database import init_db
@@ -35,7 +36,7 @@ async def lifespan(_app: FastAPI) -> AsyncIterator[None]:
 
 
 app = FastAPI(
-    title="DrugScope AI API",
+    title="DrugScope API",
     description=(
         "Scientific hypothesis exploration API for ChEMBL human kinase drug repurposing. "
         + RESEARCH_DISCLAIMER
@@ -43,6 +44,9 @@ app = FastAPI(
     version="1.0.0",
     lifespan=lifespan,
 )
+
+# Compresses the larger payloads, such as the molecule map.
+app.add_middleware(GZipMiddleware, minimum_size=2048)
 
 app.add_middleware(
     CORSMiddleware,
@@ -63,7 +67,7 @@ app.include_router(discovery.router)
 def health_check() -> dict[str, str]:
     return {
         "status": "ok",
-        "service": "DrugScope AI API",
+        "service": "DrugScope API",
         "disclaimer": RESEARCH_DISCLAIMER,
     }
 

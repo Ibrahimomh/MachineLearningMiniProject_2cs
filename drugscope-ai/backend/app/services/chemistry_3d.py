@@ -50,7 +50,7 @@ def generate_3d_conformer(mol_summary: MoleculeSummary) -> Conformer3DResponse:
                 molecule_chembl_id=mid,
                 available=False,
                 format="none",
-                reason="RDKit could not parse the SMILES structure for this compound.",
+                reason="The chemical structure for this compound could not be read.",
             )
 
         mol_h = Chem.AddHs(mol)
@@ -66,7 +66,7 @@ def generate_3d_conformer(mol_summary: MoleculeSummary) -> Conformer3DResponse:
                 molecule_chembl_id=mid,
                 available=False,
                 format="none",
-                reason="RDKit 3D distance-geometry embedding did not converge for this structure.",
+                reason="A 3D shape could not be computed for this structure.",
             )
 
         try:

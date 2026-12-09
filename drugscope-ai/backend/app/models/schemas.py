@@ -1,4 +1,4 @@
-"""Typed Pydantic v2 schemas for DrugScope AI API responses and requests."""
+"""Typed Pydantic v2 schemas for DrugScope API responses and requests."""
 
 from __future__ import annotations
 

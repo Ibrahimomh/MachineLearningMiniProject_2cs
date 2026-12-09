@@ -1,4 +1,4 @@
-"""Application configuration and filesystem paths for DrugScope AI."""
+"""Application configuration and filesystem paths for DrugScope."""
 
 from __future__ import annotations
 

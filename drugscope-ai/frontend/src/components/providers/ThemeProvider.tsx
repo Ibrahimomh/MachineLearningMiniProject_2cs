@@ -10,32 +10,30 @@ interface ThemeContextValue {
   setTheme: (theme: Theme) => void;
 }
 
+const STORAGE_KEY = "drugscope-theme";
+
 const ThemeContext = createContext<ThemeContextValue>({
-  theme: "dark",
+  theme: "light",
   toggleTheme: () => {},
   setTheme: () => {},
 });
 
 export function ThemeProvider({ children }: { children: ReactNode }) {
-  const [theme, setThemeState] = useState<Theme>("dark");
+  const [theme, setThemeState] = useState<Theme>("light");
 
   useEffect(() => {
-    const stored = window.localStorage.getItem("drugscope-theme") as Theme | null;
-    const initial: Theme =
-      stored === "light" || stored === "dark" ? stored : "dark";
-    setThemeState(initial);
-    document.documentElement.classList.toggle("dark", initial === "dark");
+    // The inline script in the root layout already applied the class before paint;
+    // read it back so React state matches what the user sees.
+    setThemeState(document.documentElement.classList.contains("dark") ? "dark" : "light");
   }, []);
 
   const setTheme = (next: Theme) => {
     setThemeState(next);
     document.documentElement.classList.toggle("dark", next === "dark");
-    window.localStorage.setItem("drugscope-theme", next);
+    window.localStorage.setItem(STORAGE_KEY, next);
   };
 
-  const toggleTheme = () => {
-    setTheme(theme === "dark" ? "light" : "dark");
-  };
+  const toggleTheme = () => setTheme(theme === "dark" ? "light" : "dark");
 
   return (
     <ThemeContext.Provider value={{ theme, toggleTheme, setTheme }}>

@@ -64,9 +64,9 @@ FG_GLOSSARY = {
 
 
 def translate_rule_to_plain_english(rule_raw: str) -> str:
-    """Convert symbolic association-rule tokens into biologist-readable chemistry language."""
+    """Turn the stored pattern tokens into a readable chemistry sentence."""
     if not rule_raw:
-        return "Structural pattern associated with target activity."
+        return "Chemical pattern linked to activity on the target."
 
     parts = rule_raw.split("->")
     lhs = parts[0].strip()
@@ -84,11 +84,11 @@ def translate_rule_to_plain_english(rule_raw: str) -> str:
             prop = prop.replace("aromatic_rings", "aromatic rings")
             return f"physicochemical property ({prop})"
         if token.startswith("RING:"):
-            return f"core ring scaffold ({token[5:]})"
+            return f"core ring structure ({token[5:]})"
         if token.startswith("TARGET:"):
             return f"activity on {token[7:]}"
         if token.startswith("POTENCY:"):
-            return f"potency profile ({token[8:].replace('best_pchembl', 'pChEMBL')})"
+            return f"potency level ({token[8:].replace('best_pchembl', 'potency')})"
         if token.startswith("BREADTH:"):
             return f"selectivity profile ({token[8:]})"
         return token
@@ -97,16 +97,16 @@ def translate_rule_to_plain_english(rule_raw: str) -> str:
     rhs_terms = [_explain_token(t) for t in rhs.split("+") if t.strip()]
     if rhs_terms:
         return f"Compounds combining {' and '.join(lhs_terms)} are strongly enriched for {' and '.join(rhs_terms)}."
-    return f"Structural signature: {', '.join(lhs_terms)}."
+    return f"Shared chemistry: {', '.join(lhs_terms)}."
 
 
 def _format_potency(act: ActivityRecord) -> str:
     if act.standard_value is not None and act.standard_units:
         val_str = f"{act.standard_value:g}"
-        p_str = f" (pChEMBL {act.pchembl_value:.2f})" if act.pchembl_value is not None else ""
+        p_str = f" (potency {act.pchembl_value:.2f})" if act.pchembl_value is not None else ""
         return f"{act.standard_type} = {val_str} {act.standard_units}{p_str}"
     if act.pchembl_value is not None:
-        return f"pChEMBL = {act.pchembl_value:.2f}"
+        return f"Potency = {act.pchembl_value:.2f}"
     return act.standard_type
 
 
@@ -227,12 +227,12 @@ class HypothesisEngine:
             )
 
             why_bullets = [
-                f"Association rule ({rule_plain}) is enriched {lift:.2f}× above background across {rule_mols or 'multiple'} molecules (rule confidence {int((conf or 0)*100)}%)."
+                f"This chemical pattern ({rule_plain}) shows up {lift:.2f}× more often than by chance across {rule_mols or 'multiple'} molecules, and {int((conf or 0)*100)}% of the molecules carrying it are active."
                 if lift and conf
                 else rule_plain,
-                f"Candidate shares high 2D structural similarity (Tanimoto = {tanimoto:.2f}) with the approved/clinical kinase drug {known_drug.title()} in chemical family #{ward_family}."
+                f"The candidate is structurally close to the approved or clinical kinase drug {known_drug.title()} (structural similarity {tanimoto:.2f} on a 0 to 1 scale), and both sit in compound group #{ward_family}."
                 if tanimoto is not None
-                else f"Grouped in chemical family #{ward_family} alongside {known_drug.title()}.",
+                else f"Grouped in compound group #{ward_family} alongside {known_drug.title()}.",
                 f"{known_drug.title()} is clinically associated with {primary_disease} via {raw_target} modulation.",
             ]
 
@@ -241,29 +241,29 @@ class HypothesisEngine:
                 for c in limitations_raw.split(".")
                 if c.strip()
             ] or [
-                "Chemical similarity and structural rules do not guarantee equivalent biological potency or safety.",
+                "A similar structure and a shared chemical pattern do not guarantee the same potency or the same safety.",
             ]
             if cand_indications.lower() == "none documented":
                 caveats.append("Candidate has no documented clinical indication in ChEMBL — requires preclinical validation.")
             if mol.ro5_violations and mol.ro5_violations >= 2:
-                caveats.append(f"Candidate has {mol.ro5_violations} Lipinski Rule-of-5 violations (drug-likeness flag).")
+                caveats.append(f"The candidate breaks {mol.ro5_violations} of Lipinski's rule-of-five guidelines for drug-likeness.")
 
             summary_stmt = (
-                f"{mol.name} is proposed as a candidate for {primary_disease} because it matches a high-lift "
-                f"structural rule for {raw_target} and closely resembles {known_drug.title()}."
+                f"{mol.name} is proposed as a candidate for {primary_disease} because it carries a strongly enriched "
+                f"chemical pattern linked to {raw_target} and closely resembles {known_drug.title()}."
             )
 
             explainability = ExplainabilityBreakdown(
                 summary_statement=summary_stmt,
                 why_proposed=why_bullets,
                 biological_chain={
-                    "molecule": f"{mol.name} (Chemical Family #{ward_family}, Tanimoto {tanimoto:.2f} vs {known_drug.title()})"
+                    "molecule": f"{mol.name} (compound group #{ward_family}, structural similarity {tanimoto:.2f} to {known_drug.title()})"
                     if tanimoto is not None
                     else mol.name,
                     "target": f"{raw_target} ({target_id})" if target_id else raw_target,
                     "disease": primary_disease,
                 },
-                potency_summary="Predicted via structural association rule & similarity to reference inhibitor (direct experimental assay on this candidate not required by rule model).",
+                potency_summary="Potency has not been measured on this kinase. The lead comes from a chemical pattern and from the structural similarity to the reference inhibitor, so it needs a first lab test.",
                 rule_evidence=[rule_ev],
                 comparator_drugs=[comparator],
                 caveats_and_limitations=caveats,
@@ -286,7 +286,7 @@ class HypothesisEngine:
                 disease=primary_disease,
                 disease_all=raw_indications,
                 best_pchembl=None,
-                best_potency_label="Rule-predicted",
+                best_potency_label="Not measured",
                 assay_count=0,
                 rule_lift=lift,
                 rule_confidence=conf,
@@ -426,24 +426,24 @@ class HypothesisEngine:
                     if rule_evs:
                         top_r = rule_evs[0]
                         why_bullets.append(
-                            f"Supporting association-rule model evidence: {top_r.rule_plain_english} (lift {top_r.lift:.2f}×)."
+                            f"Supporting chemical pattern: {top_r.rule_plain_english} (seen {top_r.lift:.2f}× more often than by chance)."
                             if top_r.lift
-                            else f"Supporting association-rule model evidence: {top_r.rule_plain_english}"
+                            else f"Supporting chemical pattern: {top_r.rule_plain_english}"
                         )
 
                     caveats: list[str] = [
                         "Biochemical kinase inhibition in vitro does not guarantee cellular efficacy, tumor penetration, or tolerable clinical dosing in this disease.",
                     ]
                     if assay_count == 1:
-                        caveats.append("Supported by only a single ChEMBL bioassay record — independent biochemical confirmation is recommended.")
+                        caveats.append("Only one ChEMBL measurement supports this, so an independent confirmation is recommended.")
                     if total_potent_targets >= 8:
                         caveats.append(
-                            f"Broad kinase polypharmacology detected ({mol.name} hits {total_potent_targets} kinases at pChEMBL ≥ 7.0), which may introduce off-target toxicity."
+                            f"{mol.name} is potent on {total_potent_targets} kinases (potency 7.0 or above), so off-target effects are possible."
                         )
                     if mol.ro5_violations and mol.ro5_violations >= 2:
-                        caveats.append(f"{mol.ro5_violations} Lipinski Rule-of-5 violations noted in raw ChEMBL descriptors.")
+                        caveats.append(f"The candidate breaks {mol.ro5_violations} of Lipinski's rule-of-five guidelines, from the ChEMBL descriptors.")
                     if not mol.has_smiles:
-                        caveats.append(f"Molecule type is '{mol.molecule_type}' with no SMILES structure; small-molecule 2D/3D modeling does not apply.")
+                        caveats.append(f"This is a '{mol.molecule_type}' with no chemical structure on record, so the 2D and 3D structure views do not apply.")
 
                     summary_stmt = (
                         f"{mol.name} may be repurposable for {disease} because it potently inhibits "

@@ -4,63 +4,250 @@
 
 @layer base {
   :root {
-    --background: 210 40% 98%;
-    --foreground: 222 47% 11%;
+    /* Brand scale — the dark blues of the Meadow Green palette. The site's
+       main colour: menu, buttons, links, priority bars.
+       Each value is "hue saturation lightness"; the hex beside it is the same
+       colour. Change these to re-colour the whole site. */
+    --brand-50: 203 52% 95%; /* #ECF4F9 */
+    --brand-100: 201 52% 89%; /* #D6E8F2 */
+    --brand-200: 201 47% 77%; /* #A9CDE0 */
+    --brand-300: 195 51% 70%; /* #8CC7DA */
+    --brand-400: 194 50% 54%; /* #4FA8C4 */
+    --brand-500: 194 77% 38%; /* #168AAD */
+    --brand-600: 199 72% 36%; /* #1A759F */
+    --brand-700: 206 66% 34%; /* #1E6091 */
+    --brand-800: 206 66% 28%; /* #184E77 */
+    --brand-900: 206 66% 23%; /* #143F60 */
+    --brand-950: 207 65% 16%; /* #0E2B42 */
+
+    /* Green accent — the pale greens of the palette for soft backgrounds and
+       bars, with two darker greens for text, which the pale ones cannot carry. */
+    --warm-50: 82 62% 95%; /* #F4FAEA */
+    --warm-100: 81 65% 90%; /* #EAF6D4 */
+    --warm-200: 73 72% 75%; /* #D9ED92 */
+    --warm-300: 92 62% 72%; /* #B5E48C */
+    --warm-400: 110 50% 70%; /* #99D98C */
+    --warm-500: 141 43% 62%; /* #76C893 */
+    --warm-600: 153 40% 30%; /* #2D6A4F */
+    --warm-700: 152 42% 23%; /* #22543D */
+
+    /* Teal, the middle of the palette: kinase names, potency bars and the
+       sub-group tags, so they stay apart from the blue and the green. */
+    --aqua-50: 168 42% 95%; /* #EEF8F6 */
+    --aqua-100: 165 43% 89%; /* #D7EFE9 */
+    --aqua-200: 168 42% 76%; /* #A9DCD2 */
+    --aqua-300: 172 44% 65%; /* #7FCDC3 */
+    --aqua-400: 163 41% 52%; /* #52B69A */
+    --aqua-500: 182 52% 42%; /* #34A0A4 */
+    --aqua-600: 185 51% 35%; /* #2B7F86 */
+    --aqua-700: 186 52% 29%; /* #236870 */
+    --aqua-800: 187 53% 23%; /* #1C535A */
+    --aqua-900: 188 52% 18%; /* #163F45 */
+    --aqua-950: 188 54% 11%; /* #0D282C */
+
+    --background: 206 30% 98%;
+    --foreground: 207 45% 11%;
     --card: 0 0% 100%;
-    --card-foreground: 222 47% 11%;
-    --primary: 175 80% 32%;
+    --card-foreground: 207 45% 11%;
+    --primary: 206 66% 28%;
     --primary-foreground: 0 0% 100%;
-    --secondary: 210 30% 94%;
-    --secondary-foreground: 222 47% 14%;
-    --muted: 210 30% 95%;
-    --muted-foreground: 215 18% 42%;
-    --accent: 175 60% 92%;
-    --accent-foreground: 175 80% 24%;
-    --destructive: 350 80% 52%;
+    --secondary: 205 25% 95%;
+    --secondary-foreground: 207 45% 14%;
+    --muted: 205 25% 96%;
+    --muted-foreground: 206 14% 42%;
+    --accent: 203 52% 95%;
+    --accent-foreground: 206 66% 28%;
+    --destructive: 350 75% 45%;
     --destructive-foreground: 0 0% 100%;
-    --border: 214 26% 88%;
-    --input: 214 26% 86%;
-    --ring: 175 80% 36%;
-    --radius: 0.75rem;
+    --border: 206 20% 89%;
+    --input: 206 18% 84%;
+    --ring: 206 66% 34%;
+    --radius: 0.625rem;
+    color-scheme: light;
   }
 
   .dark {
-    --background: 222 47% 7%;
-    --foreground: 210 40% 96%;
-    --card: 222 42% 11%;
-    --card-foreground: 210 40% 96%;
-    --primary: 172 78% 42%;
-    --primary-foreground: 222 47% 7%;
-    --secondary: 217 33% 16%;
-    --secondary-foreground: 210 40% 94%;
-    --muted: 217 33% 15%;
-    --muted-foreground: 215 20% 65%;
-    --accent: 175 50% 16%;
-    --accent-foreground: 172 80% 70%;
-    --destructive: 350 75% 56%;
+    --background: 208 45% 6%;
+    --foreground: 200 25% 95%;
+    --card: 207 40% 10%;
+    --card-foreground: 200 25% 95%;
+    --primary: 195 51% 70%;
+    --primary-foreground: 207 55% 8%;
+    --secondary: 207 32% 15%;
+    --secondary-foreground: 200 25% 94%;
+    --muted: 207 32% 14%;
+    --muted-foreground: 205 15% 68%;
+    --accent: 203 40% 18%;
+    --accent-foreground: 195 51% 78%;
+    --destructive: 350 75% 60%;
     --destructive-foreground: 0 0% 100%;
-    --border: 217 30% 19%;
-    --input: 217 30% 22%;
-    --ring: 172 78% 45%;
+    --border: 207 28% 19%;
+    --input: 207 28% 24%;
+    --ring: 195 51% 70%;
+    color-scheme: dark;
   }
 
   * {
     @apply border-border;
   }
 
+  html {
+    scroll-padding-top: 5rem;
+    -webkit-text-size-adjust: 100%;
+  }
+
   body {
-    @apply bg-background text-foreground antialiased transition-colors duration-200 selection:bg-cyan-500/25 selection:text-cyan-900 dark:selection:text-cyan-100;
-    font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    @apply bg-background text-foreground antialiased;
+    font-family: "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-feature-settings: "cv11", "ss01";
+  }
+
+  ::selection {
+    @apply bg-brand-500/25;
+  }
+
+  :focus-visible {
+    @apply outline-none ring-2 ring-ring ring-offset-2 ring-offset-background;
+  }
+
+  h1, h2, h3, h4 {
+    @apply tracking-tight;
+  }
+
+  h1 {
+    letter-spacing: -0.021em;
+  }
+
+  /* Thin, unobtrusive scrollbars inside scrollable panels. */
+  .scroll-area {
+    scrollbar-width: thin;
+    scrollbar-color: hsl(var(--input)) transparent;
+  }
+
+  .scroll-area::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+
+  .scroll-area::-webkit-scrollbar-thumb {
+    @apply rounded-full border-4 border-solid border-transparent bg-slate-300 bg-clip-content dark:bg-slate-700;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
   }
 }
 
-/* Subtle scientific dot grid background */
-.bg-lab-grid {
-  background-image: radial-gradient(rgba(14, 165, 233, 0.14) 1px, transparent 1px);
-  background-size: 22px 22px;
+@layer components {
+  /* app panels */
+  .panel {
+    @apply rounded-xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900;
+  }
+
+  .panel-head {
+    @apply flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 px-3.5 py-2.5 dark:border-slate-800;
+  }
+
+  .panel-title {
+    @apply text-[0.8125rem] font-semibold text-slate-900 dark:text-white;
+  }
+
+  .toolbar {
+    @apply flex flex-wrap items-center gap-2 rounded-lg border border-slate-200 bg-white px-3 py-2 dark:border-slate-800 dark:bg-slate-900;
+  }
+
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-full border border-slate-200 px-2.5 py-1 text-xs text-slate-600 transition-colors hover:border-brand-600/40 hover:text-brand-700 dark:border-slate-700 dark:text-slate-300 dark:hover:border-brand-400/40 dark:hover:text-brand-200;
+  }
+
+  .chip-active {
+    @apply border-brand-800 bg-brand-800 text-white hover:text-white dark:border-brand-400/50 dark:bg-brand-500/20 dark:text-brand-100;
+  }
+
+  /* Small-caps label above a page title or a panel. */
+  .eyebrow {
+    @apply text-[0.6875rem] font-semibold uppercase tracking-[0.08em] text-brand-700 dark:text-brand-400;
+  }
+
+  /* Horizontal bar used for scores, enrichment and share active. */
+  .meter {
+    @apply block h-1.5 w-full overflow-hidden rounded-full bg-slate-200/90 dark:bg-slate-800;
+  }
+
+  .meter > span {
+    @apply block h-full rounded-full bg-brand-600 transition-[width] duration-500 ease-out dark:bg-brand-400;
+  }
+
+  .meter-green > span {
+    @apply bg-warm-500 dark:bg-warm-400;
+  }
+
+  .meter-teal > span {
+    @apply bg-aqua-500 dark:bg-aqua-400;
+  }
+
+  /* Card that reacts to pointer and keyboard without moving the layout. */
+  .card-interactive {
+    @apply transition-[border-color,box-shadow] duration-200 hover:border-brand-600/50 hover:shadow-md hover:shadow-slate-900/5 focus-within:border-brand-600/60 focus-within:shadow-md dark:hover:border-brand-400/40 dark:hover:shadow-black/30;
+  }
+
+  .field-label {
+    @apply mb-1.5 block text-[0.75rem] font-medium text-slate-700 dark:text-slate-300;
+  }
+
+  .data-table {
+    @apply w-full border-collapse text-left text-sm;
+  }
+
+  .data-table thead th {
+    @apply sticky top-0 z-[1] border-b border-slate-200 bg-slate-50/95 px-3 py-3 text-[0.6875rem] font-semibold uppercase tracking-[0.06em] text-slate-500 backdrop-blur supports-[backdrop-filter]:bg-slate-50/80 dark:border-slate-800 dark:bg-slate-900/95 dark:text-slate-400 dark:supports-[backdrop-filter]:bg-slate-900/80;
+  }
+
+  .data-table tbody td {
+    @apply border-b border-slate-100 px-3 py-3 align-top text-slate-700 transition-colors dark:border-slate-800/70 dark:text-slate-300;
+  }
+
+  .data-table tbody tr:last-child td {
+    @apply border-b-0;
+  }
+
+  .data-table tbody tr:hover td {
+    @apply bg-slate-50 dark:bg-slate-800/40;
+  }
+
+  .data-table tbody tr:focus-within td {
+    @apply bg-brand-50/70 dark:bg-brand-500/5;
+  }
+
+  .num {
+    font-variant-numeric: tabular-nums;
+  }
 }
 
-.dark .bg-lab-grid {
-  background-image: radial-gradient(rgba(45, 212, 191, 0.12) 1px, transparent 1px);
+@layer utilities {
+  /* A short fade when the stage swaps to another lead. */
+  @keyframes fade-swap {
+    from {
+      opacity: 0;
+      transform: translateY(6px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  .fade-swap {
+    animation: fade-swap 420ms ease-out both;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .fade-swap {
+      animation: none;
+    }
+  }
 }

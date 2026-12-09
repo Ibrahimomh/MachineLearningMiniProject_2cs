@@ -1,36 +1,36 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
 import Link from "next/link";
 import { useQuery } from "@tanstack/react-query";
-import {
-  ArrowRight,
-  BookOpen,
-  Dna,
-  FlaskConical,
-  HeartPulse,
-  Layers,
-  Search,
-  Sparkles,
-} from "lucide-react";
+import { ArrowRight, BookOpen, ChevronRight, Dna, FlaskConical, HeartPulse } from "lucide-react";
 import { api } from "@/lib/api";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { Input } from "@/components/ui/input";
+import { Checkbox, SearchInput } from "@/components/ui/input";
+import { PageHeader, Stat } from "@/components/layout/PageHeader";
+import { EmptyState, ErrorState } from "@/components/ui/states";
+import { TierBadge } from "@/components/hypotheses/HypothesisCard";
+import { buttonVariants } from "@/components/ui/button";
+import { useDebouncedValue } from "@/hooks/useDebouncedValue";
+import { HelpTip } from "@/components/ui/term";
 import { Skeleton } from "@/components/ui/skeleton";
 import { Molecule2DCanvas } from "@/components/chemistry/Molecule2DCanvas";
-import { getTierBadgeStyle } from "@/lib/utils";
+
 
 export default function ChemicalFamiliesPage() {
   const [search, setSearch] = useState("");
   const [onlyMined, setOnlyMined] = useState(true);
   const [selectedFamilyId, setSelectedFamilyId] = useState<number | null>(null);
+  const debouncedSearch = useDebouncedValue(search.trim(), 300);
+  const detailRef = useRef<HTMLDivElement | null>(null);
+  const groupWord = "Group";
 
   const listQuery = useQuery({
-    queryKey: ["families", { search, onlyMined }],
+    queryKey: ["families", { search: debouncedSearch, onlyMined }],
     queryFn: () =>
       api.getFamilies({
-        search: search || undefined,
+        search: debouncedSearch || undefined,
         only_mined: onlyMined || undefined,
       }),
   });
@@ -48,125 +48,126 @@ export default function ChemicalFamiliesPage() {
   const totalFamilies = listQuery.data?.total_families ?? 30;
 
   return (
-    <div className="space-y-6">
-      {/* Hero */}
-      <section className="relative overflow-hidden rounded-3xl border border-teal-500/20 bg-gradient-to-br from-slate-900 via-teal-950 to-indigo-950 p-6 sm:p-7 text-white shadow-xl">
-        <div className="pointer-events-none absolute -right-12 -top-12 h-56 w-56 rounded-full bg-teal-400/20 blur-3xl" />
-        <div className="flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
-          <div className="space-y-2 max-w-2xl">
-            <div className="inline-flex items-center gap-2 rounded-full border border-teal-400/30 bg-teal-400/10 px-3 py-1 text-xs font-semibold text-teal-200">
-              <Layers className="h-3.5 w-3.5" />
-              Ward Hierarchical Clustering Space
-            </div>
-            <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight">
-              {totalMols.toLocaleString()} Molecules Grouped into{" "}
-              <span className="bg-gradient-to-r from-teal-300 to-indigo-300 bg-clip-text text-transparent">
-                {totalFamilies} Chemical Families
-              </span>
-            </h1>
-            <p className="text-sm text-slate-300 leading-relaxed">
-              Explore the <strong className="text-white">{minedCount} mined chemical families</strong>{" "}
-              used for per-family association rule discovery. Select any family to inspect its core
-              Murcko scaffold, enriched kinase targets, associated diseases, and Tier A / Tier B
-              repurposing leads.
-            </p>
-          </div>
-          <div className="flex items-center gap-3 text-xs">
-            <div className="rounded-2xl border border-white/15 bg-white/10 px-4 py-2.5 backdrop-blur">
-              <p className="text-slate-300">Clustered Space</p>
-              <p className="text-xl font-extrabold text-white">{totalMols.toLocaleString()}</p>
-            </div>
-            <div className="rounded-2xl border border-teal-400/30 bg-teal-500/15 px-4 py-2.5 backdrop-blur">
-              <p className="text-teal-200">Mined Families</p>
-              <p className="text-xl font-extrabold text-teal-300">
-                {minedCount} / {totalFamilies}
-              </p>
-            </div>
-          </div>
+    <div className="space-y-5">
+      <PageHeader
+        title="Compound groups"
+        description={`${totalMols.toLocaleString()} molecules in ${totalFamilies} groups, by structural similarity.`}
+      >
+        <div className="grid grid-cols-2 gap-3 sm:max-w-2xl">
+          <Stat
+            accent
+            label={"Grouped molecules"}
+            value={totalMols.toLocaleString()}
+            hint={"Molecules placed in a group of similar compounds"}
+          />
+          <Stat
+            label={"Groups analysed for patterns"}
+            value={`${minedCount} / ${totalFamilies}`}
+            meter={minedCount / Math.max(totalFamilies, 1)}
+            hint={"The other groups are too loose to read patterns from"}
+          />
         </div>
-      </section>
+      </PageHeader>
 
-      <div className="grid grid-cols-1 gap-6 lg:grid-cols-12 items-start">
+      <div className="grid grid-cols-1 gap-5 lg:grid-cols-12 items-start">
         {/* Left: Family Selector */}
-        <div className="lg:col-span-5 space-y-3">
-          <Card>
-            <CardContent className="p-3.5 space-y-2.5">
-              <div className="relative">
-                <Search className="pointer-events-none absolute left-2.5 top-2.5 h-4 w-4 text-slate-400" />
-                <Input
-                  value={search}
-                  onChange={(e) => setSearch(e.target.value)}
-                  placeholder="Search family #, kinase, approved drug (e.g. Imatinib)..."
-                  className="pl-8"
-                />
-              </div>
-              <div className="flex items-center justify-between text-xs">
-                <label className="flex items-center gap-2 text-slate-700 dark:text-slate-300 font-medium cursor-pointer">
-                  <input
-                    type="checkbox"
-                    checked={onlyMined}
-                    onChange={(e) => setOnlyMined(e.target.checked)}
-                    className="h-4 w-4 rounded border-slate-300 text-teal-600"
-                  />
-                  Show only the {minedCount} rule-mined families
-                </label>
-                <span className="text-slate-500 dark:text-slate-400">
-                  {listQuery.data?.items.length ?? 0} shown
-                </span>
-              </div>
-            </CardContent>
-          </Card>
+        <div className="space-y-3 lg:sticky lg:top-20 lg:col-span-5">
+          <div className="panel space-y-3 p-3.5">
+            <div>
+              <label htmlFor="fam-search" className="field-label inline-flex items-center gap-1">
+                {"Search groups"} <HelpTip term="family" align="start" />
+              </label>
+              <SearchInput
+                id="fam-search"
+                value={search}
+                onChange={(e) => setSearch(e.target.value)}
+                placeholder={"Group number, kinase or drug"}
+              />
+            </div>
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <Checkbox
+                checked={onlyMined}
+                onChange={(e) => setOnlyMined(e.target.checked)}
+                label={`Only the ${minedCount} analysed groups`}
+              />
+              <span className="num text-xs text-slate-500 dark:text-slate-400" aria-live="polite">
+                {listQuery.data?.items.length ?? 0} shown
+              </span>
+            </div>
+          </div>
+
+          {listQuery.isError && (
+            <ErrorState
+              title={"Could not load the groups"}
+              error={listQuery.error}
+              onRetry={() => listQuery.refetch()}
+            />
+          )}
 
           {listQuery.isLoading ? (
-            <div className="space-y-2.5">
+            <div className="space-y-2">
               {Array.from({ length: 6 }).map((_, i) => (
-                <Skeleton key={i} className="h-24 rounded-2xl" />
+                <Skeleton key={i} className="h-24 rounded-lg" />
               ))}
             </div>
+          ) : listQuery.data && listQuery.data.items.length === 0 ? (
+            <EmptyState
+              title={"No group matches this search"}
+              description={"Try a kinase name, a drug name or a group number."}
+            />
           ) : (
-            <div className="space-y-2.5 max-h-[720px] overflow-y-auto pr-1">
+            <ul
+              className="scroll-area max-h-[min(720px,calc(100vh-15rem))] space-y-2 overflow-y-auto pr-1"
+              aria-label="Families"
+            >
               {listQuery.data?.items.map((fam) => {
                 const selected = activeId === fam.family_id;
                 return (
+                  <li key={fam.family_id}>
                   <button
-                    key={fam.family_id}
                     type="button"
-                    onClick={() => setSelectedFamilyId(fam.family_id)}
-                    className={`w-full rounded-2xl border p-3.5 text-left transition-all ${
+                    aria-pressed={selected}
+                    onClick={() => {
+                      setSelectedFamilyId(fam.family_id);
+                      if (window.innerWidth < 1024) {
+                        detailRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+                      }
+                    }}
+                    className={`w-full rounded-lg border p-3 text-left transition-colors ${
                       selected
-                        ? "border-teal-400 bg-teal-50/70 ring-1 ring-teal-400 dark:border-teal-500 dark:bg-teal-500/15"
-                        : "border-slate-200 bg-white hover:border-slate-300 dark:border-slate-800 dark:bg-slate-900/90 dark:hover:border-slate-700"
+                        ? "border-brand-600 bg-brand-50 ring-1 ring-brand-600 dark:border-brand-400 dark:bg-brand-500/10 dark:ring-brand-400"
+                        : "border-slate-200 bg-white hover:border-slate-300 hover:bg-slate-50 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-slate-700 dark:hover:bg-slate-800/60"
                     }`}
                   >
                     <div className="flex items-center justify-between gap-2">
                       <div className="flex items-center gap-2">
-                        <span className="text-sm font-extrabold text-slate-900 dark:text-white">
-                          Family #{fam.family_id}
+                        <span className="text-sm font-semibold text-slate-900 dark:text-white">
+                          {groupWord} #{fam.family_id}
                         </span>
                         {fam.is_mined_for_rules && (
                           <Badge variant="default" className="text-[10px]">
-                            Mined ({fam.n_rules} rules)
+                            {`Analysed, ${fam.n_rules} patterns`}
                           </Badge>
                         )}
                       </div>
-                      <span className="text-xs font-bold text-slate-600 dark:text-slate-300">
+                      <span className="num text-xs font-medium text-slate-600 dark:text-slate-300">
                         {fam.n_molecules.toLocaleString()} mols
                       </span>
                     </div>
 
-                    <p className="mt-1.5 text-xs font-semibold text-indigo-700 dark:text-indigo-300 truncate">
-                      Top Kinase: {fam.top_kinase} ({fam.top_kinase_fold.toFixed(1)}×)
+                    <p className="mt-1.5 truncate text-xs text-slate-600 dark:text-slate-400">
+                      Top kinase: {fam.top_kinase} ({fam.top_kinase_fold.toFixed(1)}× more often than average)
                     </p>
 
                     <div className="mt-2 flex flex-wrap items-center gap-1.5 text-[10px]">
                       {fam.n_strong_rules_lift3 > 0 && (
-                        <span className="rounded-md bg-indigo-500/15 px-1.5 py-0.5 font-semibold text-indigo-700 dark:text-indigo-300">
-                          {fam.n_strong_rules_lift3} rules (lift ≥ 3)
+                        <span className="rounded-md bg-aqua-500/15 px-1.5 py-0.5 font-semibold text-aqua-700 dark:text-aqua-300">
+                          {`${fam.n_strong_rules_lift3} strong patterns (3× or more)`}
                         </span>
                       )}
                       {fam.n_leads > 0 && (
                         <span className="rounded-md bg-amber-500/15 px-1.5 py-0.5 font-semibold text-amber-800 dark:text-amber-300">
-                          {fam.n_leads} leads ({fam.n_tier_a_leads}A / {fam.n_tier_b_leads}B)
+                          {`${fam.n_leads} leads (${fam.n_tier_a_leads} measured, ${fam.n_tier_b_leads} untested)`}
                         </span>
                       )}
                       {fam.example_approved.slice(0, 2).map((drug) => (
@@ -179,38 +180,49 @@ export default function ChemicalFamiliesPage() {
                       ))}
                     </div>
                   </button>
+                  </li>
                 );
               })}
-            </div>
+            </ul>
           )}
         </div>
 
         {/* Right: Family Detail Inspector */}
-        <div className="lg:col-span-7 space-y-5">
-          {detailQuery.isLoading || !detailQuery.data ? (
-            <Skeleton className="h-[520px] rounded-2xl" />
+        <div ref={detailRef} className="scroll-mt-20 space-y-4 lg:col-span-7">
+          {detailQuery.isError ? (
+            <ErrorState
+              title={"Could not load this group"}
+              error={detailQuery.error}
+              onRetry={() => detailQuery.refetch()}
+            />
+          ) : activeId === null && !listQuery.isLoading ? (
+            <EmptyState
+              title={"Pick a group"}
+              description={"Select a group on the left to see its details."}
+            />
+          ) : detailQuery.isLoading || !detailQuery.data ? (
+            <Skeleton className="h-[520px] rounded-lg" />
           ) : (
             <>
-              <Card className="overflow-hidden">
-                <div className="h-1.5 w-full bg-gradient-to-r from-teal-500 via-cyan-500 to-indigo-500" />
+              <Card>
                 <CardHeader>
                   <div className="flex flex-wrap items-center justify-between gap-2">
                     <div>
                       <CardTitle className="text-lg">
-                        Chemical Family #{detailQuery.data.family_id}
+                        {groupWord} #{detailQuery.data.family_id}
                       </CardTitle>
                       <CardDescription>
-                        {detailQuery.data.n_molecules.toLocaleString()} molecules •{" "}
-                        {detailQuery.data.n_scaffolds.toLocaleString()} unique scaffolds •{" "}
+                        {detailQuery.data.n_molecules.toLocaleString()} molecules ·{" "}
+                        {detailQuery.data.n_scaffolds.toLocaleString()} {"different core structures"} ·{" "}
                         {detailQuery.data.n_approved} approved drugs
                       </CardDescription>
                     </div>
                     <Link
                       href={`/rules?family=${detailQuery.data.family_id}`}
-                      className="inline-flex items-center gap-1.5 rounded-lg bg-gradient-to-r from-teal-600 to-cyan-600 px-3 py-1.5 text-xs font-bold text-white shadow-sm hover:from-teal-500 hover:to-cyan-500 dark:from-teal-500 dark:to-cyan-500 dark:text-slate-950"
+                      className={buttonVariants({ size: "sm" })}
                     >
-                      <BookOpen className="h-3.5 w-3.5" />
-                      Explore All {detailQuery.data.n_rules} Rules
+                      <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />
+                      {`See its ${detailQuery.data.n_rules} patterns`}
                     </Link>
                   </div>
                 </CardHeader>
@@ -223,20 +235,23 @@ export default function ChemicalFamiliesPage() {
                       height={155}
                     />
                     <span className="mt-1.5 text-[11px] font-medium text-slate-500 dark:text-slate-400">
-                      Representative Top Murcko Scaffold
+                      {"Most common core ring structure"}
                     </span>
                   </div>
                   <div className="sm:col-span-7 space-y-3 text-xs">
                     <div className="grid grid-cols-2 gap-2">
-                      <div className="rounded-xl border border-slate-200 bg-slate-50/70 p-2.5 dark:border-slate-800 dark:bg-slate-950/60">
-                        <p className="text-slate-500 dark:text-slate-400">With Bioactivity</p>
-                        <p className="text-base font-extrabold text-slate-900 dark:text-white">
+                      <div className="rounded-lg border border-slate-200 p-2.5 dark:border-slate-800">
+                        <p className="text-slate-500 dark:text-slate-400">With bioactivity</p>
+                        <p className="num text-base font-semibold text-slate-900 dark:text-white">
                           {detailQuery.data.n_with_activity.toLocaleString()}
                         </p>
                       </div>
-                      <div className="rounded-xl border border-slate-200 bg-slate-50/70 p-2.5 dark:border-slate-800 dark:bg-slate-950/60">
-                        <p className="text-slate-500 dark:text-slate-400">Mean Intra-Tanimoto</p>
-                        <p className="text-base font-extrabold text-slate-900 dark:text-white">
+                      <div className="rounded-lg border border-slate-200 p-2.5 dark:border-slate-800">
+                        <p className="inline-flex items-center gap-1 text-slate-500 dark:text-slate-400">
+                          {"Average similarity inside the group"}
+                          <HelpTip term="tanimoto" align="end" />
+                        </p>
+                        <p className="num text-base font-semibold text-slate-900 dark:text-white">
                           {detailQuery.data.mean_intra_tanimoto.toFixed(3)}
                         </p>
                       </div>
@@ -245,7 +260,7 @@ export default function ChemicalFamiliesPage() {
                     {detailQuery.data.example_approved.length > 0 && (
                       <div>
                         <p className="font-semibold text-slate-700 dark:text-slate-200 mb-1">
-                          Approved Kinase Drugs in Family:
+                          Approved kinase drugs in this family
                         </p>
                         <div className="flex flex-wrap gap-1.5">
                           {detailQuery.data.example_approved.map((d) => (
@@ -265,18 +280,18 @@ export default function ChemicalFamiliesPage() {
                 <Card>
                   <CardHeader>
                     <CardTitle className="text-sm flex items-center gap-2">
-                      <Dna className="h-4 w-4 text-indigo-500" />
-                      Main Enriched Kinases
+                      <Dna className="h-4 w-4 text-aqua-600 dark:text-aqua-400" aria-hidden="true" />
+                      {"Kinases this group is often active on"}
                     </CardTitle>
                   </CardHeader>
                   <CardContent className="space-y-2">
                     {detailQuery.data.enriched_targets.length === 0 ? (
-                      <p className="text-xs text-slate-500">No enriched kinase targets listed.</p>
+                      <p className="text-xs text-slate-500 dark:text-slate-400">{"No kinase stands out for this group."}</p>
                     ) : (
                       detailQuery.data.enriched_targets.slice(0, 6).map((t) => (
                         <div
                           key={t.target_chembl_id}
-                          className="flex items-center justify-between gap-2 rounded-xl border border-slate-200 bg-slate-50/70 px-3 py-2 text-xs dark:border-slate-800 dark:bg-slate-950/60"
+                          className="flex items-center justify-between gap-2 rounded-lg border border-slate-200 px-3 py-2 text-xs dark:border-slate-800"
                         >
                           <div className="min-w-0">
                             <p className="font-semibold text-slate-900 dark:text-white truncate">
@@ -286,7 +301,7 @@ export default function ChemicalFamiliesPage() {
                               {t.potent_in_cluster} potent / {t.tested_in_cluster} tested
                             </p>
                           </div>
-                          <span className="shrink-0 rounded-full bg-indigo-500/15 px-2 py-0.5 font-bold text-indigo-700 dark:text-indigo-300">
+                          <span className="num shrink-0 rounded-md bg-aqua-50 px-2 py-0.5 font-semibold text-aqua-700 dark:bg-aqua-500/10 dark:text-aqua-300">
                             {t.fold_enrichment.toFixed(1)}×
                           </span>
                         </div>
@@ -298,25 +313,25 @@ export default function ChemicalFamiliesPage() {
                 <Card>
                   <CardHeader>
                     <CardTitle className="text-sm flex items-center gap-2">
-                      <HeartPulse className="h-4 w-4 text-rose-500" />
-                      Main Enriched Diseases
+                      <HeartPulse className="h-4 w-4 text-rose-600 dark:text-rose-400" aria-hidden="true" />
+                      {"Diseases linked to this group"}
                     </CardTitle>
                   </CardHeader>
                   <CardContent className="space-y-2">
                     {detailQuery.data.enriched_diseases.length === 0 ? (
-                      <p className="text-xs text-slate-500 dark:text-slate-400">
-                        No specific disease enrichment above threshold for this family.
+                      <p className="rounded-lg border border-dashed border-slate-200 px-3 py-6 text-center text-xs text-slate-500 dark:border-slate-800 dark:text-slate-400">
+                        {"No disease stands out for this group."}
                       </p>
                     ) : (
                       detailQuery.data.enriched_diseases.slice(0, 6).map((d) => (
                         <div
                           key={d.efo_term}
-                          className="flex items-center justify-between gap-2 rounded-xl border border-slate-200 bg-slate-50/70 px-3 py-2 text-xs dark:border-slate-800 dark:bg-slate-950/60"
+                          className="flex items-center justify-between gap-2 rounded-lg border border-slate-200 px-3 py-2 text-xs dark:border-slate-800"
                         >
                           <span className="font-semibold capitalize text-slate-900 dark:text-white truncate">
                             {d.efo_term}
                           </span>
-                          <span className="shrink-0 rounded-full bg-rose-500/15 px-2 py-0.5 font-bold text-rose-700 dark:text-rose-300">
+                          <span className="num shrink-0 rounded-md bg-rose-50 px-2 py-0.5 font-semibold text-rose-700 dark:bg-rose-500/10 dark:text-rose-300">
                             {d.fold_enrichment.toFixed(1)}× ({d.n_in_cluster})
                           </span>
                         </div>
@@ -331,12 +346,12 @@ export default function ChemicalFamiliesPage() {
                 <Card>
                   <CardHeader>
                     <CardTitle className="text-sm flex items-center gap-2">
-                      <FlaskConical className="h-4 w-4 text-teal-600 dark:text-teal-400" />
-                      Repurposing Leads in Family #{detailQuery.data.family_id} (
+                      <FlaskConical className="h-4 w-4 text-brand-700 dark:text-brand-400" aria-hidden="true" />
+                      Repurposing leads in {groupWord.toLowerCase()} #{detailQuery.data.family_id} (
                       {detailQuery.data.leads.length})
                     </CardTitle>
                     <CardDescription>
-                      Tier A = already measured &amp; potent • Tier B = unmeasured novel lab experiment
+                      {"All are hypotheses for lab testing."}
                     </CardDescription>
                   </CardHeader>
                   <CardContent className="space-y-2">
@@ -344,31 +359,22 @@ export default function ChemicalFamiliesPage() {
                       <Link
                         key={lead.id}
                         href={`/hypotheses/${encodeURIComponent(lead.id)}`}
-                        className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-slate-200 bg-slate-50/70 p-3 text-xs transition-all hover:border-teal-400 dark:border-slate-800 dark:bg-slate-950/60 dark:hover:border-teal-500"
+                        className="grid grid-cols-[auto_minmax(0,1fr)_auto] items-center gap-2 rounded-lg border border-slate-200 px-3 py-2 text-xs transition-colors hover:border-brand-600/60 hover:bg-slate-50 dark:border-slate-800 dark:hover:border-brand-400/50 dark:hover:bg-slate-800/50"
                       >
-                        <div className="flex flex-wrap items-center gap-2">
-                          <span
-                            className={`rounded-full border px-2 py-0.5 text-[10px] font-bold ${getTierBadgeStyle(
-                              lead.tier
-                            )}`}
-                          >
-                            {lead.tier}
-                          </span>
-                          <span className="font-mono font-bold text-slate-900 dark:text-white">
+                        <TierBadge tier={lead.tier} source="association_rule_lead" />
+                        <span className="flex min-w-0 items-center gap-1.5">
+                          <span className="font-mono font-semibold text-slate-900 dark:text-white">
                             {lead.candidate}
                           </span>
-                          <ArrowRight className="h-3 w-3 text-slate-400" />
-                          <span className="font-semibold text-indigo-700 dark:text-indigo-300">
+                          <ArrowRight className="h-3 w-3 shrink-0 text-slate-400" aria-hidden="true" />
+                          <span className="truncate font-semibold text-aqua-700 dark:text-aqua-300">
                             {lead.target_name}
                           </span>
-                          <span className="text-slate-500 dark:text-slate-400">
+                          <span className="hidden shrink-0 text-slate-500 sm:inline dark:text-slate-400">
                             (vs {lead.known_reference_drug})
                           </span>
-                        </div>
-                        <span className="inline-flex items-center gap-1 font-bold text-teal-700 dark:text-teal-400">
-                          <Sparkles className="h-3 w-3" />
-                          Inspect 3D Lead Map
                         </span>
+                        <ChevronRight className="h-4 w-4 text-slate-400" aria-hidden="true" />
                       </Link>
                     ))}
                   </CardContent>

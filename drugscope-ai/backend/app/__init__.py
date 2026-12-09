@@ -1,1 +1,1 @@
-"""DrugScope AI backend package."""
+"""DrugScope backend package."""

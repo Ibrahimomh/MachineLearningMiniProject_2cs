@@ -252,9 +252,9 @@ def load_dataset() -> DrugScopeDataset:
                 continue
             desc = _compute_rdkit_descriptors(smiles) if smiles else {}
             ro5 = desc.get("ro5_violations")
-            notes = ["Association-rule candidate compound (preclinical / unapproved in ChEMBL raw cohort)."]
+            notes = ["Candidate found through a chemical pattern; preclinical or unapproved in the ChEMBL data."]
             if ro5 is not None and ro5 >= 2:
-                notes.append(f"{ro5} Lipinski Rule-of-5 violations (computed via RDKit).")
+                notes.append(f"Breaks {ro5} of Lipinski's rule-of-five guidelines for drug-likeness (computed from the structure).")
             ds.molecules[cand_id] = MoleculeSummary(
                 molecule_chembl_id=cand_id,
                 name=cand_id,

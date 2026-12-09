@@ -1,7 +1,7 @@
 "use client";
 
-import { CheckCircle2, Dna, FlaskConical, Sparkles } from "lucide-react";
-import { Card, CardContent } from "@/components/ui/card";
+import { BarChart3, CheckCircle2, Dna, FlaskConical } from "lucide-react";
+import { Card } from "@/components/ui/card";
 import { Skeleton } from "@/components/ui/skeleton";
 import type { PlatformStatsResponse } from "@/lib/types";
 
@@ -16,7 +16,7 @@ export function StatsOverview({
     return (
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {Array.from({ length: 4 }).map((_, i) => (
-          <Skeleton key={i} className="h-28 w-full rounded-2xl" />
+          <Skeleton key={i} className="h-32 w-full rounded-xl" />
         ))}
       </div>
     );
@@ -24,40 +24,36 @@ export function StatsOverview({
 
   const cards = [
     {
-      label: "Active Hypotheses",
+      label: "Hypotheses",
       value: stats.total_hypotheses.toLocaleString(),
-      sub: `${stats.rule_lead_hypotheses} rule leads • ${stats.bioactivity_hypotheses} bioactivity`,
-      icon: Sparkles,
-      bar: "from-teal-500 to-cyan-500",
-      iconBox:
-        "bg-gradient-to-br from-teal-500 to-cyan-600 text-white shadow-md shadow-teal-500/25",
+      sub: `${stats.rule_lead_hypotheses} pattern-based · ${stats.bioactivity_hypotheses} measured activity`,
+      icon: BarChart3,
+      bar: "bg-brand-700 dark:bg-brand-400",
+      iconBox: "bg-brand-700 text-white dark:bg-brand-500/20 dark:text-brand-200",
     },
     {
-      label: "Kinase Targets & Rules",
+      label: "Kinase targets",
       value: stats.total_targets.toLocaleString(),
-      sub: `${stats.total_association_rules.toLocaleString()} mined association rules`,
+      sub: `${stats.total_association_rules.toLocaleString()} chemical patterns`,
       icon: Dna,
-      bar: "from-indigo-500 to-violet-500",
-      iconBox:
-        "bg-gradient-to-br from-indigo-500 to-violet-600 text-white shadow-md shadow-indigo-500/25",
+      bar: "bg-aqua-600 dark:bg-aqua-400",
+      iconBox: "bg-aqua-600 text-white dark:bg-aqua-500/20 dark:text-aqua-200",
     },
     {
-      label: "Molecules Indexed",
+      label: "Molecules",
       value: stats.total_molecules.toLocaleString(),
-      sub: `${stats.small_molecules_with_smiles} with SMILES • ${stats.biologics_or_no_smiles} biologics/no SMILES`,
+      sub: `${stats.small_molecules_with_smiles} with structure · ${stats.biologics_or_no_smiles} without`,
       icon: FlaskConical,
-      bar: "from-sky-500 to-blue-600",
-      iconBox:
-        "bg-gradient-to-br from-sky-500 to-blue-600 text-white shadow-md shadow-sky-500/25",
+      bar: "bg-brand-500 dark:bg-brand-300",
+      iconBox: "bg-brand-600 text-white dark:bg-brand-500/20 dark:text-brand-200",
     },
     {
-      label: "Lab Reviews Logged",
+      label: "Lab reviews",
       value: stats.reviewed_count.toLocaleString(),
-      sub: `${stats.validated_count} validated • ${stats.needs_experiment_count} experiment • ${stats.rejected_count} rejected`,
+      sub: `${stats.validated_count} plausible · ${stats.needs_experiment_count} to test · ${stats.rejected_count} rejected`,
       icon: CheckCircle2,
-      bar: "from-emerald-500 to-teal-500",
-      iconBox:
-        "bg-gradient-to-br from-emerald-500 to-teal-600 text-white shadow-md shadow-emerald-500/25",
+      bar: "bg-warm-500 dark:bg-warm-400",
+      iconBox: "bg-warm-600 text-white dark:bg-warm-500/20 dark:text-warm-300",
     },
   ];
 
@@ -66,29 +62,24 @@ export function StatsOverview({
       {cards.map((c) => {
         const Icon = c.icon;
         return (
-          <Card
-            key={c.label}
-            className="group relative overflow-hidden transition-all duration-200 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-teal-500/10"
-          >
-            <div className={`h-1 w-full bg-gradient-to-r ${c.bar}`} />
-            <CardContent className="p-4 flex items-start justify-between gap-3">
+          <Card key={c.label} className="overflow-hidden transition-shadow hover:shadow-md">
+            <div className={`h-1 w-full ${c.bar}`} />
+            <div className="flex items-start justify-between gap-3 p-4">
               <div className="min-w-0">
                 <p className="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
                   {c.label}
                 </p>
-                <p className="mt-1.5 text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white">
+                <p className="num mt-1.5 text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white">
                   {c.value}
                 </p>
-                <p className="mt-1 text-[11px] text-slate-500 dark:text-slate-400 truncate">
+                <p className="mt-1 truncate text-[11px] text-slate-500 dark:text-slate-400" title={c.sub}>
                   {c.sub}
                 </p>
               </div>
-              <div
-                className={`rounded-xl p-2.5 shrink-0 transition-transform duration-200 group-hover:scale-105 ${c.iconBox}`}
-              >
-                <Icon className="h-4 w-4" />
+              <div className={`shrink-0 rounded-xl p-2.5 ${c.iconBox}`}>
+                <Icon className="h-4 w-4" aria-hidden="true" />
               </div>
-            </CardContent>
+            </div>
           </Card>
         );
       })}

@@ -334,3 +334,4 @@ export interface ModelBenchmarksResponse {
   scientific_interpretation: string[];
   disclaimer: string;
 }
+

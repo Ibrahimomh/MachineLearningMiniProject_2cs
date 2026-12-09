@@ -1,6 +1,6 @@
 # Ward hierarchical clustering on ECFP4 fingerprints — model documentation
 
-**DrugScope AI, clustering model 1 of 2.** This document records what was built, every attempt and tweak,
+**DrugScope, clustering model 1 of 2.** This document records what was built, every attempt and tweak,
 the reason behind each one, and how to read the final results.
 
 **Where the numbers come from.** Every number below was produced on the real dataset (54,949 parent compounds)

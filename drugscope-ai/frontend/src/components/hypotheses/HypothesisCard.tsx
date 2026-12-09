@@ -1,154 +1,200 @@
 "use client";
 
 import Link from "next/link";
-import { ArrowRight, Beaker, ChevronRight, Dna, HeartPulse, Sparkles } from "lucide-react";
+import { ArrowRight, ChevronRight } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
-import { Card } from "@/components/ui/card";
 import { Molecule2DCanvas } from "@/components/chemistry/Molecule2DCanvas";
 import type { HypothesisSummary } from "@/lib/types";
 import {
+  cn,
   formatClinicalPhase,
   formatConfidencePercent,
   getReviewStatusMeta,
-  getSourceLabel,
   getTierBadgeStyle,
+  getTierLabel,
 } from "@/lib/utils";
+
+export function TierBadge({
+  tier,
+  source,
+  label,
+  className,
+}: {
+  tier: string;
+  source?: HypothesisSummary["source"];
+  label?: string;
+  className?: string;
+}) {
+  return (
+    <span
+      className={cn(
+        "inline-flex items-center whitespace-nowrap rounded-md border px-2 py-0.5 text-xs font-semibold",
+        getTierBadgeStyle(tier as HypothesisSummary["tier"]),
+        className
+      )}
+    >
+      {label ?? getTierLabel(tier as HypothesisSummary["tier"], source)}
+    </span>
+  );
+}
+
+export function HypothesisChain({
+  molecule,
+  target,
+  disease,
+}: {
+  molecule: string;
+  target: string;
+  disease: string;
+}) {
+  return (
+    <p className="flex flex-wrap items-center gap-x-1.5 gap-y-1 text-[15px] font-semibold text-slate-900 dark:text-white">
+      <span>{molecule}</span>
+      <ArrowRight className="h-3.5 w-3.5 shrink-0 text-slate-400" aria-label="acts on" />
+      <span className="text-aqua-700 dark:text-aqua-300">{target}</span>
+      <ArrowRight className="h-3.5 w-3.5 shrink-0 text-slate-400" aria-label="proposed for" />
+      <span className="text-rose-700 dark:text-rose-300">{disease}</span>
+    </p>
+  );
+}
+
+/** One number on a card: its label, the value and a small bar for scale. */
+function Metric({
+  label,
+  value,
+  note,
+  meter,
+  tone = "brand",
+}: {
+  label: string;
+  value: string;
+  note?: string;
+  meter: number;
+  tone?: "brand" | "green" | "teal";
+}) {
+  return (
+    <div className="min-w-[6.5rem] space-y-1">
+      <dt className="text-[0.6875rem] text-slate-500 dark:text-slate-400">{label}</dt>
+      <dd className="space-y-1">
+        <span className="block text-sm font-semibold leading-none text-slate-900 dark:text-white">
+          {value}
+          {note && (
+            <span className="ml-1 text-[0.6875rem] font-normal text-slate-500 dark:text-slate-400">
+              {note}
+            </span>
+          )}
+        </span>
+        <span
+          className={cn(
+            "meter w-[5.5rem]",
+            tone === "green" && "meter-green",
+            tone === "teal" && "meter-teal"
+          )}
+          aria-hidden="true"
+        >
+          <span style={{ width: `${Math.max(0, Math.min(1, meter)) * 100}%` }} />
+        </span>
+      </dd>
+    </div>
+  );
+}
 
 export function HypothesisCard({ hypothesis: h }: { hypothesis: HypothesisSummary }) {
   const reviewMeta = getReviewStatusMeta(h.review_status);
   const scorePct = Math.round(h.confidence_score * 100);
-  const accentBar =
-    h.tier === "Tier A"
-      ? "from-teal-500 via-cyan-500 to-emerald-500"
-      : h.tier === "Tier B"
-        ? "from-sky-500 via-indigo-500 to-violet-500"
-        : "from-slate-400 to-slate-500";
+  const href = `/hypotheses/${encodeURIComponent(h.id)}`;
 
   return (
-    <Card className="group relative overflow-hidden transition-all duration-200 hover:-translate-y-0.5 hover:border-teal-400/70 hover:shadow-xl hover:shadow-teal-500/10 dark:hover:border-teal-500/50">
-      {/* Left gradient energy rail */}
-      <div className={`absolute inset-y-0 left-0 w-1 bg-gradient-to-b ${accentBar}`} />
-
-      <div className="flex flex-col sm:flex-row gap-4 p-4 pl-5">
-        {/* 2D Structure Thumbnail */}
-        <div className="shrink-0 flex flex-col items-center">
-          <Molecule2DCanvas
-            smiles={h.molecule_smiles}
-            moleculeType={h.molecule_type}
-            width={180}
-            height={132}
-          />
-          <span className="mt-1.5 font-mono text-[11px] font-medium text-slate-500 dark:text-slate-400">
+    <article className="card-interactive group relative rounded-lg border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900">
+      <div className="flex flex-col gap-4 p-4 sm:flex-row sm:gap-5">
+        <div className="flex shrink-0 flex-col items-center">
+          <div className="rounded-lg border border-slate-200/80 bg-slate-50/60 p-1 dark:border-slate-800 dark:bg-slate-950/40">
+            <Molecule2DCanvas
+              smiles={h.molecule_smiles}
+              moleculeType={h.molecule_type}
+              width={168}
+              height={124}
+            />
+          </div>
+          <span className="mt-1.5 font-mono text-[11px] text-slate-500 dark:text-slate-400">
             {h.molecule_chembl_id}
           </span>
         </div>
 
-        {/* Main Scientific Content */}
-        <div className="flex-1 min-w-0 flex flex-col justify-between gap-3">
-          <div>
-            {/* Top badges */}
+        <div className="flex min-w-0 flex-1 flex-col justify-between gap-3">
+          <div className="space-y-2.5">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <div className="flex flex-wrap items-center gap-1.5">
-                <span
-                  className={`inline-flex items-center rounded-full border px-2.5 py-0.5 text-[11px] font-bold ${getTierBadgeStyle(
-                    h.tier
-                  )}`}
-                >
-                  {h.tier}
-                </span>
-                <Badge variant="outline" className="text-[11px]">
-                  <Sparkles className="h-3 w-3 text-teal-600 dark:text-teal-400" />
-                  {getSourceLabel(h.source)}
-                </Badge>
-                <Badge variant="secondary" className="text-[11px]">
-                  {formatClinicalPhase(h.molecule_max_phase)}
-                </Badge>
+                <TierBadge tier={h.tier} source={h.source} />
+                <Badge variant="secondary">{formatClinicalPhase(h.molecule_max_phase)}</Badge>
               </div>
               <span
-                className={`inline-flex items-center rounded-full border px-2.5 py-0.5 text-[11px] font-semibold ${reviewMeta.className}`}
+                className={cn(
+                  "inline-flex items-center rounded-md border px-2 py-0.5 text-xs font-medium",
+                  reviewMeta.className
+                )}
               >
                 {reviewMeta.label}
                 {h.review_count > 0 ? ` (${h.review_count})` : ""}
               </span>
             </div>
 
-            {/* Biological Chain: Molecule -> Kinase -> Disease */}
-            <div className="mt-3 flex flex-wrap items-center gap-1.5 text-sm font-bold">
-              <span className="inline-flex items-center gap-1.5 rounded-lg border border-teal-200/80 bg-teal-50/90 px-2.5 py-1 text-teal-950 dark:border-teal-500/30 dark:bg-teal-500/15 dark:text-teal-200">
-                <Beaker className="h-3.5 w-3.5 text-teal-600 dark:text-teal-400" />
-                {h.molecule_name}
-              </span>
-              <ArrowRight className="h-3.5 w-3.5 text-slate-400 shrink-0" />
-              <span className="inline-flex items-center gap-1.5 rounded-lg border border-indigo-200/80 bg-indigo-50/90 px-2.5 py-1 text-indigo-950 dark:border-indigo-500/30 dark:bg-indigo-500/15 dark:text-indigo-200">
-                <Dna className="h-3.5 w-3.5 text-indigo-600 dark:text-indigo-400" />
-                {h.target_name}
-              </span>
-              <ArrowRight className="h-3.5 w-3.5 text-slate-400 shrink-0" />
-              <span className="inline-flex items-center gap-1.5 rounded-lg border border-rose-200/80 bg-rose-50/90 px-2.5 py-1 text-rose-950 dark:border-rose-500/30 dark:bg-rose-500/15 dark:text-rose-200">
-                <HeartPulse className="h-3.5 w-3.5 text-rose-600 dark:text-rose-400" />
-                {h.disease}
-              </span>
-            </div>
-
-            {/* Biologist-friendly rationale */}
-            <p className="mt-2.5 text-xs sm:text-sm text-slate-600 dark:text-slate-300 line-clamp-2 leading-relaxed">
-              {h.short_rationale}
-            </p>
+            <h3>
+              <Link href={href} className="after:absolute after:inset-0 focus:outline-none">
+                <HypothesisChain
+                  molecule={h.molecule_name}
+                  target={h.target_name}
+                  disease={h.disease}
+                />
+              </Link>
+            </h3>
           </div>
 
-          {/* Evidence score bar + metrics + CTA */}
-          <div className="flex flex-wrap items-center justify-between gap-3 border-t border-slate-100 dark:border-slate-800 pt-3">
-            <div className="flex flex-wrap items-center gap-4 text-xs text-slate-600 dark:text-slate-400">
-              <div className="flex items-center gap-2">
-                <span>Evidence</span>
-                <div className="h-2 w-20 overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800">
-                  <div
-                    className={`h-full rounded-full bg-gradient-to-r ${accentBar}`}
-                    style={{ width: `${scorePct}%` }}
-                  />
-                </div>
-                <strong className="text-slate-900 dark:text-white">
-                  {formatConfidencePercent(h.confidence_score)}
-                </strong>
-              </div>
-
+          <div className="flex flex-wrap items-end justify-between gap-x-6 gap-y-3 border-t border-slate-100 pt-3 dark:border-slate-800">
+            <dl className="num grid flex-1 grid-cols-2 gap-x-6 gap-y-3 sm:flex sm:flex-wrap sm:items-end">
+              <Metric
+                label="Priority score"
+                value={formatConfidencePercent(h.confidence_score)}
+                meter={scorePct / 100}
+              />
               {h.best_pchembl !== null && (
-                <span>
-                  pChEMBL:{" "}
-                  <strong className="text-teal-700 dark:text-teal-300">
-                    {h.best_pchembl.toFixed(2)}
-                  </strong>
-                  {h.assay_count > 0 && ` (${h.assay_count})`}
-                </span>
+                <Metric
+                  label="Potency"
+                  value={h.best_pchembl.toFixed(2)}
+                  note={h.assay_count > 0 ? `${h.assay_count} assays` : undefined}
+                  meter={Math.min(Math.max((h.best_pchembl - 5) / 6, 0), 1)}
+                  tone="teal"
+                />
               )}
               {h.rule_lift !== null && (
-                <span>
-                  Lift:{" "}
-                  <strong className="text-indigo-700 dark:text-indigo-300">
-                    {h.rule_lift.toFixed(2)}×
-                  </strong>
-                </span>
+                <Metric
+                  label="Enrichment"
+                  value={`${h.rule_lift.toFixed(2)}×`}
+                  note="vs chance"
+                  meter={Math.min(h.rule_lift / 15, 1)}
+                  tone="green"
+                />
               )}
               {h.tanimoto_similarity !== null && (
-                <span>
-                  Tanimoto:{" "}
-                  <strong className="text-slate-900 dark:text-slate-100">
-                    {h.tanimoto_similarity.toFixed(2)}
-                  </strong>
-                </span>
+                <Metric
+                  label="Structural similarity"
+                  value={h.tanimoto_similarity.toFixed(2)}
+                  note="0 to 1"
+                  meter={h.tanimoto_similarity}
+                />
               )}
-            </div>
+            </dl>
 
-            <Link
-              href={`/hypotheses/${encodeURIComponent(h.id)}`}
-              className="inline-flex items-center gap-1 rounded-lg bg-gradient-to-r from-teal-600 to-cyan-600 px-3.5 py-1.5 text-xs font-bold text-white shadow-sm shadow-teal-600/20 transition-all hover:from-teal-500 hover:to-cyan-500 group-hover:translate-x-0.5 dark:from-teal-500 dark:to-cyan-500 dark:text-slate-950"
+            <span
+              aria-hidden="true"
+              className="inline-flex items-center gap-0.5 text-sm font-medium text-brand-700 transition-transform group-hover:translate-x-0.5 group-hover:underline dark:text-brand-400"
             >
-              Inspect &amp; Review
-              <ChevronRight className="h-3.5 w-3.5" />
-            </Link>
+              Open
+              <ChevronRight className="h-4 w-4" />
+            </span>
           </div>
         </div>
       </div>
-    </Card>
+    </article>
   );
 }

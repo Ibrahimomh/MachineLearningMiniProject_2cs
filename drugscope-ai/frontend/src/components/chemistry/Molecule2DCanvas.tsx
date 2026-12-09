@@ -72,7 +72,7 @@ export function Molecule2DCanvas({
               }
             },
             () => {
-              if (!cancelled) setRenderError("Unable to parse SMILES");
+              if (!cancelled) setRenderError("Structure could not be drawn");
             }
           );
         } else {
@@ -92,12 +92,12 @@ export function Molecule2DCanvas({
     return (
       <div
         style={{ width, height }}
-        className={`flex flex-col items-center justify-center rounded-xl border border-dashed border-indigo-300/80 bg-gradient-to-br from-indigo-50 to-violet-50/70 px-3 text-center dark:border-indigo-500/40 dark:from-indigo-950/50 dark:to-violet-950/40 ${className}`}
+        className={`flex flex-col items-center justify-center rounded-lg border border-dashed border-aqua-200 bg-aqua-50/60 px-3 text-center dark:border-aqua-500/30 dark:bg-aqua-950/30 ${className}`}
       >
-        <Dna className="h-6 w-6 text-indigo-500 dark:text-indigo-400 mb-1.5" />
-        <span className="text-xs font-bold text-indigo-900 dark:text-indigo-200">{moleculeType}</span>
-        <span className="text-[11px] text-indigo-700/80 dark:text-indigo-300/75 mt-0.5 leading-tight">
-          Biologic macromolecule (no SMILES)
+        <Dna className="h-6 w-6 text-aqua-500 dark:text-aqua-400 mb-1.5" />
+        <span className="text-xs font-semibold text-aqua-900 dark:text-aqua-200">{moleculeType}</span>
+        <span className="text-[11px] text-aqua-700/80 dark:text-aqua-300/75 mt-0.5 leading-tight">
+          Biologic, no 2D structure
         </span>
       </div>
     );
@@ -107,11 +107,11 @@ export function Molecule2DCanvas({
     return (
       <div
         style={{ width, height }}
-        className={`flex flex-col items-center justify-center rounded-xl border border-dashed border-slate-300 bg-slate-50 px-3 text-center dark:border-slate-700 dark:bg-slate-900/70 ${className}`}
+        className={`flex flex-col items-center justify-center rounded-lg border border-dashed border-slate-300 bg-slate-50 px-3 text-center dark:border-slate-700 dark:bg-slate-900/70 ${className}`}
       >
         <FlaskConical className="h-5 w-5 text-slate-400 mb-1.5" />
         <span className="text-xs font-semibold text-slate-600 dark:text-slate-300">
-          No SMILES in ChEMBL
+          No structure in ChEMBL
         </span>
         <span className="text-[11px] text-slate-400 dark:text-slate-500 mt-0.5 leading-tight">
           2D structure unavailable
@@ -124,7 +124,7 @@ export function Molecule2DCanvas({
     return (
       <div
         style={{ width, height }}
-        className={`flex flex-col items-center justify-center rounded-xl border border-dashed border-amber-300 bg-amber-50/50 px-3 text-center dark:border-amber-500/40 dark:bg-amber-950/30 ${className}`}
+        className={`flex flex-col items-center justify-center rounded-lg border border-dashed border-amber-300 bg-amber-50/50 px-3 text-center dark:border-amber-500/40 dark:bg-amber-950/30 ${className}`}
       >
         <AlertCircle className="h-5 w-5 text-amber-500 mb-1" />
         <span className="text-xs font-medium text-amber-800 dark:text-amber-300">{renderError}</span>
@@ -134,10 +134,10 @@ export function Molecule2DCanvas({
 
   return (
     <div
-      className={`flex items-center justify-center rounded-xl border border-slate-200/90 bg-white overflow-hidden transition-colors dark:border-slate-800 dark:bg-slate-950 ${className}`}
+      className={`flex items-center justify-center overflow-hidden rounded-lg border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-950 ${className}`}
       style={{ width, height }}
     >
-      <canvas ref={canvasRef} id={canvasId} width={width} height={height} />
+      <canvas ref={canvasRef} id={canvasId} width={width} height={height} role="img" aria-label="2D chemical structure" />
     </div>
   );
 }

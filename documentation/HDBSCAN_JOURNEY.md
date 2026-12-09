@@ -1,4 +1,4 @@
-# DrugScope AI — Our HDBSCAN Modeling Journey
+# DrugScope — Our HDBSCAN Modeling Journey
 
 ## Phase 1: Expanding the Dataset
 - **Started with:** 407 ChEMBL kinase inhibitors + 20,000 Zenodo background compounds (`20,275` parents, only **1.6%** annotated).

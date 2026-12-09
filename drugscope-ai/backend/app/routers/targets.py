@@ -67,3 +67,4 @@ async def get_target_alphafold_structure(target_chembl_id: str) -> AlphaFoldStru
     if tgt is None:
         raise HTTPException(status_code=404, detail=f"Target '{target_chembl_id}' not found.")
     return await resolve_target_alphafold(target_chembl_id, tgt.pref_name)
+
